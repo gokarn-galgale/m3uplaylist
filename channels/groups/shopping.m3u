@@ -1,29 +1,29 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Wednesday, 23 December 2026 at 07:23:36 am
+#DATE: Wednesday, 23 December 2026 at 06:25:38 pm
 #EXTINF:-1 tvg-id="TEST8 HD" tvg-name="TEST8 HD" group-title="Shopping" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TEST8_HD.png",TEST8 HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ihZ9KyrGVg6ip6f90eIc8Q","k":"6sz2Yt4LDq3fVkhz4GqG-g"},{"kty":"oct","kid":"TjFJniVsWQqAxutviJ3vVA","k":"nXnUr7o3cuWXdaJdYWpUPw"},{"kty":"oct","kid":"8o_RrBjjWZSf9TCupYGOog","k":"7QGIvMb0uTjDLzqdLWVQAQ"},{"kty":"oct","kid":"1wiulgHLX9mARDrz0aYOzw","k":"w4K_Y5bb8-W9e2uLZqN9Kw"},{"kty":"oct","kid":"QUazXoDdVTSvt-mABDqIeQ","k":"Pz2DeNdRG5TGtpaTwbpULQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b"}
-https://jiotvmblive.cdn.jio.com/bpk-tv/TEST8_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b
+#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/TEST8_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
 
 #EXTINF:-1 tvg-id="Malyalam Naaptol" tvg-name="Malyalam Naaptol" group-title="Shopping" tvg-language="Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Malyalam_Naaptol.png",Malyalam Naaptol
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"qFrMSnoiVg65ND7N3Qlogg","k":"npY6cdqOmYeHd4S3gjRAqA"},{"kty":"oct","kid":"Y0swMo4XVCq99mlJlXT8hg","k":"I48ggsBQQdS5KM5wKs559A"},{"kty":"oct","kid":"RsORxYrkU9OdT4EC3hYtjA","k":"RQx-XIlFrBgmvmNQ9FQWUQ"},{"kty":"oct","kid":"3mKl400vU8O5uiBoH_wqhA","k":"-okFElYYbE2dzqd9j8vJOg"},{"kty":"oct","kid":"BVfSALXfVOiIxZ6apk3xzg","k":"dEgarfO8sc5lr-HKh8HADw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Malyalam_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b
+#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Malyalam_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
 
 #EXTINF:-1 tvg-id="Tamil Naaptol" tvg-name="Tamil Naaptol" group-title="Shopping" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamil_Naaptol.png",Tamil Naaptol
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Ne4zW0wyWEmsmYa5DlQIUg","k":"G3PFhqEunsGkYDz7XlpyaQ"},{"kty":"oct","kid":"QN_KCE0cXhCFqMEOxhb61g","k":"cx9KNzKX1RPsxeyr8t0tFA"},{"kty":"oct","kid":"WusoPaCnVv2JFVvyuzerfg","k":"WRhKuTi_5CmQ8SRcG_3O-A"},{"kty":"oct","kid":"xxfq0kTsU9upwyK-wfe8Eg","k":"cOU1B3oR-uZu-dbHEmJIMg"},{"kty":"oct","kid":"tNLpdA4bXFGu8JLMyjMYkA","k":"S_vMfBcgJ9tJKh1Q5q9jTg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tamil_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b
+#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tamil_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
 
 #EXTINF:-1 tvg-id="Telugu Naaptol" tvg-name="Telugu Naaptol" group-title="Shopping" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Telugu_Naaptol.png",Telugu Naaptol
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Rd4CwyKoVLqTRwNduudIxw","k":"VLFO8XqMTtFUh1aMpOI9Mg"},{"kty":"oct","kid":"wTQge_I4WZGf5o1n6yb5lA","k":"bUBs-4yyfYDreQDKXGqSAg"},{"kty":"oct","kid":"tSXW04G0Wu-tbW0T-hSWrQ","k":"80t1inzg7G2zaHgkM6KloA"},{"kty":"oct","kid":"ZwSQklWuWs2XpyYOksuYPA","k":"5vQ-M2ZuN7jXbfSmnCHHGA"},{"kty":"oct","kid":"8UhCSP71WVyhQnjMO280BA","k":"iCvUmAWTfIcOs66CJ0JKhQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Telugu_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1797997764~exp=1798019364~acl=/*~hmac=49541ed2a61e4199775d31caec48e48569cfcdff9e323a0e2b629c82f246320b
+#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Telugu_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
