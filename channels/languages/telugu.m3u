@@ -1,0 +1,663 @@
+#EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
+#DATE: Wednesday, 23 December 2026 at 07:23:36 am
+#EXTINF:-1 tvg-id="Zee Cinemalu" tvg-name="Zee Cinemalu" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298488388_l_medium.jpg",Zee Cinemalu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=3db8e82140e6504d8637dd423e6431b5:22333ba7ccf62d4fe9934adb8d1b81c3,3852c9e26a805f4c998f64080fbf95b2:5cfd2f3d176975da7fce0c35a644ae2d,c4ce419a51d75db8bc150d177e457b7d:69e103a770cd110fe88767a5236ce33a,e0cce49ed0385d59b42ad7ec7217cca8:768662ebf4d6a57c1722bfb9be194448,74f80e0684175c20887d1f3e9367c38f:b9321eccbeca86c19f7f80446c635837
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=ef89fc4ec10c3a197f85b7b52726e2d96513d906eb74bfa6e60b2d93be83f7f7|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=ef89fc4ec10c3a197f85b7b52726e2d96513d906eb74bfa6e60b2d93be83f7f7&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Zee Telugu" tvg-name="Zee Telugu" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/46/63/300348_1750319139253_l_medium.jpg",Zee Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=0fde405bcc1f54b48231b7431cc0c63d:f107c7a664c81c4ed4d98e68f3843410,853bfdd79a44576cb81b71f79c967f44:1ed5a63d06c716638e5c2920246ddacb,cb911ef0e3175235b0be854812de7da4:6e1a2fad082118b2b8c2eef13372e83d,88863efd51b2585aae5375e2fe8b0970:dad0203063b40a1e062f2e7ca46e3dbb,43ed2b05170a554bb5325802f3dce3c2:48bb34f725b642c8217a003b1a311661
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=636ac0904729318166ba2bcfeb221f99c6d1c922b1f5db9244e6d1efb9a20230|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=636ac0904729318166ba2bcfeb221f99c6d1c922b1f5db9244e6d1efb9a20230&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sony Sports Ten 4 Telugu" tvg-name="Sony Sports Ten 4 Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886925512_l_medium.jpg",Sony Sports Ten 4 Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=f3417cda6d2651bc9b0cbb47f4e9a39b:3444ac2415b9862c5a2dcdea8daf6803,1ad58b00412951e6a2e0498854ac71ef:311f42432c82b6f8a0a3fca8c5c6db7b,9f4968b7111c582296ecf88c671019f7:cf581a247a800af4c6e75bf53bd82e11,5332469ebb4f533f926329e8ace88cb6:8982f5c47820ad584f05f53ee8955a97,b874de344b6b596084dde9554cc863cf:e630107f55cf046dd13b6d3618253221
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/*~hmac=b034919ee6984aa8f673febeb1fb2c22acc4c7f3f8eb1adb4b51962f0944363d|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/*~hmac=b034919ee6984aa8f673febeb1fb2c22acc4c7f3f8eb1adb4b51962f0944363d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa Movies HD" tvg-name="Star Maa Movies HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/84/38/301978_1749652834239_l_medium.jpg",Star Maa Movies HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=ec20650df1c05eb28f27abfea9896127:a5a441ddedde99fe45403abd05acd3af,6f5a365ebad05933abf9d544f28f9a8a:eebc03ee1261f8a54778027c3e18919d,082282bb870055eea896e1442fd36722:ead1ec1c78f8e55124687987aec04db8,a472ac0cb17b59848b1e8a0b37685f5d:3a91e873c2f68b7ad8b2510146dd9d39,9b608f7ebaa85045a84ca1ad57f752cf:fb057aa26eaa860fab662ce439f7912f
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=9cf9a74df55e5974d8ad560ca704d1280bbed9e569addf14f7eeaa7b0dbaf404|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=9cf9a74df55e5974d8ad560ca704d1280bbed9e569addf14f7eeaa7b0dbaf404&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa Movies" tvg-name="Star Maa Movies" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/39/9/301985_1749652884224_l_medium.jpg",Star Maa Movies
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=273a6c0640945832ba8bede9bec8247d:9983e3c8a0fc964aabd459d194b82e2f,786ee6318aa25582be7fdaa53b43cd05:dbfb7c9bab26b2d446576beba8b49696,d768b8b8f12d5e6e9925c6f9367c8faf:517fef9be84575cb63f6f1da36714fec,770d623f90fe576f91e27bedabee4db2:b26a383425b974cf0dbe0d4489bc7275,587cd1a4b36e5f25b3b4177277732fcc:0cd3bdc9e5d43a22bda431ee1ab23dd8
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Movies_BTS/WDVLive/*~hmac=56e3474d409e39add5b96e64141eb2ddcc1e54dc34033dd80f2eb34f4f22afe9|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Movies_BTS/WDVLive/*~hmac=56e3474d409e39add5b96e64141eb2ddcc1e54dc34033dd80f2eb34f4f22afe9&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa HD" tvg-name="Star Maa HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/61/7/301986_1749652712205_l_medium.jpg",Star Maa HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=89323a665d415d0cae84e207adbd5e3e:85526b5461be2ea56ab16bb06a579638,57eccfa493005d2aa3462497717b989f:8a138b4e0b1c7af731a112eb2db96dbd,d1540d71c0225ac9845e274ad7a96e12:1e83b30f0644e401b0c8438f2dfca386,b8fb0c8ec1455c269c49686a00c0323f:86842b1a5d0a787445acce34da33dce2,0f46a46d19a55c88b6dd43f407e830f8:3ac3a6ca9363c61b1f9e81d84a94d1fe
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_HD_BTS/WDVLive/*~hmac=a9d7cba5d2bf542c82a407b52365ba9753b7d59e798306f2ca3edf2e285f87ae|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_HD_BTS/WDVLive/*~hmac=a9d7cba5d2bf542c82a407b52365ba9753b7d59e798306f2ca3edf2e285f87ae&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa Music" tvg-name="Star Maa Music" group-title="Music" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/80/40/301996_1753183284182_l_medium.jpg",Star Maa Music
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=16288317034c5e97a9aaac190977105d:b54f4dc447fb07b57a8de406fdecfc4c,a049d908ebb15edc9b10d1d8dd3ae287:17a2cf0d68520508c02e20ae78e520ed,964cb0746ed3586cac670d15a9dde037:08e4d711523b6a6fd1d75d66cc8aa6eb,594a16050c7c5ae7bd5c276ae3faa4ff:7854c659eb57144b75d6662fe4ad4f2e,0100be8683a55be6a9aa13b51e728f71:bb4c85a27bafd5f0324ee1ee16a553d1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=d8a9ff76ecd5ce3818eb3474428363b6650dda6f61755aa4f0a9372974846c00|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=d8a9ff76ecd5ce3818eb3474428363b6650dda6f61755aa4f0a9372974846c00&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa Gold" tvg-name="Star Maa Gold" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/92/8/302001_1753187715915_l_medium.jpg",Star Maa Gold
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=9c4e0451d59051ce935201be970e6ac0:553802b1c0037ca9bc182bcf321bc72c,04076e7eb3be57c78d8aed666c7fecae:2a412f7e9c66f8890be2aa90ddce50d0,6583941b02d25ddc93c5a3bd54a6229c:c33043291db7399db6649a9b70768659,f7fb2c48c6975d2a9154f559903434be:fb845b7800b8fbecb3b9fbc950ea5d16,0cba9ae687f85521a31c8db0d1a21aa1:38039ea95509a3e7ac3e51383cd7f0e2
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=deefbf2793ced50f42a0fbebff61eba7c9dcc019a85df7345c4ff49187d2bc7b|cookie=__hdnea__=st=1797987264~exp=1798008864~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=deefbf2793ced50f42a0fbebff61eba7c9dcc019a85df7345c4ff49187d2bc7b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Maa" tvg-name="Star Maa" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/93/74/302110_1797812920511_l_medium.jpg",Star Maa
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=b2e49d925c1256758ab275303831c482:5d515307c5cbc71d8ffb5c94c44915d6,aaa7e3fc9c9a5f768a3220d4c798e68e:1b6ee0fb94dc8f7f06e56eb46c704d86,90bb06b5d6a85d3eaee7e4e9bf70851a:d21c542ba707d809609531c3827da759,5d2007519ca957a6bb913472be272d26:e5ccd1950975635c2430963ebc3ab53d,6be6ac19c2eb521b8421ec8d96b077b0:11e18ae88cb7a11bfc308e1d3fc1cde3
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=7381cf216c26f557bd26bd3a17363f98ccf2520029a38d7324f8ddf91ab06c92|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=7381cf216c26f557bd26bd3a17363f98ccf2520029a38d7324f8ddf91ab06c92&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Sports 1 Telugu" tvg-name="Star Sports 1 Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/26/67/302119_1753202588449_l_medium.jpg",Star Sports 1 Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=8aa7da0842d65285b23e55619ab0f1c6:fe01e21ac81a19049d3ba82b5bd33dfa,c60582b4c0b95e80ae34b1a462f07990:9967dfba4b60a86a9c7a4c861d26337c,4705b7d90af65fa28d3e6b7c9e6b7fc2:bfdbe4ecb7f1496978eb9d022a6640b5,e3321b5b1af253f39010ce4bf6085da6:8eb2ab45a84ca9eef4630d6a2ce9f786,50eaa3fe2ce95eb4908495ea19e3b6d5:a4a789b10f04c39070d64ef131b59911
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=3b4f03216c58719dd902e34e688b88015de8380b0d2b204f82e7dedbfa750072|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=3b4f03216c58719dd902e34e688b88015de8380b0d2b204f82e7dedbfa750072&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Sports 2 Telugu HD" tvg-name="Star Sports 2 Telugu HD" group-title="Sports" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg",Star Sports 2 Telugu HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=5515e7889d225404939f53765feba2ea:56fa91e2ee09e5a989c630cb3b2df13d,22da87a3906750e78c0e770cc4b88c7e:d25db631bbcdb027d9a3fdddf5ddeba8,86180ee8e6b05175adddc5eb66b01faf:eaaf6aec5ea8cedeb6d248f2e96d6b93,7635f19465ac599197cdf889d9ad9739:068980c25dd4fe33631fe07a35c1289f,01fc3874f21058dcbf8204f07616ce81:8ba560fb1fcdfeaddfc254965e3a42f6
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5e5b8dffa02c9b778e74c741a55c362e58c0c719297e821d085335fe6bbaa1b4|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5e5b8dffa02c9b778e74c741a55c362e58c0c719297e821d085335fe6bbaa1b4&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Sports 1 Telugu HD" tvg-name="Star Sports 1 Telugu HD" group-title="Sports" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg",Star Sports 1 Telugu HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=9f553612e3bc554a6cfd6378d31be505f5c99f4d46496d732ef2d360db2983e5|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=9f553612e3bc554a6cfd6378d31be505f5c99f4d46496d732ef2d360db2983e5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Sports 2 Telugu" tvg-name="Star Sports 2 Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/63/39/304029_1759237888163_l_medium.jpg",Star Sports 2 Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=e85ffc940cfc5c5790a24b714acef1cd:fda416daac7608bfd608ab4c5b724a84,5387c6a9f68a5cecbe1238194db9a82a:14345a3dab1d1bf5e64570b5aa377883,a83960ba4fc854e88c3bcd7f16f08f27:56218453c4619b01c1a0913779234faf,a64b68eea65c5881a0fc5742bd389806:9b446fde7106eb1b7821c5cf251df932,4d3a6feedae059fb8f92f5bcba25128d:46c14f188789753b7befc2707829cb6a
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=f197749410f2d928287f9508de64f033a80b1c18a99e37d03ffbf1328b649305|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=f197749410f2d928287f9508de64f033a80b1c18a99e37d03ffbf1328b649305&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Zee Cinemalu HD" tvg-name="Zee Cinemalu HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467978244_l_medium.jpg",Zee Cinemalu HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=eef2842de0e15f42a6c4fb1a738e1d57:2919274f6d2e46938389bbddf3773efb,759378e46835516b8d94d681509af874:84f2d21a721e8ea6e03dadafeca958e3,507a76b7d73455f6b1bb302467e555e4:f9be546a1a19eedf4f67a7739b7afb20,8410744eb1845e629475f0e7fa5fd0bf:ab83e1703f052520a2a1ef3bfb55d8ab,730ed5cd30895628a4db7ef0a49db01a:518d8c106dfae40459b231119ecd80d7
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=ec3019e17b30d195d85f57704b2095ff0a1f1873f32bc472ef98372cbb12c112|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=ec3019e17b30d195d85f57704b2095ff0a1f1873f32bc472ef98372cbb12c112&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Zee Telugu HD" tvg-name="Zee Telugu HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463477407_l_medium.jpg",Zee Telugu HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=4bf09b156b2d5d06832bfe213a1999dd:0043f9a1a38a4c6c9a1df40262d43040,b905c3b7c1e9525880f80bf88fc5e980:083bcec0cb11428dc97b6d669c6e5a4e,5cf5e5d226885ef8bbab229d03637039:097fdf71cdf723147cc955f9f1691934,95fdc0f39d8652a69db43f5d930f6b6d:c77cd31b48da619ae4df741aed580c5b,636b8010d88159449396b941b69d4807:d8aaacb65859b777b3b677e9d3443e7c
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTeluguHD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=016d8562747e56a120d91ed5503c5590a809dba17172b29c37716f5bc656cefd|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=016d8562747e56a120d91ed5503c5590a809dba17172b29c37716f5bc656cefd&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Kushi TV" tvg-name="Kushi TV" group-title="Kids" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/25/92/304152_1777553512578_l_medium.jpg",Kushi TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=2098b0267eb05c8b9b9877f75cc2f590:c7414739b67a69a422cdad75fd3ff075,92dbdb915186589598fc3834b9de6c1d:6c6562efa7e065698cd2aab9719bcca1,a665e3491e7f55b98dac59466121620d:abb4b0e348a8f84da4e31b465b3ccf66,8e24304ce97952649d0cadbffa196f1c:5691020bde31d8a26d36bd36e54ebcf3,69c2438e1ce3576eb9761d807f50497d:5286abaa440a0a635203cb7c4ed8da94
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Kushi_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Kushi_TV_BTS/WDVLive/*~hmac=4b0ed31c29d442d4db9895720dfd35ef37f428e6f6479aa1dbece096c1269e72|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Kushi_TV_BTS/WDVLive/*~hmac=4b0ed31c29d442d4db9895720dfd35ef37f428e6f6479aa1dbece096c1269e72&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Life" tvg-name="Sun Gemini Life" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/28/1/304158_1777560582048_l_medium.jpg",Sun Gemini Life
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=f6299ff8cb2d556a873f63b3a0ce19f2:5b76bcfe7481f8407ce0d65ef4d7502a,e6d5b4d3b8085b4d92dfd220d05e4012:3edfe56c693c1ca43d09b10a7c6faa52,86c66f9e0a3d5668a5d17dd048d40d61:7fb956cdf5d0324ea8a4e104d32b89e4,e14d7fec1a9559329e29d4d6899c7841:6f20033254af60b54761614096d56a0f,e27db4c9e8dc53a3b9e2e9ffb7c3ba7d:06df933fe34d06275babe130eb8b8ef1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Life_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Life_BTS/WDVLive/*~hmac=39616f2a06bb9d9d200047a0227d8f1b482e4e24889d4f47d9433e6a18704a73|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Life_BTS/WDVLive/*~hmac=39616f2a06bb9d9d200047a0227d8f1b482e4e24889d4f47d9433e6a18704a73&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Comedy" tvg-name="Sun Gemini Comedy" group-title="Comedy" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/12/14/304163_1777561099286_l_medium.jpg",Sun Gemini Comedy
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=5c4d14ef0c8e5f1c939570e171a7ac1b:4090e8071c851c217abce8d3f304dc0c,bf97c7da1eee510c921fa46df46cd3a1:1777b749fa38acd46d4dd76e3c59dd77,b79434c70b0a5c5693880330dc685327:4e6120f48b523afea485df29cf0a442a,e1603052b48552ba892a1313038f9b41:0f56d842dd1ee6034d9823d00b65595a,25eb269bdf315aa5b7f4e018c39bc124:e1bb9026556a4941bf0625e2f6a80e4c
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Comedy_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Comedy_BTS/WDVLive/*~hmac=32d22008d5330a73a3469b511fd23b44d05bf5c0417da9fe5cbde077cb58961d|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Comedy_BTS/WDVLive/*~hmac=32d22008d5330a73a3469b511fd23b44d05bf5c0417da9fe5cbde077cb58961d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Movies HD" tvg-name="Sun Gemini Movies HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/96/3/304171_1777562277465_l_medium.jpg",Sun Gemini Movies HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=16b0aa335a5f5064a1e8534e4730b107:c56af05b8bf4351853ef89f5c4bdc026,a2491c75781d5c8d8ed17d739050a1bd:238b68b7183e69a2f941c362e9fb8f01,2c091a2c2ff55e3a83ad5a51d74b226b:118b5971b0633990d137b5aef98fba6d,b3ac1a63563150d1be8821cf2a28a7dd:01de027eea797584a6fc1c6561ee768a,ec43809088c25fc1a5d93419075bec8d:4ce320f7163340110ea098022fdd9185
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=8d8bc2017e2a239c20864eac2568f5cf32335b17f6329ab612108c3be2d3664f|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=8d8bc2017e2a239c20864eac2568f5cf32335b17f6329ab612108c3be2d3664f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Music HD" tvg-name="Sun Gemini Music HD" group-title="Music" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/40/32/304172_1777562497543_l_medium.jpg",Sun Gemini Music HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=b0e1f7fd537859a68adf7dc44a3c9884:2ff8abd61725e41a37019f60152aab0b,25417618dddf57b49169b03fa9fce6d9:1af23eb788181c2feefb655ded7e796f,3b4c6f5704cc56dcac9c5736b264e31d:f1557d7784e86310dfdc7c89942167b1,eca749cc839a5d5e911bd2032d732e20:f98040306a1f322f2355a23248c31f96,2c668c5bbf80581d9b842a2e09e2068c:fd2753dbc31dd01e911cc1a99424bb31
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Music_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Music_HD_BTS/WDVLive/*~hmac=924192f690f8256ce4445e07f35ab224199503e63dca6e4d5f6a3f6f7d08b2e5|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Music_HD_BTS/WDVLive/*~hmac=924192f690f8256ce4445e07f35ab224199503e63dca6e4d5f6a3f6f7d08b2e5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini HD" tvg-name="Sun Gemini HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/53/23/304174_1777562707214_l_medium.jpg",Sun Gemini HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=bfee3fd2e7795d7c917c971d2f70264c:2af20df95359a0dec07d056246f11f6c,60a6a65c33375ff3bbad92cd436f461a:6a90db6172b915726247e6165bf9cd3b,91353a850e4759ac93e9211fe95e5095:6a57425a408feb71d680372ee0dc157d,c67f4e9578f7568cb6c6e378a6dc533c:9c5abd2d612fce148468eaae57af3aca,4f6877f1a8b85d698af4a0420eab75b0:43737556fb5c7ba2b088ec21fc84064c
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_TV_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_TV_HD_BTS/WDVLive/*~hmac=22fe3e115d18b15e3c512cc5d0629815d8f194f58336ac716b01378d940e42ad|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_TV_HD_BTS/WDVLive/*~hmac=22fe3e115d18b15e3c512cc5d0629815d8f194f58336ac716b01378d940e42ad&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Movies" tvg-name="Sun Gemini Movies" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/97/76/304186_1778667413633_l_medium.jpg",Sun Gemini Movies
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=6beb39e392125363bea40a8b61e2f1fe:01c387d6be05eb6a3593c17c57a9c0de,78de9950cf4e51feac60a38258a60cbb:c9d4c67e2a29e98341f770717f70d411,2b1a93962ce85738a19a7da9cee36e4a:12d132c016c648dffeaa4f5f698c4834,f524372384d85e9e899cb1c89d178ad1:1b1449cdd554e51523865cb43aa48eb8,48603981976f5a6fb1cbf35870bc3a14:8c5c8dad02531054be5ec0718f0a42d0
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=4e28390aeaf85c7d6c454c6ac8ad1a547cc4efedd70c43e540eb97993ea22ddd|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=4e28390aeaf85c7d6c454c6ac8ad1a547cc4efedd70c43e540eb97993ea22ddd&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini" tvg-name="Sun Gemini" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/50/34/304188_1778667945001_l_medium.jpg",Sun Gemini
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=71ad81443bbb5fccb551229cee08af22:60bf951fff2c9ae1c1e9d6a2aea97705,9313a42990be51bd99e2b3e589889b50:d40419b954a6643db58ab5e228f2352a,c1d009ab0e0653c3a104012d97fb8f56:a69dcd1472ab044d2a1c3bb6750e0592,7da1486cd4565971a50d21b9cfc7a381:19c02ab8fe3adb8a215edb74f94755ff,dbc7d0058db157789dc961b746252793:6c958f81b637247c0ab370edd6b69baa
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_TV_BTS/WDVLive/*~hmac=00e465c5788dfbdd1a0951915c5e5b26ae44c33d4d1da324c79997a9ca38d32f|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_TV_BTS/WDVLive/*~hmac=00e465c5788dfbdd1a0951915c5e5b26ae44c33d4d1da324c79997a9ca38d32f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Sun Gemini Music" tvg-name="Sun Gemini Music" group-title="Music" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/34/69/304194_1778669894118_l_medium.jpg",Sun Gemini Music
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=65dbc5827861557ea58c4a3622a692af:0ccce6a9b457c0b788b9a64b590d961a,2b699136dc845e5485711c98da4ed554:a056d5300babcf0a11d771a418402a3d,64114adabc785ffeaf4589abfcd59baa:4a2371ead97163581201026aab8e28d1,67dd559d29dd587788680ec945c656d0:e65a987c8f8f26bb7bee71184b66eb8a,c99b6ac2a8b55795b4d6d8b6180d30cd:aa71557e1290cc22f70374a3500d71ae
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Music_BTS/WDVLive/*~hmac=cee315fbe64ba6773143e01850bc34232da4db3ad3ef5f23e2bf434ff2b9a937|cookie=__hdnea__=st=1797987265~exp=1798008865~acl=/bpk-tv/Gemini_Music_BTS/WDVLive/*~hmac=cee315fbe64ba6773143e01850bc34232da4db3ad3ef5f23e2bf434ff2b9a937&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="TV9 Telugu" tvg-name="TV9 Telugu" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Telugu_News.png",TV9 Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Kh5fktYrVya-dlxwYs02nA","k":"RBvgWo0sYPCa1AGulzwZ3A"},{"kty":"oct","kid":"GyVLxT7NU_GSoe07T3pmWw","k":"lkc8VgRCp_jKYsSuYL4SUA"},{"kty":"oct","kid":"7NnHTOnXW2STwBf0CjyCPw","k":"ZDve2NDl9Hp21XWYp5W16Q"},{"kty":"oct","kid":"1SaD9RpKW1G-yjg3STLa9A","k":"zTlqmwT0AnbScuoa-WW_Mg"},{"kty":"oct","kid":"LS5vRDt4U_u5XxOwZr8FWg","k":"uS5mutQyZYuiDicXmVm1sw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV9_Telugu_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Comedy" tvg-name="ETV Comedy" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Comedy.png",ETV Comedy
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Comedy/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Cartoon Network Telugu" tvg-name="Cartoon Network Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNTelugu1.png",Cartoon Network Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fbIL4Q5EXR-4IkoP5CjVLQ","k":"UK4SHXclLVHwcKAUI-hF_g"},{"kty":"oct","kid":"zh_kpB1HUAG_JFFH_ouJ4Q","k":"J4hHQEFBs0kKuQZNf5SgTA"},{"kty":"oct","kid":"7HuSEslAXUa2UnlqaT0_7Q","k":"b8rNP72IKz36uQJeHbdkUQ"},{"kty":"oct","kid":"2Q81LMoTWhOR-IP-HUwe-Q","k":"8wyoSmiPLV5Tt3ZV-ho2aw"},{"kty":"oct","kid":"PsGX-ivsWbmD7lJW2QEtNQ","k":"u57dOb_p-QJ3wxvGaiMm7w"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNTelugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Cinema" tvg-name="ETV Cinema" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema.png",ETV Cinema
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0GbePJcwW0uXkcwnoig6Kw","k":"4oth0jbVrATbGqBB89eIhw"},{"kty":"oct","kid":"riYn2T9wWDWA23bUo5VUxg","k":"Pd0Zt21R4Vv5UgP8yuFsmQ"},{"kty":"oct","kid":"YxOe9jvCWladoNbO6A-7Qg","k":"KMeU8rWG6955P9bKmdAwBA"},{"kty":"oct","kid":"u6Ncny6XX8SuUSZgJgw55A","k":"XzANhsPtLL25TxPUtSYAbA"},{"kty":"oct","kid":"6ZKmOTBmXLSUy6psHDYteA","k":"c4ibQg9r18ved_wevrmFrQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Nick Telugu" tvg-name="Nick Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick_Telugu.png",Nick Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-6c_--qxWSmI8OmerfQIWQ","k":"3IkfHxCL7koqAJHXNwbESQ"},{"kty":"oct","kid":"-GQ9nYj2V_6hT6lFXpZdTg","k":"x_xsuYE0VYGSXSW5A0VZ4A"},{"kty":"oct","kid":"0kPlxwiMWU63asupYdrjQw","k":"1JIiFQKM30L9Pcw1NSQe7g"},{"kty":"oct","kid":"VZS75Tx6WMiWPEsZDuO-Xg","k":"SfooXo0VCp0JAfp_DnAPXQ"},{"kty":"oct","kid":"O_DzLcfuWxqJOhz8EGeFYQ","k":"FI6HPmD-9N5L9JmlzU3yyA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Nick_Tel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Music" tvg-name="ETV Music" group-title="Music" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",ETV Music
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"csoIhY5IVBuuwsp1HPlyYQ","k":"YKwYim9ETlDG7Xg6sibDYQ"},{"kty":"oct","kid":"1OuaRaOlU3K2_rHthj7tqA","k":"Cef5I-sXhnecxwARNwtM3w"},{"kty":"oct","kid":"vgmbj_5YU1KtMhWUeknphg","k":"UkemvOWjBeDAXYMnu4W38w"},{"kty":"oct","kid":"rUdB-v6AXz2yxaGYH-4geA","k":"uAlx34Lsj7_4ZgBXtIyX0A"},{"kty":"oct","kid":"otcDX43AVFWwLe3TbYPr7Q","k":"oLahDjaWQoMoUYHZn7SmnA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Abhiruchi_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Life" tvg-name="ETV Life" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Life.png",ETV Life
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Y0hbYoEtUSy70xfmvQHWew","k":"b8Drm6BbYF1csUZxhAwOqw"},{"kty":"oct","kid":"DJqGZV1_WqOY31f-m92G9w","k":"dlpNvY07_P6im8nQgdhMhQ"},{"kty":"oct","kid":"dYnkU37FXRCSTgxznYDEXQ","k":"3MHGBPH5uHd481Zdvmjflw"},{"kty":"oct","kid":"517_jPf1WuKf0C9kM8NEsA","k":"y_otWSNiYM2BHDpCOh46JQ"},{"kty":"oct","kid":"nLe9lJwEVZ2mPL5NHrdbZQ","k":"97sQvx9WM1Uo4icJ_MUW4A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Life_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Discovery Telugu" tvg-name="Discovery Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryTel1.png",Discovery Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"z6BFmoUrWRiRT8kUBdXBaQ","k":"lqJuV-cxBZHeIKLe6JUSPQ"},{"kty":"oct","kid":"XuXneGTxUrOznvLAgc83IA","k":"ZyO-BoV-4I3x8Ba15d91Zw"},{"kty":"oct","kid":"ZQA3-N6rVLmRYUchBgC0rg","k":"AqGB8mTVj_bQ8161t0cYTg"},{"kty":"oct","kid":"uoQXE7QSVgWi7pcY1VUx6w","k":"dOuM8UKlV0m9ITJLsYobLQ"},{"kty":"oct","kid":"cL43uhF8VZyev8wAKyo03A","k":"ROq2S-Qk-2qrt_21A0NjtA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Discovery_Channel_Tel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="History TV18 HD Telugu" tvg-name="History TV18 HD Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/History_18_Telugu.png",History TV18 HD Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QJaHx9QXUfCYSOM2yPcYpA","k":"nokmNDWb0-WQ7l5_f9OS4A"},{"kty":"oct","kid":"a07f51rCV0S7JaEHCMSCgg","k":"l46u2js02q5v0xVXkCYNIg"},{"kty":"oct","kid":"wiqd2RxeWpukS-p2LSvDDg","k":"JTRTKn-yzFwVA32ByNmBzg"},{"kty":"oct","kid":"Ni93dk-ZXBiyIwJ5_8bPdQ","k":"ppWLs1gjd63TbtK1S-FI6A"},{"kty":"oct","kid":"w-x38IBAUrOtOLEfs1AKdw","k":"NAt9h2MGb8vJP2wmdrqojQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/History_18_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sri Venkateshwar Bhakti" tvg-name="Sri Venkateshwar Bhakti" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sri_Venkateshwar_Bhakti.png",Sri Venkateshwar Bhakti
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"g_nWrA8oWtOipc73VZfcRg","k":"NRMMB1vu50A_rJJhiqr15Q"},{"kty":"oct","kid":"70bNfXM8VI-S9sYVNyCAng","k":"VlHs9X1NHL3Ke0adBZ3qSQ"},{"kty":"oct","kid":"qi5DKDQoVWG58XLOmVGacA","k":"BT9CX7ojPWLlr_Y0rNlQuQ"},{"kty":"oct","kid":"y-5pNqoJWk-j-lcKSo7guw","k":"_Wf5wLCnMLxoBPUUrXzXuQ"},{"kty":"oct","kid":"K22nu8jjWfumDpresC8y_A","k":"IA6jGzJSy_wy_TBfG6QZ6A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sri_Venkateshwar_Bhakti_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Subhavartha TV" tvg-name="Subhavartha TV" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Subhavartha_TV.png",Subhavartha TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zWE7lQHLWveH7ZHbNpL10Q","k":"nxwVM6VGJfU-YpAWAuPtXw"},{"kty":"oct","kid":"9x7JexZgVLeYaWPkD6Z5pw","k":"dFClyE7tEQhdNMSPT9OPnQ"},{"kty":"oct","kid":"gLUwVYjRWbSnSZmJF_uVRg","k":"XO5Sf4XrqPTwa-teM3sefw"},{"kty":"oct","kid":"4qu3pmbyUO6JlqIUQJ1THQ","k":"ztJWcaX_ypYZ3f4oRWeynw"},{"kty":"oct","kid":"U7r-KZeLWa-BGJ7GkpaDvw","k":"_KxRsV6cinCVZP9S9G0l8g"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Subhavartha_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Andhra pradesh" tvg-name="ETV Andhra pradesh" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Andhra_pradesh.png",ETV Andhra pradesh
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"5oPZpIAYW0qZdNDi5skACQ","k":"wGZ8aV2vR-wteEe96gzUCQ"},{"kty":"oct","kid":"BS43TKZrVyKidZRB9EL1Dg","k":"Pe9ygnV8d491bOHEiq_zZg"},{"kty":"oct","kid":"XnT3Sbb-Ww-Z1jFWwuvCxA","k":"u8dxCGuwaKBE5i8PJHE_rg"},{"kty":"oct","kid":"Bxh7bWdBXk2TJHIbzEZ4hw","k":"uBQpfzohTS9jplB1fiYf9Q"},{"kty":"oct","kid":"imVo0WvdVxuPint0Cbybcw","k":"MgEbUHom_w26X3ESkqoWRw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Andhra_pradesh_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Telugu" tvg-name="ETV Telugu" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Telugu.png",ETV Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"8tSqR_GQUqaH5_RSqbUR1Q","k":"_RCPzWysXVHL8p5YGfY7pw"},{"kty":"oct","kid":"tTMLTVBaX-y__r6AaMiy9Q","k":"6FBrxyslhW2RJzCv2Y8_oA"},{"kty":"oct","kid":"lfvfwMoxWh-TSBFj3qCOEA","k":"wITpNvYp43oMDWL4T_m9cw"},{"kty":"oct","kid":"rxguLcZDV1C2V-CxjT3L4g","k":"UgXg4ey7XEr1hlhSMHArNg"},{"kty":"oct","kid":"xl17foroW-S85Dr8UdQhVw","k":"EVsQhPJijdjs-AqoPnHCqQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Telangana" tvg-name="ETV Telangana" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Telangana.png",ETV Telangana
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"sz6Epd7PV1iuLTw8e2fbmg","k":"6wVq1Lc9-udvinOm7tegqw"},{"kty":"oct","kid":"lodHODkFXiWHrW8q5IzIXg","k":"GnGqjF6Wj-f5R8YMiQf6Zg"},{"kty":"oct","kid":"CezY48pEUXuFBwLATRzkGA","k":"mojE4L_OiJH19mubVk300g"},{"kty":"oct","kid":"jyRITW0sXI6GRz46G2Vi0w","k":"aWlktn-4Oyqi8gx8QDaLzA"},{"kty":"oct","kid":"1VP3TfT2WqSrvizTlDjFmg","k":"jtODqqtJXPQwTc1aWz3VFQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Telangana_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sakshi tv" tvg-name="Sakshi tv" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sakshi_tv.png",Sakshi tv
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"uII_RPM7U0ariCWSNEYYLQ","k":"Gr0D-5snXmwvhI3L1B7cMA"},{"kty":"oct","kid":"o0W94VudXR2BPI9Wrz8i6w","k":"1RYKcXDS3gnIs1jkHG4xWA"},{"kty":"oct","kid":"el7LGIFcVHmNBaFWiQ2dvw","k":"Xpu6m7PzGkhowjpqZ4e5Lg"},{"kty":"oct","kid":"-7Ib-g4dW3qoav25Wg9pKQ","k":"l9XEuWW9p2VwvmNYIuhfhw"},{"kty":"oct","kid":"gRIJio-kVjigTDMTVYb6wQ","k":"Lnh5-OWw5oI7oc7YXb37Ug"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sakshi_tv_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="NTV" tvg-name="NTV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NTV.png",NTV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1jJu3BHqVRSH_TrW03aw5A","k":"558FQ5Lvuc3MjM84WQU-2A"},{"kty":"oct","kid":"3XTr9CBTW3uqPMypoqK66w","k":"TzGTyfKUYCzOCmSMFOBA-g"},{"kty":"oct","kid":"e9skGPKZV_aZw1dXI_T7gQ","k":"HTM8-YnWR143Jt5e8f4PDg"},{"kty":"oct","kid":"yX85mHRwVwu2WIEtN2VCCg","k":"E-0Kq0pM9x6W6qzfRlybHQ"},{"kty":"oct","kid":"oiCJmQQ6Wua895uJgabv7Q","k":"9HXGPb5CnnDBiLlycEHQVg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NTV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Raj News Telugu" tvg-name="Raj News Telugu" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Raj_News_Telugu.png",Raj News Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"aUWuOVJMWLK4ocgNSwIy1w","k":"nNFV2H9dLVDoeA5zfYmu0Q"},{"kty":"oct","kid":"LSv8STnsVTmiE5kW5-o6eg","k":"MaaUC1ntb5E8PCuXpDoyBw"},{"kty":"oct","kid":"nopTrG66XgCMdE1MdlyvzA","k":"tsNvHw0VVshAf8Zlt12xhA"},{"kty":"oct","kid":"uOIZKaCxUiGv3y8VgqYpVQ","k":"m-G9TkKOAzHENkqbj7UVng"},{"kty":"oct","kid":"o6J5CrcHVDaIZ4ZA6WTd-Q","k":"WGaKOzzr7tb27XzZT-CfOg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_News_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="HM TV" tvg-name="HM TV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/HM_TV.png",HM TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"b7TE5QFeWuSTWUXoVQxZyw","k":"_i0ArksNcA6HIyrsWZYCbg"},{"kty":"oct","kid":"ed-EXpivX9ePjimUagItaw","k":"PI6-VjfBsFNZCGzTcQ-4fg"},{"kty":"oct","kid":"h1Pg0JfPUqOX8aEHCCEpTQ","k":"DmVKbANpwTNl_nDqI5WdCA"},{"kty":"oct","kid":"NJHOlZrLXl6oVJ0cX9xBYA","k":"R0aspzffFG-Y7i0-sO95Dg"},{"kty":"oct","kid":"tqxJIhYCXJisZqPfVx8Png","k":"bG6vonEkEtXoK7Y0Vtk08A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/HM_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ABN Andhra Jyothi" tvg-name="ABN Andhra Jyothi" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png",ABN Andhra Jyothi
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HVWqUkxoUYOH_JSqFge3Zw","k":"gDAB3zaCxHlUPeLdQyz0NQ"},{"kty":"oct","kid":"QXhD5ePSXOylq7IPWobhHg","k":"gyoahsCoHkTA-47nrKdl_A"},{"kty":"oct","kid":"6hz0Q3_VWjq3lRg54J1VFg","k":"YKUNiOXSkVp-XNrYva_ogA"},{"kty":"oct","kid":"gwLmX2xqW6qSsD2V1l3nEA","k":"pkLODFzhJz3K_JqUI_B0QQ"},{"kty":"oct","kid":"Q75ugoXkW8eQxFjmtZg7Dw","k":"123ZZ0SPG7yHiHAE4r8Xug"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ABN_Andhra_Jyothi_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="T News" tvg-name="T News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/T_News.png",T News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"w2XtoRKwVuOm70B12iIeCw","k":"KlHj7vzMlKRMxy4V29xp8A"},{"kty":"oct","kid":"hnDIuRc0W7y8EVx24rsQjA","k":"wBumVJAbafUGoar6tAoQWA"},{"kty":"oct","kid":"VlkqxJA9WmWp-5hyxJxS7Q","k":"m40_FRnNm2ka8auxXQzPVA"},{"kty":"oct","kid":"MlA-mPcUUbOBWCv49jGZ7Q","k":"oH09zk9Df9Sh9vlqOprS-g"},{"kty":"oct","kid":"XYzew7eKWv6ZOIHs4Dteig","k":"E7REhH-foij6iA8i0u_Hnw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/T_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="TV 5 News" tvg-name="TV 5 News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_News.png",TV 5 News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"V4oVpkWEXl63DB-I8Kl6RQ","k":"TYq8SWmnK4ZXUTJYvQxNZg"},{"kty":"oct","kid":"rl8HufzRVMmCIcd3FRtMvw","k":"G9H2Z6ELbnomxit2w8qqTw"},{"kty":"oct","kid":"IjY4MWvLXLCCldn4vMjL5g","k":"CkR2dHb8DNrtyPP_3ivcPQ"},{"kty":"oct","kid":"aXr6tisGWmCq1Xkyeqzg1A","k":"3XrW4CF27_RKkBSqNmTuxg"},{"kty":"oct","kid":"AbBqWb1pVcio0Z8P710K1g","k":"edkPrVrGvOSbilvapnuTAQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV_5_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="6 TV" tvg-name="6 TV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/6_TV.png",6 TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"M9Zb3O5hU-a3hXkTv_qvOA","k":"PV_cUFB_YRbjVM0YXtgBMw"},{"kty":"oct","kid":"qpgIZnvIWGW489QA7BV1oQ","k":"NslEL8mIhts9E_3srd6_DQ"},{"kty":"oct","kid":"XZEUb9YiUGWZmUnaIOo8lA","k":"faXAdgAGe-lHxg-zMV3brA"},{"kty":"oct","kid":"WSvoMQedUN6d7IJvwoi4ow","k":"fsuub9xwJ4oLK-GORfBoyg"},{"kty":"oct","kid":"0_XfBHCtVZqIwk5kubMPkQ","k":"bjLlTpau0iKYQIqtdadiWg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/6_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Plus" tvg-name="ETV Plus" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Plus.png",ETV Plus
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"8UQVCpw1X7au2FptQswBzg","k":"Yihp0UYuBofgtzfrY6VzYg"},{"kty":"oct","kid":"dBsV6x8hUzGhd2WIEp-3Ug","k":"5-MM2tLYSjJdpozB4xXR3Q"},{"kty":"oct","kid":"vbzgOBtaUJSmgsVpkaD3SA","k":"kfprn_gXKpQcdXuglaWF9g"},{"kty":"oct","kid":"jcBXGD1IW9yYdOCP5Xnwaw","k":"QguYJ5HOhwiRLtdBQU2Mig"},{"kty":"oct","kid":"RrkgkMALUDqyrmM_h2ecuA","k":"ZfxFnMc0fwtot3LrRd7gcA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="DD Saptagiri" tvg-name="DD Saptagiri" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Saptagiri.png",DD Saptagiri
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ayXG5TBQUaOCy-Gh9PcL9Q","k":"wx9aFAB62QxqWe1VhMY0Nw"},{"kty":"oct","kid":"AwSVny1AV86AKMc4H9x9Bw","k":"-_SWuWHdL1AUP2Ekn0Xoug"},{"kty":"oct","kid":"zeoeBeyxU5uKcaGorc_KoA","k":"4a6anfpnxUWDQOBsMNwB_w"},{"kty":"oct","kid":"7SGVwlfDXjKlX2ng7wWrYg","k":"itt0PsHM9Ggtu38K88-DnA"},{"kty":"oct","kid":"4mqFwOGFUMWWIYLUSZD3CA","k":"PB5oLviR8NPd1CKU2JLkjg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Saptagiri_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Vissa TV" tvg-name="Vissa TV" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vissa_TV.png",Vissa TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"JXKqa5uLX02BvGn3YISbcA","k":"Ee5ONjv0fnQQdf9Nv_oLbg"},{"kty":"oct","kid":"PVkEb1e_VOieKM1npta4tg","k":"kFLgOss83BFrsOlqbAf85w"},{"kty":"oct","kid":"oEHjur8UUVGsRaxhGewNKg","k":"mcNYpy0iDgOJGEHE6fn_MA"},{"kty":"oct","kid":"cgjXVWgfVhOfckLnmbzfHw","k":"ctYkRJBtnjNkFrj-w7vhaA"},{"kty":"oct","kid":"GcDfW-F8Vmqhq6aCUwJgYQ","k":"svwMEnXkd4_zPNzo9CeoLA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vissa_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Raj Music Telugu" tvg-name="Raj Music Telugu" group-title="Music" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Raj_Music_Telugu.png",Raj Music Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"hTUQRA6kUxGOVwukiqXAnQ","k":"gB_l9ftIcSRtC3V7HENeNw"},{"kty":"oct","kid":"m4PKXgu2V_e8t46zPNl-FA","k":"6uqWGhQxpSQZPIElUFEubg"},{"kty":"oct","kid":"gKaTVgNgWc6mHvDS6lTItA","k":"6wuh5lJfIZjfnT4BsNq8og"},{"kty":"oct","kid":"PzfBu5SYXUSYSDN6eiZYkw","k":"XvcCsDeMhcVu9PHxSleXqA"},{"kty":"oct","kid":"R2LqadGhXI-ckc2YnfbsIg","k":"PDb7Nf4wkSKmN6USNUtAdg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_Music_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Maa Movies HD" tvg-name="Maa Movies HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MaaMoviesHD1.png",Maa Movies HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0AT2DoqtW_KKCuyaWTp0lQ","k":"Nir_TBijd-fwZFGyJSEsIQ"},{"kty":"oct","kid":"18M6P2HoU7GrHfKTwxWC-w","k":"rJ8PcUGNd8ywDbKCINKbug"},{"kty":"oct","kid":"Px67WntfVXOWrl5SnLyGIg","k":"E6bx6bVmqVwj8xTplP4wgQ"},{"kty":"oct","kid":"z0_5Hi98V52OIWukyAXNuw","k":"EcK275z1H41unkUg0OO2xg"},{"kty":"oct","kid":"c3aOH70_WC6FtrdhnTc4ng","k":"Bz_-Rykm9AMnf0ks26QA6A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Maa_Movies_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="V6 News" tvg-name="V6 News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/V6_News.png",V6 News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"8AUtu8ClUoeujRI_ztU8sA","k":"pfdrKq_EH5fZAxnBK_YNDQ"},{"kty":"oct","kid":"S2YeBAAHUuGPriagiTpgew","k":"vCJg6DwD_RERodLeEwrx_Q"},{"kty":"oct","kid":"e2yBwzHLWiOOU7fbKoLGBg","k":"Yk-QHt4XcsAM0VyOC0l32g"},{"kty":"oct","kid":"OmSZFXlSUdiPm6SMWmY7RQ","k":"gxoBVTM8gq5lZqGiCc7oQg"},{"kty":"oct","kid":"nillAWBDWi6Uth5IbCIszQ","k":"WQbSWB-fg4U-m7dviegVtw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/V6_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="CVR OM Spiritual" tvg-name="CVR OM Spiritual" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CVR_OM_Spiritual.png",CVR OM Spiritual
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1Zu1WKPtVZyEBKwH3Mlmsg","k":"1r2Xe1C9MfcjI5zEDMi9nA"},{"kty":"oct","kid":"IzkqybBTXC-GKMikOApT0Q","k":"Q0ydvqVjOJjEEUw7r8Vz9Q"},{"kty":"oct","kid":"IoDP9yEjXPuhILaSp2kdfQ","k":"qZotXtestwP2MYmEb0nx2g"},{"kty":"oct","kid":"Iah7_icrVeyxk3aJsWNc1w","k":"4xlln11OVWUbDpxZICngfg"},{"kty":"oct","kid":"jrGPz6oEU4CGOZvEzHZ8oA","k":"VbwwExA4eqPT1nDb76u6UA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CVR_OM_Spiritual_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="CVR Health" tvg-name="CVR Health" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CVR_Health.png",CVR Health
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ZMU0uiJTXgOVgYuzmLvvwQ","k":"Mvm07lQyR7DZXwy6GFFSqw"},{"kty":"oct","kid":"_vwJSDeYX8O24W-cmqbZuw","k":"tlO3D18B2MRzmHSoSpSFdQ"},{"kty":"oct","kid":"WcmmM2n3Xk6Xgd5-qJdFjg","k":"qBCEG_Lrga0_BRu8FjVHjQ"},{"kty":"oct","kid":"boDBwJ_uWd-vnGhQW2OC1g","k":"jm7rlAZJSpQ7ga9KbvY0jg"},{"kty":"oct","kid":"nCGpWuviX9CJkSpxGV2bYw","k":"8lVQ8awFc9Qzs8KDfT9_ZQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CVR_Health_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Vanitha" tvg-name="Vanitha" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vanitha.png",Vanitha
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"w-cayItyVZ6xGH0xhU33pw","k":"u7gejQsPWcbAO1alnd_5fw"},{"kty":"oct","kid":"lFSjEzz8VpawDqiH3UvgKw","k":"pnWkHoXTnjsIKLkQOAo77Q"},{"kty":"oct","kid":"ZF5z11sHXDCegJTHaMnRvQ","k":"eZNLFT7mYdyfCv2z0HhpSQ"},{"kty":"oct","kid":"G2Tjd45rX927Iub0VMpUug","k":"51Y5A46sqCSBcWkw679LEA"},{"kty":"oct","kid":"TivrwSKAVsG-H1xo3wkIow","k":"Ww3ACmCBiRjBe_LlOxsF6A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vanitha_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Bhakti TV" tvg-name="Bhakti TV" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhakti_TV.png",Bhakti TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BbgaBTr0XbKf9jUYrwjNBQ","k":"oazQRd-CYeHP_rhhJkXngg"},{"kty":"oct","kid":"JKgFoU38VZiiSvetEE8auQ","k":"ktNj4bFm_AbyEOhfv37Hlw"},{"kty":"oct","kid":"CqY5a4niWcWbWnqxOk1QdQ","k":"4tW5usk7VorNfn0IkxSQlw"},{"kty":"oct","kid":"aryb0d08U8qoU0BiBnETbA","k":"1LfRytkatwOcxtgasw7UJw"},{"kty":"oct","kid":"w3_OHmicU32uDPi8hPVPqw","k":"LmTnd87-o0sQzBFn-jY-0w"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhakti_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Aradhana TV" tvg-name="Aradhana TV" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aradhana_TV.png",Aradhana TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"82x4d3O2UYeo_4fb-FCCgw","k":"40F3Db1RxXYx3mq9l5lVDA"},{"kty":"oct","kid":"qwmA4JnVX6eM-gL--Vszgw","k":"iOMaut73bhsX3uM9uNQxgw"},{"kty":"oct","kid":"BKY3IBRpXOiwLaV5qhV6XA","k":"rmUuPHe-RGOpQ6_Rdn21jA"},{"kty":"oct","kid":"BjXeFl0EVYSM5E-JY8gbiQ","k":"GdBQOnut526LLq5YeEx_SQ"},{"kty":"oct","kid":"Rm39K0k1W_2k1eG-uVVbQA","k":"T6GeOb1rt2BxlsnGwfN85A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aradhana_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="CVR News" tvg-name="CVR News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CVR_News.png",CVR News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"d2GkX32bX1WwjZnJnOganQ","k":"DXUbnKVOlKiJQuep4EozpA"},{"kty":"oct","kid":"cXWYgvHPWXKvk5VGbYYZmg","k":"0vjYyEqOWRlTUgO66DcruQ"},{"kty":"oct","kid":"wSfATqniVGiC4gXgZHHA2Q","k":"40E4PCmAV4Zy2OwIykpkUw"},{"kty":"oct","kid":"anJhc_7bWNaTamuYj09WYw","k":"2VJ22eJOjdeys_I3joq-mA"},{"kty":"oct","kid":"rOhRXskwXxqQ4JDzSaXmMQ","k":"eg6o08uCQzG25IsAtJiKgQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CVR_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="I News" tvg-name="I News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png",I News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DNNA9p6jU7GLTM-vQ2hAcA","k":"8GjfaAYLb6U_YP-sJI7_dQ"},{"kty":"oct","kid":"kpt8yC1DU8esDWD5iEVfPg","k":"2D7Nm2HaK26lUJexxqmeQQ"},{"kty":"oct","kid":"f4FP41RoVdqCoIRppmeXMQ","k":"IPJvXzTGAha-BTsWgdd5bw"},{"kty":"oct","kid":"DApykM6KVYe4G5CXRdePwA","k":"qmjHD2l9lkZ5XGeA72Wkew"},{"kty":"oct","kid":"2RWjpzFYW9qyeqlUa6B3GA","k":"84P2jyVdmbcD1njFDU11Jw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/I_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="10 TV" tvg-name="10 TV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/10_TV.png",10 TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FMLo5KyXUduXWNpcjxHD5Q","k":"t5ByJGiwG5rcsqM037sqag"},{"kty":"oct","kid":"yLkzKv21XU6V74jSL82pLg","k":"j9YoVREu_UqORztmtxCzuw"},{"kty":"oct","kid":"b-UhTCgbXNKT3p8B_LodLA","k":"qXcYSSErcZxFsS8yty7zuA"},{"kty":"oct","kid":"fsXYrVVRUdWiPXARRK7iZQ","k":"nCDTLelDEnX7oKDrK5p_vQ"},{"kty":"oct","kid":"R4ubj6nxVkGXf1SMXwxsxQ","k":"LDKJmwTPQMtq2V7LEGyiBA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/10_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony BBC Earth HD Telugu" tvg-name="Sony BBC Earth HD Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthTel.png",Sony BBC Earth HD Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BzZtO6dnUma6h5D0OBqujw","k":"mhEpxhnhlZ5rs7ZODbfmeg"},{"kty":"oct","kid":"67yqPZrdX464dbluxJWe4Q","k":"QF9jDjcTBz0d9kPov8mvfQ"},{"kty":"oct","kid":"ontlLhx9XdK3UtoWExcWig","k":"bJPWtvyoalHbF8Bd3IAHEA"},{"kty":"oct","kid":"zpCvTOn6UpydpgK9VybRBA","k":"pBsApjaezXMzBoZkKpKFPg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonyBBCEarthTel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony Yay Telugu" tvg-name="Sony Yay Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYTel.png",Sony Yay Telugu
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://gec-007-jc.slivcdn.com/HLS/d73f8f0e-e44b-4065-904e-91270ca0f80c/lives_show_yay_sabjholmaalhai_S22_ep20_B_bravomadam_20230929T080434.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Divya Vani" tvg-name="Divya Vani" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Divya_Vani.png",Divya Vani
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ZgBnwH_NUGumMnMGDcLbeA","k":"tDxvZa1EtDELl5QGn2v7Eg"},{"kty":"oct","kid":"I7-HghoWU7K0XeByWKebUQ","k":"0201Yl522maM-0oD30Bqyg"},{"kty":"oct","kid":"BBWtG55tUyyJZ7Pd9DIW1g","k":"C41Debex3-hql4GvQXk6FA"},{"kty":"oct","kid":"xwzBITT-Vl-gaYz9wwlG0Q","k":"ohne5z0-kuEm_XQ-2WnpUA"},{"kty":"oct","kid":"x_mJlBedWJy89kyusm42MA","k":"AN7vRTzGQNIHpJcZByoHwg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Divya_Vani_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Hindu Dharmam" tvg-name="Hindu Dharmam" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hindu_Dharmam.png",Hindu Dharmam
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fQAiwgqPVnybgjNiAZMZHA","k":"gJOrp5Eaqd4WW_adHoT5Xw"},{"kty":"oct","kid":"hMAUZpw4VP6V4s4HlaD2XQ","k":"JCoFZDljrbQ8XQ-rHtVPsQ"},{"kty":"oct","kid":"mtyPJifTUeqHxI2JlmZSyg","k":"xe9OzHUUDQDq5SF63_6WiA"},{"kty":"oct","kid":"ssiiQe05VRmOOqMQp49Nhw","k":"CxYCDT53cjmfv2RqqshQhw"},{"kty":"oct","kid":"93XhwpqeV1OemgYOL1cBiw","k":"Gtr2xQTRBL1-W8DUBkNq_w"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Hindu_Dharmam_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Calvary" tvg-name="Calvary" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png",Calvary
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"iFfxGna9UViH9tzknBwlMA","k":"Ux7OLE-w9wnXKFKDc5jOjQ"},{"kty":"oct","kid":"YGL23wZaUL-K_Lfay8QPvw","k":"imDixmoZrQxEcLFDKaj14A"},{"kty":"oct","kid":"-Qt2xbD9WhmCGzFKZP_PUw","k":"RbTdpeGbcMr2akTqCdutYA"},{"kty":"oct","kid":"3O2-2fbfXW-V9KBx_lHEnQ","k":"_pVZwUQ-TsiUfB7nNLxxNw"},{"kty":"oct","kid":"_f0QGYGrU7uXQgV_HWLMog","k":"NcrZmm2kDVzSPcRowG_GkA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Calvary_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Cartoon Network HD+ Telugu" tvg-name="Cartoon Network HD+ Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNHDTelugu1.png",Cartoon Network HD+ Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"PPzbl7gnUTyPiIXHOnWiVg","k":"L8i2Du82NxBRvt5nvn9uxw"},{"kty":"oct","kid":"p7FddIU1WnqwmrkEr09JLA","k":"GBTmBJYUTdfai67Pn-ye9Q"},{"kty":"oct","kid":"t99J9VikXguxfXTJS93rbA","k":"qb6RYVuf5fI4O4SCxWDcxA"},{"kty":"oct","kid":"Mdxl7ho5Wlyva2ktoD3Fqw","k":"fFOlMks29SlPwxcwtr35yg"},{"kty":"oct","kid":"ELKvrwTXWxmkuSNVFaRpIw","k":"EtBPadEUZyAHCm8n2O7vWA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNHDTelugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Maa HD" tvg-name="Maa HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MaaHD1.png",Maa HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BSM1Gj9rXLm4lLEZywD7cQ","k":"FxumICR5EwxP3KmSg8Pbug"},{"kty":"oct","kid":"IxAyAF2KWKyv1lGq3P_P1w","k":"U3J6EoW1-4q90Gg8wQNSBA"},{"kty":"oct","kid":"U4FBepa5WmOhB6AMOQ66JA","k":"xwJ08doyf8QlF5HQrvT7-g"},{"kty":"oct","kid":"2d8RoU-UWNaK0R6bcou0gg","k":"u4x6w35eLxb48NCUZlzQ2Q"},{"kty":"oct","kid":"ueIh5s32W0C-U45VSjWUWg","k":"_Z7HCc3odGP5JVFa4F0-aQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Maa_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Maa Music" tvg-name="Maa Music" group-title="Music" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MaaMusic1.png",Maa Music
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"uv99Ica_Xfq7pG1W6QIeQg","k":"Dl1zCr-CdTuMMZMvEyvpkg"},{"kty":"oct","kid":"g1qA3hnSWRuqay24wM9AKg","k":"Lz6uS1H41aJowGKwT8R_xw"},{"kty":"oct","kid":"fbGCGv7aWve1pYKwIAiZZg","k":"lV9k2FtrBHOwz4qts5rniw"},{"kty":"oct","kid":"WrOo-yopVfqwrf03chgcMw","k":"gCk5ctnfqSbEcF_0UoJSIg"},{"kty":"oct","kid":"zwUdE60AX1C5eCUwJJ_Bwg","k":"IchNIMpnzo9tKUwjr6LTAQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Maa_Music_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Maa Gold" tvg-name="Maa Gold" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MaaGold2.png",Maa Gold
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_nzNeVwRVHOuG2fJuRhMlg","k":"l391W2dLEK-5IYVUMV04JA"},{"kty":"oct","kid":"PCA0pRXFVVycLaIlqAKceg","k":"B_mzzWoFEBIaXqHzo3jfJQ"},{"kty":"oct","kid":"Zioh5GgwVAS07S1uNn4qow","k":"dE-SLGJbz_nv2ojyBUofjg"},{"kty":"oct","kid":"t6ERqS4LUfKl7oi7YN7TSQ","k":"it9imrWNqce2zPMU75ZMDA"},{"kty":"oct","kid":"ia-OFUfoWb-_3inPHsVJZg","k":"Mlt0G_2TPrGA10nJQKepvg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Maa_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="TEST9 HD" tvg-name="TEST9 HD" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TEST9_HD.png",TEST9 HD
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/TEST9_HD/TEST9_HD.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sonic Telugu" tvg-name="Sonic Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonicTelugu2.png",Sonic Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"pP_w78juXlWpWN-mz6VgbA","k":"JwOhcYilF1tNG8tn9-qYaQ"},{"kty":"oct","kid":"-0YJ6YWwXcejmGSXNzdFaQ","k":"SO60XWXD8QKrzpkBG5_3Pg"},{"kty":"oct","kid":"aKZHWSdpVMy7rPstwqyt9g","k":"nx-8d9VJihSpTnfdtHLlMQ"},{"kty":"oct","kid":"jUiAvkMDUkaYhP5ezSKF2Q","k":"rhL3WkKGqhupReSR2h0E5Q"},{"kty":"oct","kid":"nd4ijgZ2W4SoCF9I3QBqWA","k":"16oSva_XCN84GLq3VNTTcg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sonic_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Aastha Telugu" tvg-name="Aastha Telugu" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Telugu.png",Aastha Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"SyWsju8CXBKg69CoqVHu9g","k":"gQKNf0nNeHVCrMlw91VQOg"},{"kty":"oct","kid":"LXY9SxbWWZaEGbW08VPFow","k":"ePHHiS30qS4to_rRlHYv6w"},{"kty":"oct","kid":"qt0QFAw9Wri_3wwIzX7RAQ","k":"x5Xw0xZxjaGjuplDU68B2g"},{"kty":"oct","kid":"RAo3cGz2W7iwp43FR2f_NA","k":"8NMhLQI1YA10ZLc1pdwOEA"},{"kty":"oct","kid":"3-ySv7gGW3-KbsO6G0pCnA","k":"O5LdBHPGPXrNJMthh7z0xw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aastha_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Studio One" tvg-name="Studio One" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Studio_One_1.png",Studio One
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"sKa3oYQuXga0zJyGmC7lkQ","k":"kuddoDluv-JLQ4LApWhGnA"},{"kty":"oct","kid":"sBYrp-S2Xk6LiY6vrU_tZw","k":"ggfq9j48ROVETuetkBLOZQ"},{"kty":"oct","kid":"SIKGbwnBV1W012V3fsx_Ig","k":"e9MXu63iEkSvcUMzFtszcg"},{"kty":"oct","kid":"D3eerQx2U02XWv1JwNtwYw","k":"5ZGCYsR2CuWXJFx5M85LwQ"},{"kty":"oct","kid":"o001LLZpVZWs5y8NOL0DyA","k":"T0S6raBIOQhlaEKDgJ228A"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Studio_One_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="DD Yadagiri" tvg-name="DD Yadagiri" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Yadagiri.png",DD Yadagiri
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"cfoqV_K2VXWtmAY4KDqM3g","k":"jtqj7Iyh6gaHRsc3hN0HoA"},{"kty":"oct","kid":"HKxh-OIqUhKTEg6Mu8g4cQ","k":"S2YEJe6JfNJOGb31H3Cw3g"},{"kty":"oct","kid":"vHKtfqGZWECEmrFu-Umo-g","k":"bZY0gACb5Mf7NHKvti_h1Q"},{"kty":"oct","kid":"WcSO5OGCWzifk3m59e5clA","k":"NifoQsCZ4RqN9oXEDVzWdg"},{"kty":"oct","kid":"OsV9kzy7Wi-5jV7daJBGUQ","k":"-MaBvcnC6TUfngB75B_-Jg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Yadagiri_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Cinema HD" tvg-name="ETV Cinema HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema_HD.png",ETV Cinema HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HIZ60w1sWy2aOVHKMV5EUg","k":"L4lmDPKU7vqyZnhOhocY8w"},{"kty":"oct","kid":"vndOChSRWx2TkVDF9J_eKQ","k":"9b7h8DJZoyzFJ_OwEMkZRQ"},{"kty":"oct","kid":"mj875cLRUzSgRjoNNrKK4A","k":"yqOIf4zMWG1muGa_CT2Xag"},{"kty":"oct","kid":"NAiFfXBbVbexv9LIx5Q4cg","k":"R1NPdIFqCzxMuPP1_Da97Q"},{"kty":"oct","kid":"u37RNLwMUHa5D_LWwtKwNQ","k":"s_6K78xWP90ZcNV4iNoZRg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony Ten 4 HD Telugu" tvg-name="Sony Ten 4 HD Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_4_HD_Telugu.png",Sony Ten 4 HD Telugu
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony Ten 4 Telugu" tvg-name="Sony Ten 4 Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_4_Telugu.png",Sony Ten 4 Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Q6cxsbeiVUSt32F9o4B5RQ","k":"WVlcecWRTDo0zj03FN5Rog"},{"kty":"oct","kid":"5o_84vKnV2il9c3g5lxBgQ","k":"B69Nssu_mF88_4pzIJ1LYA"},{"kty":"oct","kid":"ydPUJxyHXpm5XuL7tG9Ywg","k":"L-jK8hLbjXKMaVPtTIIFYA"},{"kty":"oct","kid":"14I9qpL2XOWmTVZyGNPB2Q","k":"Tc0lJfdcEVleXpFltY4nRA"},{"kty":"oct","kid":"uLwj3FvpWTOUlu1k5VLOHw","k":"qb30qUlecqQ7DuGutl7rvw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Ten_4_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Studio Yuva" tvg-name="Studio Yuva" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Studio_Yuva_Alpha.png",Studio Yuva
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"KRx-77hxWVygARU64pXWyA","k":"-qTI4yWriwCs8FO4lH1P8g"},{"kty":"oct","kid":"F84p9lD-X_6mQteCqTt4cw","k":"gw8rqXvR8cRaKE8mKi_X4A"},{"kty":"oct","kid":"_ONLSZzGWqmtvxlz6l0WxA","k":"4WXeLIONSFNOH_YppvcS5A"},{"kty":"oct","kid":"zJFxs2EkX9ecAr9nvRqfMA","k":"4xWbeG-3c4QtgUjK9Ctwug"},{"kty":"oct","kid":"_ihxE0a1UmOcOVYEtmc6gg","k":"r4Cs_BOt-Qzs6_iIIM5OdA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Studio_Yuva_Alpha_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Pogo Telugu" tvg-name="Pogo Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo_Telugu.png",Pogo Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WD1Zf7fPXa-WW5F4ezfpXg","k":"YSTwj_7x_DqOGA4oPzf3oA"},{"kty":"oct","kid":"tfqHNlt7VrSL_rf-xvsgiA","k":"A309H3tXdHUbuq3P5i3COQ"},{"kty":"oct","kid":"kPRU_hbpXLyVeYLb89w4-w","k":"x-B_srp9JeeMkpSJGfOL5g"},{"kty":"oct","kid":"hpArYreOXfGwgX96YHEeVA","k":"4kG5bVGRfHufJySSnbXxhw"},{"kty":"oct","kid":"djsJ05OkUPODiTlc89ZlyA","k":"w31wuBn9jA0jjQGifcFFaQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pogo_Tel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV HD" tvg-name="ETV HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_HD.png",ETV HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kJMlUAriUjuqhkz3gsms-Q","k":"pbWMLxD1ajptIbAF4qjf8A"},{"kty":"oct","kid":"vfMTHsY6Xs-vscIybY3BgA","k":"20N4oeqz3xbABIEcdxPPpQ"},{"kty":"oct","kid":"uVksDYMBXN2iHZ6adjWvxA","k":"MqKmQvQe_msY6tRWJrvrlw"},{"kty":"oct","kid":"rvykU4A5XDqsPd0j23lrTQ","k":"0WkQz_ETAiNhmKD-gwwrUQ"},{"kty":"oct","kid":"3EN5v8wGWSSiGcBhiT9TGw","k":"h21Xbk-Lc7TbSJAY5cEYrA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="PMC Telugu" tvg-name="PMC Telugu" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PMC_Telugu.png",PMC Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"J10gSFilVsqrYxyRDzywQg","k":"Oocsej2uS2nRZBFFizL7Sw"},{"kty":"oct","kid":"-skDcSUhUuyxYQ4z1atnhw","k":"OLvx2ZD5QlLxTiV0G1iVgg"},{"kty":"oct","kid":"yecyQWvbXGK9PoywZIOPKg","k":"u3_OMW9FI5bRojcry-s1xg"},{"kty":"oct","kid":"SFKydwLyVB-2JO-zYWSNlw","k":"c59oyOXrMxdoL5dveQVI0g"},{"kty":"oct","kid":"GEVEVzvuWGio3LQvYJ4stQ","k":"ohmkUlmaR1fwfvsM80vJyw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/PMC_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Swatantra News" tvg-name="Swatantra News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png",Swatantra News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"S2B4XHEbWimHmxnIhgrMSQ","k":"-j8YYFkFkJYNdGJUwVcU9w"},{"kty":"oct","kid":"C-rVJNB9Up-CmAB063Tsfw","k":"l4SMjL2ZQ5huOT9c6iDKwA"},{"kty":"oct","kid":"KYwcSVnMXpyNBNqYR6Rm7g","k":"L9W6QLbBDCGMSLroUZRCBw"},{"kty":"oct","kid":"g6G7JFvEXwurdmgJ4L0aQA","k":"fBhmjLMc5VZmVxIrQw6EPQ"},{"kty":"oct","kid":"GmigJvdfUmqPMA4MeuWsUg","k":"doPIh_NkpQ1mm2lFXIuXwQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Swatantra_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Prime 9 News" tvg-name="Prime 9 News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png",Prime 9 News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zcZnuvhBXtGh2Nf1vc_-7Q","k":"cdjkjWih8-A4blptips63Q"},{"kty":"oct","kid":"kJswUjH2XxSbsxXAmhiKgQ","k":"pMPJegebT5M1wJ_tAfAgGA"},{"kty":"oct","kid":"muP7JALTXjiazqIEoWQHDQ","k":"If3GkmVXVoRd5YLx4ZYT_g"},{"kty":"oct","kid":"uV-x3WkPWZyAXI-TphlstA","k":"hb159rU53_4jrWuxdb9Ueg"},{"kty":"oct","kid":"mZ66A4H1Urq_5Y9Au_aPZg","k":"M9BZtqXHepU0Jj_Dll10fA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Prime_9_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Big TV" tvg-name="Big TV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BigTV1.png",Big TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"bOnXR85QVJeLXof89jHpdQ","k":"gMUWfcG7xirwwHfTw_sqjw"},{"kty":"oct","kid":"gL3bYT4vVOC4DOnK2FDuLg","k":"DabyBC0WXY9dVf4A2r9lSg"},{"kty":"oct","kid":"QgEbUH86VPSLQgUcW1kZCQ","k":"qMtl0DHitU8khq4Z2kagwQ"},{"kty":"oct","kid":"68k-tDf8W9u5FmEkNtT9oQ","k":"VCvCgt1Efpn99WQF0ND6Tg"},{"kty":"oct","kid":"YcfzlP30UAmx2eiXUnrGXA","k":"ibzyspTVs--ORj3vW_FFAQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Big_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Mahaa News" tvg-name="Mahaa News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahaa_News.png",Mahaa News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Md3MCceUWgSzIo3rxR7lyQ","k":"h-SjoBiUyFSkDMoEXRmFBw"},{"kty":"oct","kid":"Z-TIQa1QUbyjqZHlFgvTTg","k":"4NDKLOZ1iJY9jCQwDBJpow"},{"kty":"oct","kid":"II46T6I-XVGOojh93xCmBw","k":"xnCwGeZ1p0JNZlfFcPht7Q"},{"kty":"oct","kid":"aeOD0z1pUKCzLA68PvHAOw","k":"FK72NzqrZ6vb5MfGI6kROg"},{"kty":"oct","kid":"jyFyLxgOWWKd6_kdQsYApA","k":"Zuow2tZxzql8RyZBre2Lbg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Mahaa_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="99 TV" tvg-name="99 TV" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/99TV.png",99 TV
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lnnGVbNDWoewY4w93BTgmA","k":"xBNmGANLKH23aDohQTWQkg"},{"kty":"oct","kid":"A5SjY9bZUk6KtLN4BJVXGQ","k":"oiQghtCz9ovaMHLmpCSQ-A"},{"kty":"oct","kid":"iDeRfeB2V-KRqaXpXe9W_w","k":"r-yFaGCmxtvo71YfiyWTLg"},{"kty":"oct","kid":"qrUocD7kWdm3N3vxShyBSQ","k":"6-5KWcog9Br7-asNhYM1ww"},{"kty":"oct","kid":"9KviVm2nXLSWHxo1Psit_A","k":"0D5O5znl3otuM3UXoMAZ3Q"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/99TV_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Plus HD" tvg-name="ETV Plus HD" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Plus_HD.png",ETV Plus HD
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"xCoh7N_OUPG2WGLgxxds8A","k":"f4zF3Aj0kn43fihD-rxNjw"},{"kty":"oct","kid":"YhWsyIJHWGqGdTP8kbHD6w","k":"scbpUZN0GweuD_UW259D9g"},{"kty":"oct","kid":"bcDZsmpOX1KJnxc2vbsMNA","k":"T4o3Be8VGvncICPhX1gWaw"},{"kty":"oct","kid":"XmFEczxVV9ORN3yzdMa6cw","k":"7S0ZPCCACkJiMNAl26tjdA"},{"kty":"oct","kid":"ldr-au3sUgi7RvsS82P1jQ","k":"FK6SmlNCyL_2HeaEGvy4ag"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Plus_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="News 360" tvg-name="News 360" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_360.png",News 360
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Fu_r7tWUWUKl_588Dgbz1w","k":"My2HWnu3h8YcYYn1GiCOAw"},{"kty":"oct","kid":"VdpCTsOCVqq5wfW0STAaXg","k":"L_wLALzcJzHbFPgmqsbVrQ"},{"kty":"oct","kid":"m3igZhqMURy-S_RJwAwF9g","k":"bq75Eg1G4PMa5UprJ1vsOg"},{"kty":"oct","kid":"p8mUc50fWbWUuzW2S8_4CQ","k":"mbeHtq24RnYawtS3CMq8BA"},{"kty":"oct","kid":"MStDBrB5WVaXsYSSot-h4w","k":"SEvNYHjFkuhQpAaSZAqzlw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/News_360_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Zee Telugu News" tvg-name="Zee Telugu News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTeluguNews1.png",Zee Telugu News
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"jgRloHCaVI-VdSBqDxGTLg","k":"xkH-w-U3JgD5Ronhb_XBAA"},{"kty":"oct","kid":"uis6CtHcUSuyf5YUDZQzVA","k":"kfo9ej_ybURpsD9duQvxFQ"},{"kty":"oct","kid":"wYwM4JIpXC-3v6wUiW52Mg","k":"1BBp1MqqcYGwFhTmmMJjhA"},{"kty":"oct","kid":"b_IE-CS8Xw64wlCARZVvbg","k":"yNi_pqPLM6d6X0cUTYYaAw"},{"kty":"oct","kid":"LzsO6Eb3WDquthjIeMwGSg","k":"BwjdHbjYriBS7iPZ_RZovQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_Telugu_News_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sai TV Telugu" tvg-name="Sai TV Telugu" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sai_TV_Telugu.png",Sai TV Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Tdc5Fo9dVdCEiSZedksbjg","k":"cVWXFBpljy_kbw9HAGXVwQ"},{"kty":"oct","kid":"LDJUm_vRW_KRy_8CL2gSrA","k":"n0o5JJ_kPES7Jlz6qSYu7Q"},{"kty":"oct","kid":"tbIUzDRxV6SbbrbIZxrOHQ","k":"Ru1-V_biZuDrKF5nIJcN5w"},{"kty":"oct","kid":"krkRqpwoWh6514c_sywVdA","k":"DGbR257nskcA0vMPkRRHmA"},{"kty":"oct","kid":"ODOtpDXwXEWER_cezEVPDA","k":"rBlCpAzuq8eUFXKzrTVkEw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sai_TV_Telugu_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Mahaa Max" tvg-name="Mahaa Max" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahaa_Max.png",Mahaa Max
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4tGSsxWQW82pX4WA9YegjA","k":"8szdfiMZ3vUdNiun1SyAuA"},{"kty":"oct","kid":"IfndwW4oWaOTVFNMc-x2bQ","k":"LkGftHQoL8RxloOXNNbl7g"},{"kty":"oct","kid":"Y2kfvN-oURCd6cW2qFD9OQ","k":"B-2VxcHMaNgF0yN8sv_U0g"},{"kty":"oct","kid":"W9peSdQOXPajKpjMH0YeRA","k":"cBHAz_Xrn-rVd59c2i17bQ"},{"kty":"oct","kid":"MGTXF0_JU_OEDoDqFDI4tw","k":"196GC9W_LwENe9HGPgzarA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Mahaa_Max_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Telugu Naaptol" tvg-name="Telugu Naaptol" group-title="Shopping" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Telugu_Naaptol.png",Telugu Naaptol
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Rd4CwyKoVLqTRwNduudIxw","k":"VLFO8XqMTtFUh1aMpOI9Mg"},{"kty":"oct","kid":"wTQge_I4WZGf5o1n6yb5lA","k":"bUBs-4yyfYDreQDKXGqSAg"},{"kty":"oct","kid":"tSXW04G0Wu-tbW0T-hSWrQ","k":"80t1inzg7G2zaHgkM6KloA"},{"kty":"oct","kid":"ZwSQklWuWs2XpyYOksuYPA","k":"5vQ-M2ZuN7jXbfSmnCHHGA"},{"kty":"oct","kid":"8UhCSP71WVyhQnjMO280BA","k":"iCvUmAWTfIcOs66CJ0JKhQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Telugu_Naaptol_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Animal Planet HD Telugu" tvg-name="Animal Planet HD Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetHDTel1.png",Animal Planet HD Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"RBDAdAO2VaO1G-YzQGn9Hg","k":"KsphF31U-OKRMrvVjzZcsQ"},{"kty":"oct","kid":"kRQSNzxCULizHzpAiDZ5fA","k":"i8iZFook80ZSNkU7SWf-gA"},{"kty":"oct","kid":"ClowYiH5UlKsicJOrUV99A","k":"gY8r2kxvp55_SKoD5qGxjQ"},{"kty":"oct","kid":"oyC0IBMqVNWInXy-stP8sA","k":"PoczCwesP-i5D1O2PFK3Uw"},{"kty":"oct","kid":"vdBKeTxXVg-TQKqWACHBrQ","k":"AetX6MH7a9qDS0m6fcclrg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/AnimalPlanetHDTel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Animal Planet Telugu" tvg-name="Animal Planet Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetTel1.png",Animal Planet Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FUHTmq8AUnS17SMjySTg6Q","k":"VmKeE5848gQIdUCSFp5S6Q"},{"kty":"oct","kid":"DJb5a0g1XriCHAP-ImhjAQ","k":"bnngH6Ztbyluza9c20nxjw"},{"kty":"oct","kid":"1FZyv5TpUTG331P0noFE6Q","k":"27k119NcII83Ppm4AQvesw"},{"kty":"oct","kid":"KbaHlUdJXuOzOVU412nZxg","k":"iWd3NLhVsJYgmp5X9p201Q"},{"kty":"oct","kid":"GTOIC6PTUlaUowfRYnbFBA","k":"nTmID1UDAKF-gU9ID8wcnQ"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/AnimalPlanetTel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Itivali Varthalu on JioNews" tvg-name="Itivali Varthalu on JioNews" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Itivali_Varthalu_JioNews.png",Itivali Varthalu on JioNews
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/Itivali_Varthalu_JioNews/Itivali_Varthalu_JioNews.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Mahaa Bhakthi" tvg-name="Mahaa Bhakthi" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahaa_Bhakthi.png",Mahaa Bhakthi
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"LC_xR180XBCTcESH47Ao7g","k":"2fADJRnE3nmZibrnLsGdMg"},{"kty":"oct","kid":"FZxVJtZnWyCcvfsiNI004g","k":"S5C_TAU1SeZfG3BoZvCHLg"},{"kty":"oct","kid":"2IF3jcPkXd-QqA0VTFWBlw","k":"2Dwdg0LbYbRnrFUwgAWCow"},{"kty":"oct","kid":"b0dsF1AlUDOoZiFg4KfjRA","k":"Vn3iJiwlrYQ7amrcSvIzvQ"},{"kty":"oct","kid":"QSsb5ucYUdCbtzuLjj_aYA","k":"pBOanobaByYTOmTDRFVlQw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Mahaa_Bhakthi_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="T SAT Nipuna" tvg-name="T SAT Nipuna" group-title="Educational" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tsatnipuna.png",T SAT Nipuna
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="T SAT Vidya" tvg-name="T SAT Vidya" group-title="Educational" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tsatvidya.png",T SAT Vidya
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Gospel TV" tvg-name="Gospel TV" group-title="Devotional" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/gospeltv.png",Gospel TV
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/gospeltv/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony LIV Sports 4 Telugu" tvg-name="Sony LIV Sports 4 Telugu" group-title="Sports" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyLIV_Sports_4_Telugu.png",Sony LIV Sports 4 Telugu
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Discovery HD Telugu" tvg-name="Discovery HD Telugu" group-title="Infotainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryHDTel1.png",Discovery HD Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0TbWRIb6XnONhi1D0SbRpw","k":"kQEuMO4qMnHONiBDxGlfyw"},{"kty":"oct","kid":"LEFAF2j5VRG-Fqo_unSURA","k":"MLPjP9o6s0eSC0sPHTyezw"},{"kty":"oct","kid":"5FgAnnEUUleqr0e9IXFdmw","k":"CgNu7WS0Vbj_wLKmnZsogQ"},{"kty":"oct","kid":"JhSstf97XLOPSnhSCGjKCQ","k":"EQBU_FB8z1RsxP3oW2mmug"},{"kty":"oct","kid":"yI77JV3NUGSAQYS540nVyw","k":"nppJ5JJrJ19UQhHnFSNjMg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryHDTel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Discovery Kids Telugu" tvg-name="Discovery Kids Telugu" group-title="Kids" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryKidsTel1.png",Discovery Kids Telugu
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fq9vMSyoXICgwTvNbzzMRw","k":"T2FjUHMZmJOa3tesdd77cA"},{"kty":"oct","kid":"L_OpDDl9XquLhhzEQ6x64g","k":"Fb9fdloJizb6CH0NacD5ng"},{"kty":"oct","kid":"TcPxZwABXUaxcGWFwPnj4A","k":"OGwt6tqsNcVmEl49QvIGVQ"},{"kty":"oct","kid":"5QS8v3dJWYK7JJ3AcnBp_A","k":"Wmj6X4SpEF0_wxvhoooB3w"},{"kty":"oct","kid":"XrCJvI4XX6mUoDpfvbbjDg","k":"ZV7voKLb2LSSrV8mzKuYxA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryKidsTel_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="Sony Sports Ten 4 Telugu STB" tvg-name="Sony Sports Ten 4 Telugu STB" group-title="Sports" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonySportsTen4TelSTB.png",Sony Sports Ten 4 Telugu STB
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"tp5SQT3gXT-ebgoRmx7Grg","k":"3vkON7ShTXsHcNz6PjKdwA"},{"kty":"oct","kid":"55iOVlIpVhaCzHN0CXwxXQ","k":"rNo7gV_PgmQqmYGqGY4oRA"},{"kty":"oct","kid":"qcNYCkzGV6OoztCkpZyT9g","k":"beDpCVhqRpDS92NJm9Rq_g"},{"kty":"oct","kid":"W-syjFRTUpaCPLEp0kv8SA","k":"oLMsRIw9OHfU1blA5nbQlg"},{"kty":"oct","kid":"KEzAxPQ7WxO9QbSF3LvfMw","k":"sAdL7T4nNFSNbfLY-Lq6Bg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonySportsTen4TelSTB_MOB/WDVLive/index.mpd?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV News" tvg-name="ETV News" group-title="News" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_News.png",ETV News
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_News/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Beats" tvg-name="ETV Beats" group-title="Music" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png",ETV Beats
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Music/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="ETV Josh" tvg-name="ETV Josh" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Josh.png",ETV Josh
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Josh/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c
+
+#EXTINF:-1 tvg-id="TeluguOne" tvg-name="TeluguOne" group-title="Entertainment" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/teluguone.png",TeluguOne
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/teluguone/HLSPartner/index.m3u8?__hdnea__=st=1797983364~exp=1798004964~acl=/*~hmac=22a592917a0d3dff2ad59995c3a26d9745b8044a651a0d3a30b95a44c665746c

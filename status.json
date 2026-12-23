@@ -1,0 +1,223 @@
+{
+  "updated_at": "2026-12-23T02:54:18Z",
+  "playlists": [
+    {
+      "name": "jiotvplus",
+      "file": "jiotvplus.m3u",
+      "channels": 220,
+      "upstream_date": "Wednesday, 23 December 2026 at 07:23:36 am",
+      "ok": true,
+      "route": "http://114.69.225.6:83",
+      "latency_s": 15.51
+    },
+    {
+      "name": "jiotvplus2",
+      "file": "jiotvplus2.m3u",
+      "channels": 220,
+      "upstream_date": "Wednesday, 23 December 2026 at 05:34:07 am",
+      "ok": true,
+      "route": "http://114.69.225.6:83",
+      "latency_s": 8.03
+    },
+    {
+      "name": "jiotvplus3",
+      "file": "jiotvplus3.m3u",
+      "channels": 1156,
+      "upstream_date": "Wednesday, 23 December 2026 at 06:45:04 am",
+      "ok": true,
+      "route": "http://45.195.91.59:8080",
+      "latency_s": 3.85
+    }
+  ],
+  "totals": {
+    "raw_channels": 1596,
+    "unique_channels": 1229,
+    "duplicates_removed": 367,
+    "hd_channels": 162,
+    "with_logos": 1229
+  },
+  "tokens": {
+    "with_expiry": 1229,
+    "active": 1229,
+    "expired": 0,
+    "earliest_expiry": "2026-12-23T05:49:24Z",
+    "latest_expiry": "2026-12-23T06:54:25Z"
+  },
+  "stream_types": {
+    "mpd": 1032,
+    "hls": 197
+  },
+  "drm_types": {
+    "clearkey": 1028,
+    "none": 201
+  },
+  "groups": {
+    "News": 322,
+    "Entertainment": 219,
+    "Devotional": 145,
+    "Movies": 115,
+    "Educational": 85,
+    "Music": 78,
+    "Infotainment": 73,
+    "Sports": 72,
+    "Kids": 70,
+    "Lifestyle": 31,
+    "Business News": 10,
+    "Comedy": 4,
+    "Shopping": 4,
+    "Business": 1
+  },
+  "languages": {
+    "Hindi": 381,
+    "English": 235,
+    "Tamil": 118,
+    "Telugu": 107,
+    "Malayalam": 63,
+    "Kannada": 59,
+    "Bengali": 57,
+    "Punjabi": 52,
+    "Gujarati": 49,
+    "Marathi": 43,
+    "Odia": 22,
+    "Assamese": 17,
+    "Urdu": 11,
+    "Bhojpuri": 10,
+    "French": 3,
+    "Nepali": 1,
+    "21": 1
+  },
+  "splits": {
+    "hd": {
+      "file": "channels/hd.m3u",
+      "count": 162
+    },
+    "groups": {
+      "News": {
+        "file": "channels/groups/news.m3u",
+        "count": 322
+      },
+      "Entertainment": {
+        "file": "channels/groups/entertainment.m3u",
+        "count": 219
+      },
+      "Devotional": {
+        "file": "channels/groups/devotional.m3u",
+        "count": 145
+      },
+      "Movies": {
+        "file": "channels/groups/movies.m3u",
+        "count": 115
+      },
+      "Educational": {
+        "file": "channels/groups/educational.m3u",
+        "count": 85
+      },
+      "Music": {
+        "file": "channels/groups/music.m3u",
+        "count": 78
+      },
+      "Infotainment": {
+        "file": "channels/groups/infotainment.m3u",
+        "count": 73
+      },
+      "Sports": {
+        "file": "channels/groups/sports.m3u",
+        "count": 72
+      },
+      "Kids": {
+        "file": "channels/groups/kids.m3u",
+        "count": 70
+      },
+      "Lifestyle": {
+        "file": "channels/groups/lifestyle.m3u",
+        "count": 31
+      },
+      "Business News": {
+        "file": "channels/groups/business-news.m3u",
+        "count": 10
+      },
+      "Comedy": {
+        "file": "channels/groups/comedy.m3u",
+        "count": 4
+      },
+      "Shopping": {
+        "file": "channels/groups/shopping.m3u",
+        "count": 4
+      },
+      "Business": {
+        "file": "channels/groups/business.m3u",
+        "count": 1
+      }
+    },
+    "languages": {
+      "Hindi": {
+        "file": "channels/languages/hindi.m3u",
+        "count": 381
+      },
+      "English": {
+        "file": "channels/languages/english.m3u",
+        "count": 235
+      },
+      "Tamil": {
+        "file": "channels/languages/tamil.m3u",
+        "count": 118
+      },
+      "Telugu": {
+        "file": "channels/languages/telugu.m3u",
+        "count": 107
+      },
+      "Malayalam": {
+        "file": "channels/languages/malayalam.m3u",
+        "count": 63
+      },
+      "Kannada": {
+        "file": "channels/languages/kannada.m3u",
+        "count": 59
+      },
+      "Bengali": {
+        "file": "channels/languages/bengali.m3u",
+        "count": 57
+      },
+      "Punjabi": {
+        "file": "channels/languages/punjabi.m3u",
+        "count": 52
+      },
+      "Gujarati": {
+        "file": "channels/languages/gujarati.m3u",
+        "count": 49
+      },
+      "Marathi": {
+        "file": "channels/languages/marathi.m3u",
+        "count": 43
+      },
+      "Odia": {
+        "file": "channels/languages/odia.m3u",
+        "count": 22
+      },
+      "Assamese": {
+        "file": "channels/languages/assamese.m3u",
+        "count": 17
+      },
+      "Urdu": {
+        "file": "channels/languages/urdu.m3u",
+        "count": 11
+      },
+      "Bhojpuri": {
+        "file": "channels/languages/bhojpuri.m3u",
+        "count": 10
+      },
+      "French": {
+        "file": "channels/languages/french.m3u",
+        "count": 3
+      },
+      "21": {
+        "file": "channels/languages/21.m3u",
+        "count": 1
+      },
+      "Nepali": {
+        "file": "channels/languages/nepali.m3u",
+        "count": 1
+      }
+    }
+  }
+}
