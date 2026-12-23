@@ -1,356 +1,356 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Wednesday, 23 December 2026 at 06:25:38 pm
+#DATE: Wednesday, 23 December 2026 at 10:19:31 pm
 #EXTINF:-1 tvg-id="Zee Kannada" tvg-name="Zee Kannada" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/27/60/300318_1750316485249_l_medium.jpg",Zee Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=8e3654e381e254b4bfd27d1a306582e5:e526b95e70ce4570070f2c93987480ad,e6d1d23bff9755eb9885017d4feb81f9:0582e60da3189cdba260671b39852a6a,8e64f4ef258751bcaf2453dde5c09f76:42136888dc98ca651b475fca6d6e6f89,927f1ee540d65cc5b495e71da5c4157d:e5295306e02856fd109f65682bb74733,03f288791fa85961bf84d055a21a4885:b8894b72c8eaa9bdbb0553b276f0c71c
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=6a24283b4e140ea82173c19dd69ac90511f755e3caa850aea7b912af976b8b0d|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=6a24283b4e140ea82173c19dd69ac90511f755e3caa850aea7b912af976b8b0d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=8e2f8a8bcd6908cd15ba1745b7b4633713085b37e38d03f649e9000cb84d2d82|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=8e2f8a8bcd6908cd15ba1745b7b4633713085b37e38d03f649e9000cb84d2d82&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Power HD" tvg-name="Zee Power HD" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/30/22/300488_1757404126262_l_medium.jpg",Zee Power HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=9e3738b60d4b51cbafd4d3d23d4eec11:8c0304153e927e7a230c272fee7140e1,5411e462c9885b42824a284ade093e9d:2b0de3a72666ea6e9287b33a15629e46,7358114c3c6e5fd9b368d0643b0e71a7:50fa63fedfabf3596d18bd4222bf19e9,569ae734a8d952b3bc572a939aaeca0e:ec992346d3fa42b58f938f551e37b908,0194eda326dd53cc8798e2e4e1299c79:d25d3211bc57554bfdb615d4445d14ee
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=66af5b9d774e719185d98d4abfe799a515a61bac13bb65c444b9768b41877903|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=66af5b9d774e719185d98d4abfe799a515a61bac13bb65c444b9768b41877903&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=3e5a91c3f1b68bb75ad61ad1f88ed5945bf923413ff929264195a4a9b3b0a258|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=3e5a91c3f1b68bb75ad61ad1f88ed5945bf923413ff929264195a4a9b3b0a258&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Super" tvg-name="Colors Super" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/imagespublic/44/96/301175_1643921051725_l_medium.jpg",Colors Super
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=5d802a9be7e35057abc3bf894fca528c:b1c2b5962a67416210542ec30058b270,cfe4f5b72f925715b7d0705d590161b0:a0cb8cf9fb48a3fe6e0a8f306704d775,a65db4c3103e5f54a45306b16b46460f:a6d0068ad3ccc932b0c5d1d11f897332,5d1da26dd8f75a8687c702c2752bd528:7fd2dcc6a06fdb092720c44278b49714,43620e49b07853b29761ab7a74e3cdcc:09488fa9fac1f6f4eeb74df79c02ca59
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsSuper_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ColorsSuper_BTS/WDVLive/*~hmac=0ac73e2c101f717bc8ee62cf10c660c7e2d13502621c89d25dfa144f86970219|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ColorsSuper_BTS/WDVLive/*~hmac=0ac73e2c101f717bc8ee62cf10c660c7e2d13502621c89d25dfa144f86970219&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsSuper_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ColorsSuper_BTS/WDVLive/*~hmac=d28096e9b2c191bb9ebff2edb1cd55282c90dcb22fae6e4671955cf42ac1b13b|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ColorsSuper_BTS/WDVLive/*~hmac=d28096e9b2c191bb9ebff2edb1cd55282c90dcb22fae6e4671955cf42ac1b13b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Kannada Cinema" tvg-name="Colors Kannada Cinema" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/imagespublic/35/90/301382_1683103579963_l_medium.jpg",Colors Kannada Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=6d6580ebcef954b6aeba52718a0d851a:2cc5026e179cbe521c46edea8d35f629,061b4b980c0a5798a098f790f0b9ef7b:be1a1348d7669776e128212982c87456,5964b3b9eb875b50a80af10e2be5c35c:3f837a8bdfca540c49e93815d122f4d4,b64c72043c4d5c7f9470518ccd5bc369:8eaf9608cfb4ef41c7b7523898509ba8,c0e105136867543597362b82e94f9702:6bb9c94f81571f568c87115d3d1a6972
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/*~hmac=574d7158da90121ace0e52ca87f7fbdbf15cbe28f24e32f966d99657e340f5f9|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/*~hmac=574d7158da90121ace0e52ca87f7fbdbf15cbe28f24e32f966d99657e340f5f9&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/*~hmac=5727d0c827c0c01857b19b8bb10faf205c62305495e5f39810780b29925b8c4d|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/*~hmac=5727d0c827c0c01857b19b8bb10faf205c62305495e5f39810780b29925b8c4d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Kannada HD" tvg-name="Colors Kannada HD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/imagespublic/43/38/301544_1696232891833_l_medium.jpg",Colors Kannada HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=c69f3d522275592393b6c1f0d3fb191c:963ba016c8bbe15c5a74dd523e7e8bb1,a9f88d07e9b351e7a72e013fe1434d25:5c81ade510a8623cdb065eef5913a42a,d790665cad105ceeb05ad1bba9924289:4940e75f86da4661e03967bb912b5e7e,4a64ec4036d3592b821c8f4a12eaa36b:aaf16549d3eb0c2b488891ffe4c0564c,6b35e9007e415eca850f98bc58c2bc69:7b4d992241ee9a0746234b92c5712a37
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/*~hmac=3f59962c53086f04f9b3f909dab944531fa6bfaa116e3b618bd049b3efa6ddef|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/*~hmac=3f59962c53086f04f9b3f909dab944531fa6bfaa116e3b618bd049b3efa6ddef&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/*~hmac=20d9d9a0391370160acc1613b72afdaeb261dbdf6ea9ef44224c730ff53454da|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/*~hmac=20d9d9a0391370160acc1613b72afdaeb261dbdf6ea9ef44224c730ff53454da&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Suvarna HD" tvg-name="Star Suvarna HD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/81/94/301974_1753190228953_l_medium.jpg",Star Suvarna HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=2980da66a65857bdb73b22ae52e3ac1e:9795fd62ab1adf9b92f420566d333c49,3a5c07afbe1a54c390562bae7da4a158:488ff514f90341fdae2dd1681d72fbe3,5f278dd471d3539e95a1ec6c78b2c637:3e6b3e611c3b89b37b9d6b670e7a119e,97792c76864d5b9496804cb8ba5124bc:37fc8a85a817ac5266f65f2ea24ee8b0,709f67c49c6a5e83bae21a060fc48677:9460b6909a93ab03f4a9e4e8900545d1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Suvarna_HD_BTS/WDVLive/*~hmac=ff748e984ac82258bf7915ebf25930e9c3040621eaff3ffb67e82e0a9fa8b44f|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Suvarna_HD_BTS/WDVLive/*~hmac=ff748e984ac82258bf7915ebf25930e9c3040621eaff3ffb67e82e0a9fa8b44f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_HD_BTS/WDVLive/*~hmac=1116ecc6a18d7c04321f6d68acb30013857772b16d8b7f365bba2f4dc6471485|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_HD_BTS/WDVLive/*~hmac=1116ecc6a18d7c04321f6d68acb30013857772b16d8b7f365bba2f4dc6471485&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Sports 2 Kannada" tvg-name="Star Sports 2 Kannada" group-title="Sports" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/11/37/301993_1753188280006_l_medium.jpg",Star Sports 2 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=c1ef762b00a35caea7dcafe355b09610:16538c004d246559a88cba2b57b55857,03962c6586ce5c0db61cd22ea796bb85:06bbcc9cddd4148a754320d5bc8378b8,176a62f9913a554b98a15979c28e2cb7:d482f78bfc4cbfee74b80f0ffdf66d4c,3d52a45ec0f45503a376421d69fba185:1db0ffdc619c49dc048ceb4fffb190c2,30759c7ff28f563d94370739cdd1f31d:a4ea0cf50335265759e68660b2b2e61c
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=3f05528bfc1925a12876a207ee683e5d55351687e9f9dc52af53a4227093e8c8|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=3f05528bfc1925a12876a207ee683e5d55351687e9f9dc52af53a4227093e8c8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=62734792d968ca6b043447bd4c592138bcc9a869f5f71dc245a4bd339b0d0676|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=62734792d968ca6b043447bd4c592138bcc9a869f5f71dc245a4bd339b0d0676&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Suvarna" tvg-name="Star Suvarna" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/87/78/302080_1753202974933_l_medium.jpg",Star Suvarna
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=93beed28e41e5184a5766e942e04e8ce:52faf2a0389db8f771b32649cb0b0c7c,c36be47307ad568a80fd7e29638d0878:0a1b51b92eaaa53bda70b8adfe973482,a84afc6ead13524f9cdb7c2e999efd64:719ae85289dcf5bac768bcbcaa0f1ba1,e5aabe80f9cf579e895d03ff9eebe234:e4719accd529bc638872cc3d9ba5fc6a,631ced2c2e245d54845e9ed22cd86c52:9c8f6160a437f19b28689a3433b8d42d
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=15a951d6a7152c1058cb46d18f105fe07b9bcd7f6186c9ed41a3d5c1facde1c4|cookie=__hdnea__=st=1798026564~exp=1798048164~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=15a951d6a7152c1058cb46d18f105fe07b9bcd7f6186c9ed41a3d5c1facde1c4&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=2e1e5c57331554d3983455218497460a6d9b1a8301dd6aade7dd36503657a735|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=2e1e5c57331554d3983455218497460a6d9b1a8301dd6aade7dd36503657a735&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Suvarna Plus" tvg-name="Star Suvarna Plus" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/82/94/302081_1753202838405_l_medium.jpg",Star Suvarna Plus
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=fc3c7d4408595bed85f7a1a3d086154e:7679f94ffa701a75a55cb9bf7b883cb4,aa7c3b80182250f5b2791fbbe84ac2be:74fc39986e10d764cd7867bd14cdbd83,09c8398bd18e564aaed2134b966ba9a0:a82140c0f35194348693d124b2822da1,a4858386e395593da7d2a381b9375ea0:e74b9c489e79821b949287ba1a841ba2,872124cc42f4562a948ba23af4d4424a:d4569b9842da662ef38175274436e9b0
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=be725f7cf467f5026ce0f863e76f7b96e0c2d4bf9e31eb77cee7500cdedbab03|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=be725f7cf467f5026ce0f863e76f7b96e0c2d4bf9e31eb77cee7500cdedbab03&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=2b89a72a91b0f4ad76b9d669b0bf02cc6540965aa629c0689db240114f4b8203|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=2b89a72a91b0f4ad76b9d669b0bf02cc6540965aa629c0689db240114f4b8203&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Sports 1 Kannada" tvg-name="Star Sports 1 Kannada" group-title="Sports" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/13/91/302118_1753188136273_l_medium.jpg",Star Sports 1 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=bab01ce8ab695712a5fe390f1b4ffca2:5685130a845e217080b84fc170b67f00,5934f65f151c581d9dc75e181c7a406e:ffd92e68261477c61df082b64e648cbf,ec959436fe455d3a8af330c4c93e86cc:56f3b61ef52fb050671036bf50a109dd,fb2bb07aecbf5bc2b807b2dced129cda:80d4747512a52bb7c64c8f60813a0f8f,ae3f86f454395a8ab0793c8a619aa1f6:6034309b589445745ec1c00fd6161a4a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=bec291e40ff8929a34122964f62b47336398ecf4eb3506e812c74886f34a1b0a|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=bec291e40ff8929a34122964f62b47336398ecf4eb3506e812c74886f34a1b0a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=aa1c44c887f33a7e58be534659c38871b4d127e4bf48a0312900e1cc736143e1|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=aa1c44c887f33a7e58be534659c38871b4d127e4bf48a0312900e1cc736143e1&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Discovery Kids Kannada" tvg-name="Discovery Kids Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/49/16/304063_1764845066479_l_medium.jpg",Discovery Kids Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=d02018317d6456d6a1c461d2ded462bc:8facde2099fbf7137b385e31ddb99a4f,665b92aa0758525fbbef263869fab670:038e8f92ccecabe8300ff10ddda95a5d,5599dfb81f515843b5f2e4185e8e1f60:e38ee701cbc2e660f181d158ad84a4f6,65c075bc90a053f99def511217deea37:f580f4e75d666f6445c8a925326c08c8,28502d4164125933bfcb245b338163da:7db29e9a0bbc756541e9e58f26cedc70
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/*~hmac=9302237bc5ee243e8edf5352acd0c900cbbd0f5ad31d53b52e2cab4606b18151|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/*~hmac=9302237bc5ee243e8edf5352acd0c900cbbd0f5ad31d53b52e2cab4606b18151&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/*~hmac=acc7e99fd8f5535844e1959c6b9f3d6c48c28ba6773b1ce1dffda7423c9258e7|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/*~hmac=acc7e99fd8f5535844e1959c6b9f3d6c48c28ba6773b1ce1dffda7423c9258e7&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Kannada HD" tvg-name="Zee Kannada HD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/3/71/304100_1768462885149_l_medium.jpg",Zee Kannada HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=71f7552ac5165685aca67fa33ce03cb5:5b682b8f29a03314a2ab430287dca540,2dce347430c550f996a3b01b94414415:77c858dd50e7a30e15d74d4ca3df5a6c,596a59c18bc5516283f50031cc2a0205:85bfb3f8d2d114b22c82f27a7ea599e5,72f41b9285535d85828b3fa362e350e1:8b2bb9795fdb30d022656442f2f905fe,822fbb0a3a3750ccb8e43fc2fa4f921a:f085f07591daeab2cebd4a7377c2f6e1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=30b436dc38dde7806bf47d04bc555d005b93f8cdece42ee1fa41db421679f8d8|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=30b436dc38dde7806bf47d04bc555d005b93f8cdece42ee1fa41db421679f8d8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=e6a5e3a01911157460f494e8d58f1fed08f9e3ba04fa094bbd82229176cd028d|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=e6a5e3a01911157460f494e8d58f1fed08f9e3ba04fa094bbd82229176cd028d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Kannada" tvg-name="Colors Kannada" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/86/64/304134_1774030503852_l_medium.jpg",Colors Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=393c46ec63b35ef5ad27bb668e51dffe:fb7cf9686938d556317ae0eb91dfe82a,fa0089eaaa09521289787cbba556f4eb:c98b413b03e7b4ed903f30f1cfb392ad,e4c33c03085b5a33801a4dd1959db01d:18adaabf16f4363a58ca605178d43d7b,1a0cb44e88a85a1fb9cbb46fd0eb5476:9dc97befde8e1696f46427d6b4e0d8e6,bc49d5c179745e55845665b55df470ab:6ab408682dcec90edf3dff85cc716334
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/*~hmac=38f268a42ff463ceecaa81fc1c4eab3fb9750c0e1ad98987681c615551b0e2b3|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/*~hmac=38f268a42ff463ceecaa81fc1c4eab3fb9750c0e1ad98987681c615551b0e2b3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/*~hmac=ed19aaa2dcc6f3093f92334c628178ac18527b7140963be88e3b2237b667c65b|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/*~hmac=ed19aaa2dcc6f3093f92334c628178ac18527b7140963be88e3b2237b667c65b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Chintu TV" tvg-name="Chintu TV" group-title="Kids" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/42/81/304153_1777557671695_l_medium.jpg",Chintu TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=c1826327eb225cbcb929b0b72d1f6f83:5f6fbcb59690e0e6a6779d00f84e2070,97611c1e1bd75a63a1215a2584689d29:dbe6dbd0514ae9e4951f19c4594c4a07,dd42bb9820715100bfe547ef0c0df541:3f3f16e084f0028fcc872755dd9dd584,e2f82e8ca2bb5b40b06bab4476248850:25779af513f9ebe7eeeb14727f6c6390,d21d88f9573c5ebe870d5ce9f9b3a98a:ae482597cde849c78d488c35c9f6fac3
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Chintu_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Chintu_TV_BTS/WDVLive/*~hmac=90a9a9f7e36a336d5e4e8e242e360e5f2c9d3dcc349e1b4de6323c00b3fe7729|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Chintu_TV_BTS/WDVLive/*~hmac=90a9a9f7e36a336d5e4e8e242e360e5f2c9d3dcc349e1b4de6323c00b3fe7729&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Chintu_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Chintu_TV_BTS/WDVLive/*~hmac=191966e4a1bfebd76106a3315c411aef691d4656c60bff83d9bcdf9e85d50c73|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Chintu_TV_BTS/WDVLive/*~hmac=191966e4a1bfebd76106a3315c411aef691d4656c60bff83d9bcdf9e85d50c73&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya Movies" tvg-name="Sun Udaya Movies" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/42/37/304156_1777559708601_l_medium.jpg",Sun Udaya Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=48f7a8fc7f30554ab0ab5389ccae9291:9e598dfafe4debe23433897f435b66e7,5d6c368cebd4523d856c177fed3a1e98:8ae58fc043522ec8f0887fd0f5518ec1,f7719798cecb5c23a4302473906d9877:83a76dcf0ba24bed7d77cc00932436b2,51a77c4b71fd5826b32b3e58500d4566:566f1bb74e368c9b9789d84b9da010be,0d6a66316b4a506abfd67cec656f485a:acb294baf27b5501709bd6d3d8fb29c9
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=915ea6fb027e6011c85d0d1a3fbd3440966d366b390893b74b7f46e67bbcc165|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=915ea6fb027e6011c85d0d1a3fbd3440966d366b390893b74b7f46e67bbcc165&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=7a950d5d8f09f7ce3843cf21f14677d0df68bea780700fbc66b663b47bb1d59f|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=7a950d5d8f09f7ce3843cf21f14677d0df68bea780700fbc66b663b47bb1d59f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya Comedy" tvg-name="Sun Udaya Comedy" group-title="Comedy" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/86/22/304165_1777561505669_l_medium.jpg",Sun Udaya Comedy
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=805d9e5fb3c853b3a53bb3b5131cd8ff:087702c16180f1d9541cde0bb94a9415,a2e617f53a9453e499cd28dc346a1167:e57e4433d1e9af91a5721abeddd8bd2d,af773d4c5a155bc7a6ebd3fea63dbb58:23129128b3f36c7044ccd96f8221fc69,8efc41b3eceb519da9d7c096ae386b21:324380756f26a55f5818e16da5b061f2,1479576075955e0192213d000a3326fa:dc3d239322996e819e7e8d14ca175de6
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Comedy_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Comedy_BTS/WDVLive/*~hmac=4d71d469568cd4c8fa069c89392f807451b9a61bec8cd30923b4f01e89b28c98|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Comedy_BTS/WDVLive/*~hmac=4d71d469568cd4c8fa069c89392f807451b9a61bec8cd30923b4f01e89b28c98&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Comedy_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Comedy_BTS/WDVLive/*~hmac=b5051c30f46fcb1290a388176d79b2aa8e964fea326f40420ffc3b153fa86d82|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Comedy_BTS/WDVLive/*~hmac=b5051c30f46fcb1290a388176d79b2aa8e964fea326f40420ffc3b153fa86d82&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya HD" tvg-name="Sun Udaya HD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/45/21/304166_1777561632849_l_medium.jpg",Sun Udaya HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=489bf775e8a45973884e5fcf8483e47c:e9f822e558fbab0f1daf3846a64e9d9a,917cd604384350dba1d3fde63cc81516:7f7983dffc3f15669b021abb386abee0,3c1a14b0aa915b7286b6957c2833524c:1bf1023719b202d6168cdba2377a3d30,e492ea74ba1f5e658485732d648f1cfd:10865c25face1db46698165fee867406,fab80885d0ce57c7bf6f19391715eae6:99c875976b42247bfb0e4f0c2d275247
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_HD_BTS/WDVLive/*~hmac=37cfab88fdaf9da59dd0d2bf3782551c18319972a8adf482538bddc09e2fae1e|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_HD_BTS/WDVLive/*~hmac=37cfab88fdaf9da59dd0d2bf3782551c18319972a8adf482538bddc09e2fae1e&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_HD_BTS/WDVLive/*~hmac=99d2c20fd7059f5aed4108ea4c123682161afdba6623ffbddf013dc394d15c77|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_HD_BTS/WDVLive/*~hmac=99d2c20fd7059f5aed4108ea4c123682161afdba6623ffbddf013dc394d15c77&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya Music" tvg-name="Sun Udaya Music" group-title="Music" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/55/20/304167_1777561764160_l_medium.jpg",Sun Udaya Music
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=4a2ec16d631355eb8197e11e0a0a0c62:b0b1818159da6a214afc3f740cc7e8f9,b2de457686fc56b29e2ec3e6efd01110:b1ffe4b2e6e1c7a9ebe16ff5b829b71e,0be8619c8c8f50e7b5814655e9704d43:236599bf15b16d874a87b9eade647324,a5f20b2b1136552f9fb09a366a1988b6:4ee08698a7610e9031c69ce18a90b5b3,ea7c7219d2af5ea680f8ef6a962bf30a:53084b043f1fc2b4239f79389d50c203
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Music_BTS/WDVLive/*~hmac=397d076901f7ff76ff6ce972c1461ced4af40dee28cd4e5c44d4e45ecac2cef9|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_Music_BTS/WDVLive/*~hmac=397d076901f7ff76ff6ce972c1461ced4af40dee28cd4e5c44d4e45ecac2cef9&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Music_BTS/WDVLive/*~hmac=8d2819ad1fbc8d77a3015d27d63482d5983b9b582d9cb6deb188383fb3c56695|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_Music_BTS/WDVLive/*~hmac=8d2819ad1fbc8d77a3015d27d63482d5983b9b582d9cb6deb188383fb3c56695&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya" tvg-name="Sun Udaya" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/35/11/304187_1778667683659_l_medium.jpg",Sun Udaya
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=57b409eea6c25e9ab05df9f5baf26a89:53f10bc212fd2f03a7288acde407eb47,898e5099d8c454b383a1ff3d56994345:734a689eb16a064f86d9773e3c1f2e82,4d7034725728569491a34a186db26dbb:2c6f2034d4268bca425ecf800f21e002,36a5818148245e6f907488aba29527e5:eca96b2c216612ef20e7c0d1f2692aa8,2523f35415475170bc0e2699de585ee9:4044fdaec183ee7fd75d35bb3f033663
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_TV_BTS/WDVLive/*~hmac=6be4168f1ba6ca788cf8dd924b09231207c7d409c3cccd173b20b23dba1bea26|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/Udaya_TV_BTS/WDVLive/*~hmac=6be4168f1ba6ca788cf8dd924b09231207c7d409c3cccd173b20b23dba1bea26&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_TV_BTS/WDVLive/*~hmac=332f496eeb01fb1c67f1cdd3ee2521f1231901804c8e66f00e9108383ec67165|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/Udaya_TV_BTS/WDVLive/*~hmac=332f496eeb01fb1c67f1cdd3ee2521f1231901804c8e66f00e9108383ec67165&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sony Sports Ten 4 Kannada" tvg-name="Sony Sports Ten 4 Kannada" group-title="Sports" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/88/41/304241_1787558889775_l_medium.jpg",Sony Sports Ten 4 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=89f718cf6798592ba7959774a180083d:5a9df03a9d5d265bb84c5dbe209379de,5056e88c726656f6bab25d3a9d39fcc6:45450b6cda48888d195bbe82fdcdc3de,2a6f882e5a6950a290b3f4abecda9b99:f611a2f1ab3b2f9ba20d5b28e2f307c7,dc27e6d7d5165fb09916a0abfc9f0fd5:eb615521eb94823b9660063e5d1a32a1,29fbce3c6dcb5b2abd0b4f08a73b30e4:aef80830a031da5a4b584663bb8d3b1a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=cef2c1239083cecc54db793e42f575dd0f7daa946b461d163d7fe7e0bfccfaf3|cookie=__hdnea__=st=1798026565~exp=1798048165~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=cef2c1239083cecc54db793e42f575dd0f7daa946b461d163d7fe7e0bfccfaf3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=553202fbd0b51135c5f1e31613793b24b447849144fdee674d46920029bb2f60|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=553202fbd0b51135c5f1e31613793b24b447849144fdee674d46920029bb2f60&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Public Movies" tvg-name="Public Movies" group-title="Movies" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_Movies.png",Public Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rbsArWOzX4us76KsDDtL6w","k":"1W-Z7IMsbidL3CvorNk9ag"},{"kty":"oct","kid":"BJvlzvsnXWSBEVGoCcyDwA","k":"UWbitnIIgtSQOHZN2SA7hA"},{"kty":"oct","kid":"ZTzTuI_GX5mYBNh2xSJlEA","k":"YALCzmcDZ7KDrA4LgvVr3g"},{"kty":"oct","kid":"qATrz7KcWOmDvGjTXVXzFQ","k":"KcsvyCjB88BMyjsEpMB1_A"},{"kty":"oct","kid":"jmgDHRUTULqVFNIbM0P_NQ","k":"jSFV2oKHiq2p4vX1qjiFYQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="TV9 Kannada" tvg-name="TV9 Kannada" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Karnataka.png",TV9 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WpC0RBakX0W-DlQp2xojPQ","k":"mfBWEk-to9Md2ipWntJsWw"},{"kty":"oct","kid":"a8s0eM93WESKmD8ekdDzlg","k":"iP2N45jEcPMyk_QHRtLrxw"},{"kty":"oct","kid":"ySB0wYtSVCu6yI-UF6MUqA","k":"Ad-WRkusthE1b6uSMMleoA"},{"kty":"oct","kid":"muJz57RrVC6bNyADjmB0iw","k":"cEYNGsPpOV3UDk7WHVc3sg"},{"kty":"oct","kid":"Jngv_rLDXEOwEG_zyQT-JQ","k":"1zEkTYSHa1h2QAj-l2eYZg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV9_Karnataka_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV9_Karnataka_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Public Music" tvg-name="Public Music" group-title="Music" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_Music.png",Public Music
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"TD8oVUReUCe2aYtgTNLeZQ","k":"9EmsMdWvJ_GzhYkModb8yw"},{"kty":"oct","kid":"lgFRQCVvUhywBkRCdJQPMA","k":"SsJs6n35URMGI8ve8y_-4w"},{"kty":"oct","kid":"59OalLBEUNmmKZciJaHyTw","k":"H5SPKwOCO8Lrx6KScNqJTw"},{"kty":"oct","kid":"LG1noj71UEyNloTktifjLw","k":"k8mtW4PtjGbYJ631P2wDGQ"},{"kty":"oct","kid":"ysaCyzTbVEq_OstqhS9O5w","k":"LuuWQZxNY4yDgglwXPtoWQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Music_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Music_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Suvarna HD" tvg-name="Suvarna HD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SuvarnaHD1.png",Suvarna HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Ub4xj2bHWgKnZNzlfakBQw","k":"EpX-j-DL7U9q1JXiUJ9_Rw"},{"kty":"oct","kid":"qMminGbMUROPw4pBJ8Qnig","k":"uDL4FCRJR8R51Y0j3Y_nnQ"},{"kty":"oct","kid":"mIQ6k99FXc2cis1hmzBkSw","k":"EHC6eoij0qgf9EISXdF-Eg"},{"kty":"oct","kid":"CmzMhXiJWpCjiEsLFsNI8A","k":"mUfDDeYiA0XIRj5RW9Ocxg"},{"kty":"oct","kid":"4NWCYm2VVe-DHXQrEAeU3Q","k":"xMe7-EK1Q-F6mtZIPu-Wpw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Suvarna News" tvg-name="Suvarna News" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Suvarna_News.png",Suvarna News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"RpacK5k3ULO5-T4S0-1_Fw","k":"6ZuOCV79GMMJEC_wczieEA"},{"kty":"oct","kid":"Y4naFJ8bXqSYjH7YLFZbhQ","k":"I1j9UaEMIK1H-oPQi7VFSA"},{"kty":"oct","kid":"VFHMYurLVEye9tTO15R5Qw","k":"JLPHyj7gNRR0Sz4R2DCinw"},{"kty":"oct","kid":"3O-s9y-QUTSGcL0lD-mCcA","k":"voFgbK0YfqG6NOjGirNSdw"},{"kty":"oct","kid":"GFjl7w6eXi-bRrtPcfa9lw","k":"yFwfc7gj5dffCBRxVTqqSg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Raj News Kannada" tvg-name="Raj News Kannada" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Raj_News_Kannada.png",Raj News Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"5RBDkdFLXN-F_VIySGuFZw","k":"MC6bXJO3-fAzYCtFNqdAJQ"},{"kty":"oct","kid":"VbcXJLN5XC2miCy51Lep2A","k":"IzQ6CDI0VluyUzqRL-F7Bg"},{"kty":"oct","kid":"GR2QpxFJWnO4JuNOZUv5cw","k":"Q7qcj2yVf8V5d02nHhBNqw"},{"kty":"oct","kid":"ArOnAZEnUqe2bI9HMgukqw","k":"RlUA1CPkkCGZrZ2JiNEIcA"},{"kty":"oct","kid":"Ngj5_iQTX9aHINoxRNKdxA","k":"BQRVCZB3Rm_oBwauaGZpjQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_News_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_News_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="News18 Kannada" tvg-name="News18 Kannada" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18Kannada.png",News18 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6Jfan7ubWdi4f8hry9kZJA","k":"-psdexI86dItinOQeLVXNQ"},{"kty":"oct","kid":"wgx9eFKHX3-Fk2VP0JtBEw","k":"sMC-Y0WPsMzNWokLOFBb3Q"},{"kty":"oct","kid":"Sffr1am9Wpy7_kq-xAg-rg","k":"nwsxdSmTqnr83r1DSyMPkg"},{"kty":"oct","kid":"9CAnwRAYUz20_o9SZtToSw","k":"60U9kcmidCwen81MtG216w"},{"kty":"oct","kid":"nl6_KMN7U8Kv3rcATfx8kA","k":"e0Gwggrx_IAUNgUPYxncLA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="DD9 chandana (kannada)" tvg-name="DD9 chandana (kannada)" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD9_chandana_kannada.png",DD9 chandana (kannada)
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6F0UIAO-XBaHKrWLP0Pn9w","k":"OOToI_cDmKpJTDEpYKoJ7Q"},{"kty":"oct","kid":"dbiFHhi4W8yyMn5z_l2MZg","k":"hKKAouf1y3RxG6nDgiCskQ"},{"kty":"oct","kid":"gys_2LgvWHqnDfHgHUTwQg","k":"PJQ4X8lxGbRRsEP5ekwqIw"},{"kty":"oct","kid":"4cMnzWSlXIWsvGAaD034Eg","k":"gi8u4CM51MDyQ11O2ux7SA"},{"kty":"oct","kid":"tjxnbZujXjaSBlvofKZTaQ","k":"bRt8tFyT2WOk0kQZPMyJqg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD9_chandana_kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD9_chandana_kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Raj Music Kannada" tvg-name="Raj Music Kannada" group-title="Music" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Raj_Music_Kannada.png",Raj Music Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"eaG0qBGQWISDFQStlNi4qg","k":"CM7TyiOMXv2Rv4_joF0Erw"},{"kty":"oct","kid":"wgPMx8AIUye41HvAhpM7Mw","k":"HcHB7bVyi_6K3SVsNZU7XQ"},{"kty":"oct","kid":"FTu0-w78XIu5BBbb_df_OA","k":"pAX9-rAp92SPw_zMPZf78w"},{"kty":"oct","kid":"w8iDfSwyU96KpgQWJk1FpA","k":"vni1999yF9Vp0TTGwfyZcw"},{"kty":"oct","kid":"sYzQBeG7W8ePhGLwadzKOQ","k":"eGgio641Ce3IdNoF2UrAQA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_Music_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_Music_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Public TV" tvg-name="Public TV" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_TV.png",Public TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Hme6XZpnVc-AdCl3zjbXZQ","k":"HHZoa392fulxbDjFBUXc5Q"},{"kty":"oct","kid":"BhUUuOVNV0Ow8h-E7lpLQA","k":"ITamNaLeWvoqCjtWlbeKiw"},{"kty":"oct","kid":"pkmtFlhpUtOesWnZrdWxSw","k":"h003ZiK7Edfib8Yp7sgKFw"},{"kty":"oct","kid":"I4DseFPfX0eNlG-_PtV0wQ","k":"9ay2N--vc2r6iNMdnFnvZQ"},{"kty":"oct","kid":"8CfygSceUWGPRMDqiP8M7w","k":"tItaCE2h_h126KTMOo1Ndw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Sri Sankara" tvg-name="Sri Sankara" group-title="Devotional" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sri_Sankara.png",Sri Sankara
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0IERGdAYXWeD3D28_I4OuA","k":"MjHHD8N-lant8XvF5oh5yA"},{"kty":"oct","kid":"RLNRIW5xWsmVohQXufY_Lg","k":"EFpFJvz_IMhQSTPQ5TXyCA"},{"kty":"oct","kid":"9P8G5wbxU0ef8CIzcgpxCw","k":"ovqk62j00DcgaSw965I6JA"},{"kty":"oct","kid":"AYW8x8LhUgi40l9-nj-3DA","k":"s5jhnG1KDrhJ1z3QhpuUgw"},{"kty":"oct","kid":"BX9ASGY0WxCSefqPzLAg5A","k":"R93k5XvVs0Mul-DoGbOryA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sri_Sankara_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sri_Sankara_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="R.Kannada" tvg-name="R.Kannada" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/R.Kannada.png",R.Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"YlhJ6cffW7GTDQ5wCk9m8A","k":"IJre9vsb7M0dQFNdwctFnQ"},{"kty":"oct","kid":"B-t5SVhNUm6TRonGJEgo2w","k":"kHvZZoVC0pBmELYlqJtaew"},{"kty":"oct","kid":"lmF9IBHzU5qgXX-WvJ84FQ","k":"ZnkI-GV84SWa6D5piGziDQ"},{"kty":"oct","kid":"8spa2SwfWiWWJfpy7usBmw","k":"RnQfZNEuOdfcAFfBcTLz7w"},{"kty":"oct","kid":"-zVRv-uLVjWCwV8-0m6JzQ","k":"az7RXq1S40IRU6xi22czbw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/R_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/R_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="TV 5 Kannada" tvg-name="TV 5 Kannada" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_Kannada.png",TV 5 Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9oo-8sarVmu6bALaQs8sPw","k":"7jZq5ANsa-FZTAPYleAa7g"},{"kty":"oct","kid":"Ac1mpiASUsS81T88ByaWnw","k":"gTF7zUWMqImQbaKNYVtCkA"},{"kty":"oct","kid":"OkyzNbxxWE6NsWCjPe-dWQ","k":"2yEGtF2nB8Hew0hSdUGVdw"},{"kty":"oct","kid":"8GFCJxZZV0ax4TGAGw3wJw","k":"HOVuDyUBjDT-UmGN16FiTw"},{"kty":"oct","kid":"FjIyjSjQVNW0kLzftKm2Fw","k":"WNH2kavpStm8ILt2iEf7YQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV_5_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV_5_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Ayush TV" tvg-name="Ayush TV" group-title="Infotainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ayush_TV.png",Ayush TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"o8B3-JvqUby9fOsTvbax7w","k":"WBUJIK8z5q7NsTsIZ9UepQ"},{"kty":"oct","kid":"7-hh_CBaWd6Qj-U_xZw36w","k":"WfWaM3RANO9RLerS4qLcog"},{"kty":"oct","kid":"aUUMp2a1UhOfGrmxmqbXuA","k":"2y2CA9uLemCItmBLdJYXWQ"},{"kty":"oct","kid":"NrTNlZGWVsqhJTLQUUCqmg","k":"I0pQwgV54agC2M-_4nvmJQ"},{"kty":"oct","kid":"ojY3lQbOU-K2kf6NBADVJQ","k":"cV2lrORC2mJ8Lf1yHmrtFg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Ayush_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Ayush_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Suvarna Plus" tvg-name="Suvarna Plus" group-title="Movies" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SuvarnaPlus1.png",Suvarna Plus
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"u9BjSWqTWr2Dodqwqcvl_A","k":"Zjwc_1n8iXHk55nxhs0qCg"},{"kty":"oct","kid":"vjKCF7U-XxulznnIaQ4JLg","k":"uHeiG3M0leTmtZ2K6pRpeQ"},{"kty":"oct","kid":"Omk_9yaNXdWEVsI0Wwjvog","k":"9EKvrWqk4TOTLn_OHnIgIg"},{"kty":"oct","kid":"hHsMs6WtV3qPhR6hcOxtFA","k":"fPqqhEh53ZHTr0fJtfSHBg"},{"kty":"oct","kid":"_v4TAIC2VxGWukYSCfGvrw","k":"SAVLh2JNp5ukCGQvjGResQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Rajyoga TV Kannada" tvg-name="Rajyoga TV Kannada" group-title="Devotional" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rajyoga_Malayalam.png",Rajyoga TV Kannada
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Rajyoga_Malayalam/Rajyoga_Malayalam.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpkmob.cdn.jio.com/Rajyoga_Malayalam/Rajyoga_Malayalam.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Sonic Kannada" tvg-name="Sonic Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonicKannada2.png",Sonic Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_rrW1DI9UvyqDwV20sdNsw","k":"eCEclB1YV_bAxCnc9u8PjQ"},{"kty":"oct","kid":"DxiIwtCDUnuFXlwQNZZvfw","k":"EibQS4pyQ6UEmFKfk__HtQ"},{"kty":"oct","kid":"Qv_HAjRxW7aCofX9a9BKGQ","k":"Qi_zoedOpmbbjDo2vUhEyw"},{"kty":"oct","kid":"g6p9tK_QXc-7our6RdxC2g","k":"qBAgtcBUJ-L3a3R8QUe_iA"},{"kty":"oct","kid":"ifhmut0oW4W4G94e4pwqOg","k":"kO-9RTq1wcdtWIo66sxWrw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sonic_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sonic_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Nick Kannada" tvg-name="Nick Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick_Kannada.png",Nick Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_F5Q3bWcUGOYOGQXKACweg","k":"wQa8RRt9UzevlCtH1CtOEA"},{"kty":"oct","kid":"0-SDWjX9WEWukMEmdY8Hgw","k":"ryLz092gldZlfgfCegw_Xw"},{"kty":"oct","kid":"uueP3T23UtiHYBoFvMHwKA","k":"KPUNhplYoerAt39pMsJVAQ"},{"kty":"oct","kid":"bYXc6hViXjawTObbP32FaA","k":"cz9yZoW7G99cGTpqPYH4ZQ"},{"kty":"oct","kid":"ND8Z84zMV9a4MXvguiXH6w","k":"Y3Hb6OGapqWRxThcdAOzdA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Nick_Kan_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Nick_Kan_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Aastha Kannada" tvg-name="Aastha Kannada" group-title="Devotional" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Kannada.png",Aastha Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2FcqCiizXrmLJBPJmBpbnQ","k":"Ft1mndp466Yi-HjhAVYHWA"},{"kty":"oct","kid":"52__Ep2UX8aY1SzOlVAP0g","k":"FNdwx4egCxWIplCfL6pibA"},{"kty":"oct","kid":"3yVbBz3xU-G6ZK5dQDXhjg","k":"nSxUBaROl0Ho3rVV2ZjzVw"},{"kty":"oct","kid":"GT-yARXXWZ-_rL9vag9rtw","k":"JctcTnr1-TGQsxr0TpwlqQ"},{"kty":"oct","kid":"VexmtNFLVzWcBlqwhQHbNg","k":"Q2rpEds0cAl7Izjy1CaNhw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aastha_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aastha_Kannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Colors Kannada SD" tvg-name="Colors Kannada SD" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsKannada2.png",Colors Kannada SD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"x0EqyadzU8-IjVLSndYkbg","k":"uJlGMs7Ai4gXA3eMGyg2Uw"},{"kty":"oct","kid":"pvw-Cin7VVCfiuZI2HZRhw","k":"Xc1c3_S4pXx-YmHbqZmAug"},{"kty":"oct","kid":"hDMsVpNwUpe1tzW-S9SbtQ","k":"2gnxs6APawmUTV7HgmgAsw"},{"kty":"oct","kid":"LOOKeb0qXvCnl2i7mDinZQ","k":"HUHyadU6dRuOXUCnbYZfFA"},{"kty":"oct","kid":"tulcvPGwUumLdQz9YD6N0w","k":"dIQU4Qm2VJfDDmwjqWAi1A"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Colors_Kannada_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Colors_Kannada_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="News First" tvg-name="News First" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_First.png",News First
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Jhdnxk4JWSWhfz_bS8eGKg","k":"15Sq_e9KtvbxGfYMJeCyWg"},{"kty":"oct","kid":"dbZhZDxTVYK6RJsVOp5LLg","k":"pvoMY4rjB541RXRIT9kwkA"},{"kty":"oct","kid":"T4NFIVTfVtCMIu06Mqc3aQ","k":"g77Ihj_d00BIrHM-7_DsQw"},{"kty":"oct","kid":"2vJI3eP3W76uZ64dK8z5Ng","k":"qhMNV1QKPwtIfq_SHzTPDA"},{"kty":"oct","kid":"YTM3G4fYWKmf0tytHxo4pg","k":"GdRv7OTIjhzOz9wdsecl1w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/News_First_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/News_First_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Siri Kannada" tvg-name="Siri Kannada" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sirikannada.png",Siri Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"5gT5oFDeV9Oy5_e1GALQPQ","k":"ST_woIS_6Rn7K1EgYhQb6Q"},{"kty":"oct","kid":"eWtLZiMrXAOzAvh5f07bOw","k":"ZXYyQZ7V_Y7JqzdQPxm5xg"},{"kty":"oct","kid":"jFXzYBhlVWqK2vrlIYj2CA","k":"P_UqyxmOV3lHbGSThv7HpQ"},{"kty":"oct","kid":"1lZvC4vxXq-7jxrd11l3GQ","k":"hkrsP4TCDSTcyBZk69h5jA"},{"kty":"oct","kid":"O77Nuam2Wn-CNrN50XneUQ","k":"UA2agyQWFI3ISYYQhkSB6w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sirikannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sirikannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Vistara News" tvg-name="Vistara News" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VistaraNews.png",Vistara News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WgLWyqYzUM-UjPn7uMZgkQ","k":"OVQ4csscrx5YmeQNV-NM5w"},{"kty":"oct","kid":"WjlQcF4KVZ-shZDkTj12tA","k":"4jSBcHsvgr0qo8jrjtlMUg"},{"kty":"oct","kid":"vIb15lmAUxKZ6qrNTk24rg","k":"Pk4WMkItfr1GMN80_BSFiw"},{"kty":"oct","kid":"PjDn-CNHWVGeVPptAQgPFg","k":"0M7TgaGSFMyhHBvcxfmtSA"},{"kty":"oct","kid":"EaGERB_QW8ejh68oeLanJQ","k":"HAtBefds-Pjz_XQ68vshTQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/VistaraNews_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/VistaraNews_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Zee Kannada News" tvg-name="Zee Kannada News" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeKannadaNews1.png",Zee Kannada News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2wkzXpoXXeS7QmEEzXdM9A","k":"wOntBX4xjjug00ZFeqkKmg"},{"kty":"oct","kid":"MwEuONzrUzqGUOs_D-yL_w","k":"8xAuPW4jGUwcXWqP5blCvg"},{"kty":"oct","kid":"3Q-9fNgoUkShkjAFVxOEHg","k":"kFI_hfowo-9BSunKwNfl6g"},{"kty":"oct","kid":"CPlLgrrsWKOs0t_dfmfTNg","k":"p2TTd3wLfO74jD8rikvAoA"},{"kty":"oct","kid":"c1UTxjvsW2e474YQVwKA-Q","k":"1W-z9aNZROyMqRtu-ocdLw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_Kannada_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_Kannada_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Power_TV.png",Power TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9Ixw0fIWW8GE0s3MkV5N2w","k":"mohm5IuMp2KpGacFKG-Z8A"},{"kty":"oct","kid":"ljwFEsRmUZSmMnudRJhe1g","k":"6nEdDD6sfcWA0XHAm0DsZw"},{"kty":"oct","kid":"OTvdume6XLm8JWs5NSUPXg","k":"WYnKfcsa_tXRLB-KFqvplA"},{"kty":"oct","kid":"WtheV-9BWMKe_kITpkXFHw","k":"5_5mbeRQgfM43Hkp497CKw"},{"kty":"oct","kid":"amvLYE4QWPWNaPZBoZxx-Q","k":"XzlhbbKu9EqfOQnYcSOvFg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Power_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Power_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Pogo Kannada" tvg-name="Pogo Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo_Kan.png",Pogo Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"VlD4EQDDWvmphgEHeTyGOw","k":"1xpKC4-QVcr-K6s-DyyzAg"},{"kty":"oct","kid":"8lWPT8yYXs-DHnHIZ4Jqwg","k":"R8SqFYTLKxKrusISeo0a1w"},{"kty":"oct","kid":"1k1WYMyoVVy_wonV_MpWLw","k":"No0U1lqiFo8gRO28yaWa7Q"},{"kty":"oct","kid":"K95mwAQmVFaIBS6HWFBnsQ","k":"BDej9tKOegCXWlF1bjG6QQ"},{"kty":"oct","kid":"X0NVgL9vU3SIU5wA-Aohtg","k":"Ly2WdWZlxLpdP-bgyW56Hg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pogo_Kan_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pogo_Kan_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Cartoon Network Kannada" tvg-name="Cartoon Network Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNKannada.png",Cartoon Network Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6VyZNN3XWP2_Mtu5vf4IMQ","k":"DqJ9Jo1pHiAeio0mSNpYWw"},{"kty":"oct","kid":"o1HhTnmVXtOEkQyW5dkAJA","k":"0zgEyXc12WPWbd1VCd1L7w"},{"kty":"oct","kid":"hAFgoJJ-WjupcSrdZp11PA","k":"p4TgRrGC9Jd56Dv3T8LAvQ"},{"kty":"oct","kid":"D1MEHbuUXOmrd6dVff4Eyg","k":"MVfwExFcInhCgn__1sKELA"},{"kty":"oct","kid":"5zbomZIqWwiiKh09pLeW_A","k":"6kGEZhkUHe-APdi60sxk0A"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNKannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNKannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Bhakthi Siri" tvg-name="Bhakthi Siri" group-title="Devotional" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/bhakhtisiri.png",Bhakthi Siri
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Pramukha Suddi on JioNews" tvg-name="Pramukha Suddi on JioNews" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pramukha_Suddi_JioNews.png",Pramukha Suddi on JioNews
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Pramukha_Suddi_JioNews/Pramukha_Suddi_JioNews.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpkmob.cdn.jio.com/Pramukha_Suddi_JioNews/Pramukha_Suddi_JioNews.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Namma Bangalore" tvg-name="Namma Bangalore" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nammatv.png",Namma Bangalore
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/nammatv/HLSPartner/index.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/nammatv/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="SONY YAY Kannada" tvg-name="SONY YAY Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYKan.png",SONY YAY Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"uPjxh80WXPmzGFX3dKzZ8g","k":"vP96eBJ3EEBHYXTA0uhTog"},{"kty":"oct","kid":"RGW58gJqVdGQUqId5nkPeA","k":"Gz70AYz-YdKttDctYxnCyg"},{"kty":"oct","kid":"0UWZ-eSnUkuLE25rRFIHyw","k":"HJ7071RxGVtXkU3FZsUeZA"},{"kty":"oct","kid":"7Gsr3ZbTVVCuyrPQs1n3hQ","k":"ytT0PkcdgGWA5RHimkJN3g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonyYAYKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonyYAYKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Discovery Kannada" tvg-name="Discovery Kannada" group-title="Infotainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryKan1.png",Discovery Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"VvvNaJFfXaW6R0kZTLJWng","k":"tUnSqkpdt1UPvR9Hq5p7Vw"},{"kty":"oct","kid":"cKS0SJMfWviFwGTA9LnxcQ","k":"-T5LJJQ7F19-ShmuIby-8A"},{"kty":"oct","kid":"bqTujIDSUF2_rVtm_SAq_A","k":"jUDzVe5htW9Q0bMQN1DeHg"},{"kty":"oct","kid":"92NXds_sVCm1r11rQpmQRw","k":"F9Q-FxAybhSmz9geykUqcw"},{"kty":"oct","kid":"IEDuslQXWO-eQ443klB4BQ","k":"_QhtCyr54R_778A_kVNWfg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Discovery HD Kannada" tvg-name="Discovery HD Kannada" group-title="Infotainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryHDKan1.png",Discovery HD Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DPCrvLfqXEmhjHyDsaPZUA","k":"biWbsOq6alM-DJsyFN84yQ"},{"kty":"oct","kid":"658nuo6PUS6tr6XzP_qn7Q","k":"Puoqsl2Ezm3eJLS9kQKgMQ"},{"kty":"oct","kid":"xjCVDXPKWJ-Iux_sbWG5EQ","k":"ZWTjRyb2HTbsRy36k4yDPg"},{"kty":"oct","kid":"pLLjI0PeXQqmqimQCe8jkA","k":"QgJDHwRsEnST0Bc8S87QkQ"},{"kty":"oct","kid":"b7hL1L4QU7GOiGdBRF0cPg","k":"WDh-Y0c9CZSrfuUYKlLECg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryHDKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DiscoveryHDKan_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Cartoon Network HD+ Kannada" tvg-name="Cartoon Network HD+ Kannada" group-title="Kids" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNHDKannada1.png",Cartoon Network HD+ Kannada
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"aueGQ1qYUD67QHdo-gKalg","k":"-TumYdZhw8fTbo3oE04IDw"},{"kty":"oct","kid":"HW0dGil6XdymLas_swmLkw","k":"UO9Vb5hXxEGBOkIZLC8W8w"},{"kty":"oct","kid":"GRUVp4eBW1-_uI3xcCi7Sw","k":"yJ03NkjmadhFBYR8Ffj5Gw"},{"kty":"oct","kid":"rzQgPvc9VqmqkMiZFGplqw","k":"nN74l-yvi6sxpjQMLoxXpQ"},{"kty":"oct","kid":"0hy0aOH1WWu6WYdCQVongw","k":"BF4hReJW5lMfefX0W05k-Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNHDKannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNHDKannada_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Guarantee News" tvg-name="Guarantee News" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GuaranteeNews.png",Guarantee News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Tjyx8GG2XquKyfdMRb5vxQ","k":"nO4YXCEValOfe4z0lliIgw"},{"kty":"oct","kid":"Pdd1aw5LXuih1F9682qD7g","k":"HNwVZPtWl4wDC7OYCGbwgw"},{"kty":"oct","kid":"KEsrhAScVoKDm5S6dEvCAw","k":"797XiyXQEjQZIKLFnjlZhg"},{"kty":"oct","kid":"4kqjHLmvXbiMX-A-aLVgjA","k":"6_GZDKX3nn585dP0tJ-dqA"},{"kty":"oct","kid":"O__Nd1JoX3CTC0ZKMVDvQQ","k":"l_EP320aa8BH1JaBoz8DVw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/GuaranteeNews_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/GuaranteeNews_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Sony Liv Sports 4 Kannada" tvg-name="Sony Liv Sports 4 Kannada" group-title="Sports" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyLivSports4Kan.png",Sony Liv Sports 4 Kannada
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="NKR TV" tvg-name="NKR TV" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png",NKR TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DFqrgmLQUNKl7N0Awr4FnA","k":"kISO2vn4Tk4mXjTgj9bcBg"},{"kty":"oct","kid":"TUFJYwQjUvKNs7lgPzvNUw","k":"lAZ08E9Fzd1tgceqSkhftw"},{"kty":"oct","kid":"LDir2ZlZUqqGfBIHh218GA","k":"Vkd7kxDXGJJjcGjW1D_Ifw"},{"kty":"oct","kid":"e-URGAwmVcSoCSTpOfRs5Q","k":"a14cnO5SVUtvDJqXcNzKog"},{"kty":"oct","kid":"RdFu2g4_VZmjxWWh681pSw","k":"Hdo6XaxOs4rf1-n3GgdYVg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NKRTV_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NKRTV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Sampoorna News 24X7" tvg-name="Sampoorna News 24X7" group-title="News" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SampoornaNews24X7.png",Sampoorna News 24X7
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rwlilwqcVHmGPSMg4f1tRQ","k":"-7nYdyV9gsuYNxjsodR7TA"},{"kty":"oct","kid":"zkHFyCleXGmWmBBhqE-2Dw","k":"kM8jx5r1x-DBe-_TDpywog"},{"kty":"oct","kid":"9NbMts9qWfq_Aqor5LdC6Q","k":"2lQkQUg8AcxRi_jAfl0lPg"},{"kty":"oct","kid":"mSMG8oEPXb2Z7yS91csiDg","k":"jhvHMdBpR0O7GGj7SUmkNQ"},{"kty":"oct","kid":"AHx-UZCNU_yk2-gNzUKLlw","k":"EYyPHEcv1EegsAYrZuBsJQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/SampoornaNews24X7_MOB/WDVLive/index.mpd?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/SampoornaNews24X7_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
 
 #EXTINF:-1 tvg-id="Namma TV" tvg-name="Namma TV" group-title="Entertainment" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/namma_jio.png",Namma TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/namma_jio/HLSPartner/index.m3u8?__hdnea__=st=1798026564~exp=1798048164~acl=/*~hmac=91001ee5d7f5f5b77ee58fd816ca70ba674cb495222d28c0872a5cfacbc7be49
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/namma_jio/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T13:35:23Z",
+  "updated_at": "2026-12-23T19:55:43Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Wednesday, 23 December 2026 at 06:25:38 pm",
+      "upstream_date": "Wednesday, 23 December 2026 at 10:19:31 pm",
       "ok": true,
-      "route": "http://45.195.91.59:8080",
-      "latency_s": 2.61
+      "route": "http://103.244.169.150:8080",
+      "latency_s": 4.94
     },
     {
       "name": "jiotvplus2",
@@ -16,16 +16,16 @@
       "channels": 220,
       "upstream_date": "Wednesday, 23 December 2026 at 05:34:07 am",
       "ok": false,
-      "error": "could not fetch playlist: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "error": "could not fetch playlist: HTTP 429"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Wednesday, 23 December 2026 at 06:19:34 pm",
+      "upstream_date": "Wednesday, 23 December 2026 at 10:19:32 pm",
       "ok": true,
-      "route": "http://45.195.91.59:8080",
-      "latency_s": 3.14
+      "route": "http://122.252.225.148:8080",
+      "latency_s": 4.05
     }
   ],
   "totals": {
@@ -39,8 +39,8 @@
     "with_expiry": 1229,
     "active": 1229,
     "expired": 0,
-    "earliest_expiry": "2026-12-23T17:49:24Z",
-    "latest_expiry": "2026-12-23T17:49:26Z"
+    "earliest_expiry": "2026-12-23T21:49:24Z",
+    "latest_expiry": "2026-12-23T21:49:25Z"
   },
   "stream_types": {
     "mpd": 1032,
