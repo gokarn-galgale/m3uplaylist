@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JioTV Playlist Explorer</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #171f27;
+      --card: #1d2731;
+      --border: #2a3745;
+      --text: #eef3f8;
+      --muted: #93a4b6;
+      --accent: #38bdf8;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --bad: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 1.4rem; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .stat {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat .label { font-size: 0.78rem; color: var(--muted); }
+    .stat .val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .controls {
+      display: grid;
+      grid-template-columns: 2fr repeat(3, 1fr) auto;
+      gap: 8px;
+      align-items: center;
+    }
+    @media (max-width: 760px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls input[type="search"] { grid-column: 1 / -1; }
+    }
+    input, select {
+      width: 100%;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.9rem;
+    }
+    .chk {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chk input { width: auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      min-width: 0;
+    }
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #0b0f14;
+      flex: 0 0 44px;
+    }
+    .meta { min-width: 0; flex: 1; }
+    .name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .badge {
+      font-size: 0.72rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 6px;
+    }
+    .badge.hd { color: var(--accent); border-color: var(--accent); }
+    .status-ok { color: var(--ok); }
+    .status-warn { color: var(--warn); }
+    .status-bad { color: var(--bad); }
+    .toast {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: var(--accent);
+      color: #082032;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>JioTV Playlist Explorer</h1>
+        <div class="sub" id="updated">Loading playlist catalog…</div>
+      </div>
+      <div class="sub" id="tokenBadge"></div>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><div class="label">Unique Channels</div><div class="val" id="statUnique">—</div></div>
+      <div class="stat"><div class="label">HD Channels</div><div class="val" id="statHD">—</div></div>
+      <div class="stat"><div class="label">Genres</div><div class="val" id="statGroups">—</div></div>
+      <div class="stat"><div class="label">Languages</div><div class="val" id="statLangs">—</div></div>
+    </section>
+
+    <section class="panel">
+      <div class="sub" style="margin-bottom:8px;">Quick copy playlist URL (for TiviMate, OTT Navigator, Kodi, VLC):</div>
+      <div class="links" id="playlistLinks"></div>
+    </section>
+
+    <section class="panel">
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search channel name, group, or language…">
+        <select id="groupFilter"><option value="">All genres</option></select>
+        <select id="langFilter"><option value="">All languages</option></select>
+        <select id="typeFilter">
+          <option value="">All formats</option>
+          <option value="mpd">DASH (.mpd)</option>
+          <option value="hls">HLS (.m3u8)</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="hdOnly"> HD only</label>
+      </div>
+    </section>
+
+    <div class="sub" id="countLabel" style="margin-bottom:10px;"></div>
+    <main class="grid" id="grid"></main>
+  </div>
+  <div class="toast" id="toast">Copied!</div>
+
+  <script>
+    const state = { channels: [] };
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { el.style.display = "none"; }, 1800);
+    }
+
+    function copyRelative(relPath, label) {
+      const url = new URL(relPath, window.location.href).href;
+      navigator.clipboard.writeText(url)
+        .then(() => showToast(`Copied ${label} URL`))
+        .catch(() => showToast(url));
+    }
+
+    function populateSelect(selectEl, counts) {
+      Object.keys(counts || {}).forEach((name) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = `${name} (${counts[name]})`;
+        selectEl.appendChild(opt);
+      });
+    }
+
+    function renderPlaylistButtons(status) {
+      const box = document.getElementById("playlistLinks");
+      box.textContent = "";
+      const entries = [{ label: "all.m3u (Merged)", path: "../all.m3u" }];
+      if (status.splits && status.splits.hd) {
+        entries.push({ label: `hd.m3u (${status.splits.hd.count})`, path: `../${status.splits.hd.file}` });
+      }
+      (status.playlists || []).forEach((pl) => {
+        entries.push({ label: `${pl.file} (${pl.channels})`, path: `../${pl.file}` });
+      });
+      entries.forEach((item) => {
+        const btn = document.createElement("button");
+        btn.className = "btn";
+        btn.type = "button";
+        btn.textContent = `Copy ${item.label}`;
+        btn.addEventListener("click", () => copyRelative(item.path, item.label));
+        box.appendChild(btn);
+      });
+    }
+
+    function renderChannels() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const group = document.getElementById("groupFilter").value;
+      const lang = document.getElementById("langFilter").value;
+      const type = document.getElementById("typeFilter").value;
+      const hdOnly = document.getElementById("hdOnly").checked;
+
+      const filtered = state.channels.filter((ch) => {
+        if (group && ch.group !== group) return false;
+        if (lang && ch.language !== lang) return false;
+        if (type && ch.stream_type !== type) return false;
+        if (hdOnly && !ch.hd) return false;
+        if (q && !`${ch.name} ${ch.group} ${ch.language}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById("countLabel").textContent =
+        `Showing ${filtered.length} of ${state.channels.length} channels`;
+
+      const grid = document.getElementById("grid");
+      grid.textContent = "";
+      const frag = document.createDocumentFragment();
+      filtered.slice(0, 300).forEach((ch) => {
+        const card = document.createElement("div");
+        card.className = "card";
+
+        if (ch.logo && (ch.logo.startsWith("https://") || ch.logo.startsWith("http://"))) {
+          const img = document.createElement("img");
+          img.className = "logo";
+          img.src = ch.logo;
+          img.alt = ch.name;
+          img.loading = "lazy";
+          img.addEventListener("error", () => { img.style.visibility = "hidden"; });
+          card.appendChild(img);
+        }
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+
+        const title = document.createElement("div");
+        title.className = "name";
+        title.textContent = ch.name;
+        meta.appendChild(title);
+
+        const badges = document.createElement("div");
+        badges.className = "badges";
+        [ch.group, ch.language, ch.stream_type.toUpperCase()].forEach((txt) => {
+          const b = document.createElement("span");
+          b.className = "badge";
+          b.textContent = txt;
+          badges.appendChild(b);
+        });
+        if (ch.hd) {
+          const hd = document.createElement("span");
+          hd.className = "badge hd";
+          hd.textContent = "HD";
+          badges.appendChild(hd);
+        }
+        meta.appendChild(badges);
+        card.appendChild(meta);
+        frag.appendChild(card);
+      });
+      grid.appendChild(frag);
+    }
+
+    async function init() {
+      try {
+        const [catalogRes, statusRes] = await Promise.all([
+          fetch("../channels.json"),
+          fetch("../status.json"),
+        ]);
+        const catalog = await catalogRes.json();
+        const status = await statusRes.json();
+
+        state.channels = catalog.channels || [];
+        document.getElementById("updated").textContent = `Updated: ${catalog.updated_at || "unknown"}`;
+        document.getElementById("statUnique").textContent = catalog.totals?.unique_channels ?? 0;
+        document.getElementById("statHD").textContent = catalog.totals?.hd_channels ?? 0;
+        document.getElementById("statGroups").textContent = Object.keys(catalog.groups || {}).length;
+        document.getElementById("statLangs").textContent = Object.keys(catalog.languages || {}).length;
+
+        const tok = catalog.tokens || {};
+        const tokEl = document.getElementById("tokenBadge");
+        if (tok.earliest_expiry) {
+          const active = tok.active || 0;
+          const total = tok.with_expiry || 0;
+          tokEl.textContent = `Tokens active: ${active}/${total} (earliest exp: ${tok.earliest_expiry})`;
+          tokEl.className = active === 0 ? "sub status-bad" : (active < total ? "sub status-warn" : "sub status-ok");
+        }
+
+        populateSelect(document.getElementById("groupFilter"), catalog.groups);
+        populateSelect(document.getElementById("langFilter"), catalog.languages);
+        renderPlaylistButtons(status);
+        renderChannels();
+      } catch (err) {
+        document.getElementById("updated").textContent =
+          "Could not load channels.json / status.json. Run jiotv.py with --export-json --status-json.";
+      }
+    }
+
+    ["search", "groupFilter", "langFilter", "typeFilter", "hdOnly"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", renderChannels);
+      document.getElementById(id).addEventListener("change", renderChannels);
+    });
+    init();
+  </script>
+</body>
+</html>
