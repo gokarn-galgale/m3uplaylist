@@ -1,570 +1,582 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Thursday, 24 December 2026 at 10:19:29 am
+#DATE: Thursday, 24 December 2026 at 05:49:37 pm
 #EXTINF:-1 tvg-id="Sony WAH" tvg-name="Sony WAH" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/75/37/300269_1753198013510_l_medium.jpg",Sony WAH
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=121c0cf03d735924a1d4adb2e72cf9d5:73e57e617678c013bdbf3355d427fee6,a6af997d74f45204abab56d420307ba6:c7ee9b01110b7097690b6e1cc7881917,c8262e98d5105802b87ed0ed4f36210c:9984c511d4694d67aa03567a17d70fef,1cd886510025564c87ba125c99da33c2:e677ab6be7cde65ead6a1b06c79d96ab,123ae089270b5b30af4e231522d5e416:bc87888d12568f4422337acac383779c
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_Wah_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_Wah_BTS/WDVLive/*~hmac=3bbb42cde0b70769a37355623a57c939d596e2477b0c5cfca75080aa4826f94c|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_Wah_BTS/WDVLive/*~hmac=3bbb42cde0b70769a37355623a57c939d596e2477b0c5cfca75080aa4826f94c&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_Wah_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_Wah_BTS/WDVLive/*~hmac=05f824e1de9552df379d849938390305e7b732ed6ed9975f4d5950da0ed7cb46|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_Wah_BTS/WDVLive/*~hmac=05f824e1de9552df379d849938390305e7b732ed6ed9975f4d5950da0ed7cb46&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sony MAX HD" tvg-name="Sony MAX HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/3/1/300277_1753198064548_l_medium.jpg",Sony MAX HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=324d3f6dd8be59669afac0762a00beb7:b0b285a8f02fbec0a6f78c160c458a47,55f62bac267257e3b6810394d161f400:c3ecc82b1791d8f78373291c1a9204eb,894eaf1fa4a150e190e7a14a56978407:1817416b5b4c85dcfb4e7ccbf831e7b0,7e4f61dbc437544c9d7b1a207f30ceea:d5f4e887dc4566b271c20742d5f68788,f993a5ce06aa500bae37bdc06ce7c377:a3bfed1600ac7496f0c70c6913c3819a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_Max_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_Max_HD_BTS/WDVLive/*~hmac=a0bcc49452cf2fb914ab8e2ab2f00cc8caf6e8088733f2c77dc41c76e3c8d568|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_Max_HD_BTS/WDVLive/*~hmac=a0bcc49452cf2fb914ab8e2ab2f00cc8caf6e8088733f2c77dc41c76e3c8d568&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_Max_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_Max_HD_BTS/WDVLive/*~hmac=9c10457e5e4b390573be65b70deffb5f99bda99fef49360254152521e53ad9bf|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_Max_HD_BTS/WDVLive/*~hmac=9c10457e5e4b390573be65b70deffb5f99bda99fef49360254152521e53ad9bf&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Biskope" tvg-name="Zee Biskope" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://img.media.jio.com/tvpimages/40/46/300300_1751286393559_l_medium.jpg",Zee Biskope
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=36d43ee102d2546d8df9f2d1890f9205:b497e091b08d776d25950b73c19335f3,24e4bc0e77c35115a84ca6f560b89da8:74150238d982256e304dfdfcd30c0b9d,76f648b0b326519087b86a935d6b68f6:d77b914cb922450d354d7c10ee8624b4,aa52be06c12d51cdaace6b824de32120:9417fbf504035da78c665db0d24f629b,417f8f0a2b6b588e9e6c12e1346fa5d5:7e7d076be866a0fdea797b7adf2440a1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=4ec52f70b867be479e83b256fda4abf7292babd9ce8ef857d8b66a7c1598da35|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=4ec52f70b867be479e83b256fda4abf7292babd9ce8ef857d8b66a7c1598da35&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=afe50bcbd0f02702cafe2dfeb585fd5cecb8ccc23936ac45a53b51a4db11bb55|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=afe50bcbd0f02702cafe2dfeb585fd5cecb8ccc23936ac45a53b51a4db11bb55&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Bangla Sonar" tvg-name="Zee Bangla Sonar" group-title="Movies" tvg-language="Bengali" tvg-logo="https://img.media.jio.com/tvpimages/37/29/300301_1768297831607_l_medium.jpg",Zee Bangla Sonar
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=e601c5abf6ca5627a656c0ead03f2beb:2d2239de898c7419b0a9732a9f38746f,0d0029e51aef5e6fb62231150b530ba0:06ea5a270f22c24d4c79ae02850f2cfe,44e1ff09cfb75a1d8bf425bd8f86b88e:b7591938143cf39af1868c153d38abab,7f70179dd50d57bc8b8de7131fd0f8a0:79bb141e2692a686f3b698fcd87c8a18,17c3370f4e7d59928fbfeb5156fe08b6:9cde0c2583ca11e3003cf35a3a261499
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/*~hmac=69236032dd8443d6a0f7b9e186492cb3401c4ed6798002b59cb59b4178128ea2|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/*~hmac=69236032dd8443d6a0f7b9e186492cb3401c4ed6798002b59cb59b4178128ea2&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/*~hmac=1c39a77ee6213db8a0df125d3e9957203c2006080d7ed6e4d8e25540412a39e9|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBanglaSonar_BTS/WDVLive/*~hmac=1c39a77ee6213db8a0df125d3e9957203c2006080d7ed6e4d8e25540412a39e9&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Anmol Cinema" tvg-name="Anmol Cinema" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/57/61/300309_1750315631111_l_medium.jpg",Anmol Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=0cae846919dc51b9ab7e2587f0afda72:be14da8fe61f47f6e64f787de79de055,ae17cd18e1b25a3992492cef209db9d4:27f51f9f392e5d2bb2a1ba22b2a2d54e,f0e8602817f356038e4276ca23613f5c:27bce09b5231b5c22632e5f66d89e7a7,5eca99112f7c5ff6b84596f7933c88a5:e70f2446b81726f5883f00aab550042a,bef4b68dfe0f58d492105d3428535dc5:ba95b4148afc070e476ac1ff698c1b30
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=0db4c17d94b5dc5a59eba917c9d3d27d37ed416196b87bc7088695e85e984522|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=0db4c17d94b5dc5a59eba917c9d3d27d37ed416196b87bc7088695e85e984522&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=e34decfaaeaac02632f0fbe9d9ae36c6e4557991f945a99c64eb59957237e844|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=e34decfaaeaac02632f0fbe9d9ae36c6e4557991f945a99c64eb59957237e844&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Cinema" tvg-name="Zee Cinema" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/64/80/300310_1750316393764_l_medium.jpg",Zee Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=2c468462b4a0519e8418e48fb245e576:7e0897ecd84028f207f9bc4dc9af121b,72f5b10481c65835bc969525b1fc6c02:6984d668c9d60ba2bdd0b31124de8884,88493521781958eaa1818274acf5e8ce:eb2f44e77d05f7700e0e4fb62153f034,a259eaf6e8d25dd6ba953ffee8dbefc4:9df943e8a526263a68e72f0e8d641fda,7d6b7fd190b559938dae4ba3db6876f8:511064b78ed6000de973fa1366b20e1d
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=80abdc5eb3864aebbe1dc2022c5a08551fc00855286f1ef1b188f0bc27111522|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=80abdc5eb3864aebbe1dc2022c5a08551fc00855286f1ef1b188f0bc27111522&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=c9616edebc9092632d8ab602a6ad5a3428e9437da35ab58a9f51b1da14edd4ee|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=c9616edebc9092632d8ab602a6ad5a3428e9437da35ab58a9f51b1da14edd4ee&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Bollywood" tvg-name="Zee Bollywood" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/13/88/300312_1750316166669_l_medium.jpg",Zee Bollywood
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=5e0987363f8f514a8f565b9f35b60f07:9599c326729efa1cd14210f5315aa776,3cdbde3855e4527d86a2de93767f226f:51fed72194131b1c00897616888e4cd6,edec75afcbfa58008cbcbc70d58742d5:41875675fa314fb9a3e71f475027551e,922e34a7b8805109875f6945e926e827:e5e33334ac27ad22f9314d376290dfd2,8508f2dbb661561ab5550714dc618f5d:e24a310e7ab3928384b3c58bdbbf73e3
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=f84bdbe2e3115d271b5031e256a7a2c608aa9a5ae2c35a9c7b8daa5381d2edfd|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=f84bdbe2e3115d271b5031e256a7a2c608aa9a5ae2c35a9c7b8daa5381d2edfd&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=5db12f85881d6e851e97067bf44503925571687b369dd182c13beb85367b90b7|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=5db12f85881d6e851e97067bf44503925571687b369dd182c13beb85367b90b7&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="&Pictures" tvg-name="&Pictures" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/47/48/300315_1750315098619_l_medium.jpg",&Pictures
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=c6ee62a2b6485eefa951aa40fd36c9a5:56222bbfc47fba1b39ae7245103f32df,01ade7b313d75a3c894d89e4d88788c8:e4f4594eb6d2028a4808f939f7d2803d,8fb310f59da250229c68db35c6b7071b:fee30274aaafa7c1c0ab9b762db2b967,32a67aba16855c59954285d162a2351d:b943182ec142edfd95579436460d764b,c81848c0757c5b468f46e19acabd9e8d:31ffc84e75ecd120a161d4b96b997075
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=9590756c9bad78604c761ce656f08757e7b9d189e5c5b44b6b51cc9f1ac2a94a|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=9590756c9bad78604c761ce656f08757e7b9d189e5c5b44b6b51cc9f1ac2a94a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=8fc54a7141a1df5367d6e5681621514be798c16f1c6e4279a7c9be77e4b43744|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=8fc54a7141a1df5367d6e5681621514be798c16f1c6e4279a7c9be77e4b43744&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="&xplor HD" tvg-name="&xplor HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/57/69/300322_1750315193182_l_medium.jpg",&xplor HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=011009d86d06586eb1396722e55ffd2b:186315be04a0de4c835b79aca1cf03f2,9e968f54328f58ac914a7f71e09aaf71:d3970277d55c7b34bc420698c6e920f3,0031338a1d50554282e417a19ca49364:4d71ccfd44a346f344cdff9f73d79a49,9b60b9a79df7587b97ce18e8d23e40e1:533d91454d587b5f88f8da9df224a511,a17c55a83ed55d3d843b3d3c55db7d6f:8362eabd4f344f9e11a08fabd2252d22
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=eb24167ac631ee79a984fa149804acd276495de62a6e3cb2747d89ceeef126da|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=eb24167ac631ee79a984fa149804acd276495de62a6e3cb2747d89ceeef126da&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=0b395ec415f996072314ff25dc0f75cbbbd489353ba725364ee07a42846d40c5|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=0b395ec415f996072314ff25dc0f75cbbbd489353ba725364ee07a42846d40c5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="&Pictures HD" tvg-name="&Pictures HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/57/85/300328_1768298229253_l_medium.jpg",&Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=44fe94d36c805cb19068afa8afefa67d:807af52ba671f10c1127cf7901b16b0a,f46e0d24d4e15eb99dd8739315be218b:6fe0210a22a92a893c55253163151245,e043d52515415ade82356a6546fb99c6:68062e7cb45e88955d64f87f110f0047,22b6b02b053d5271a874fc37b8b62f5c:b74cff91d1091c9968c61ea4c8cb8a3b,b4c6014d89505062bc35dee0ed519bed:2eac17b4204a2fa7a0f67ce63288fafe
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=c11172ccf75d4461bbefa571639bd95e3c892a6d9a53d11130d508b946848a0a|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=c11172ccf75d4461bbefa571639bd95e3c892a6d9a53d11130d508b946848a0a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=a84c75049b12b54a54f9cbffef0104f8d8b58047bee84402a502fe5529670743|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=a84c75049b12b54a54f9cbffef0104f8d8b58047bee84402a502fe5529670743&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Cinema HD" tvg-name="Zee Cinema HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/76/6/300330_1768289570432_l_medium.jpg",Zee Cinema HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=27eb79e6c8ef594ea8508011b606bb02:1dd808f8b8e367dd9205128bc0865dee,2f73fd6fc33055f0931e6b52989a968b:67821d540d498438c3c84e13b8971f77,eaf2c59f5bad5ce293838b116585174c:a85d1ce160047f14bfb2b93a1ef23859,70df41ef3a3654d7b1cb13fbb2430480:dd83f24ebf2fb5ef5aafb075b9451d44,ae9a750f39ee523c88f71c47872029ce:ce973e45f923884cce42020da0fb6398
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=37369fe78f616984f0f1eacab6d0fe90ee41e6661f9cfd97f05a5eed2dfb0e12|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=37369fe78f616984f0f1eacab6d0fe90ee41e6661f9cfd97f05a5eed2dfb0e12&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=b996a5392e8df19c537c8a9e2ab4ab8c11773ad800b4febc014674bcfb2f78f3|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=b996a5392e8df19c537c8a9e2ab4ab8c11773ad800b4febc014674bcfb2f78f3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Anmol Cinema 2" tvg-name="Anmol Cinema 2" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/27/32/300332_1750315589198_l_medium.jpg",Anmol Cinema 2
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=40f7535ea39f50f780eb12c80f53aeb3:79972bab850dd4d5e9352c4b44aeda3a,7259fc84ef195c6eb232b40e27e6d3cb:3eac2a68042a3670d809c706f86629dd,d51d3d1a5d4f5cc595a255490dea4f95:743a7ef58a21b1427f932dcb639aeb16,972bdcd38a3a5e3c9d5298f81f624f8c:017ceda8c1d94f6f7086835917fd9751,67128bfb5099549095d957ca4d1c107a:c9f0fcbcfbe64926bba574809b40eeb6
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/*~hmac=2d1030dbdfb666e4c5f56efa1c49c558f050fe6f563d70091374496063b1ba71|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/*~hmac=2d1030dbdfb666e4c5f56efa1c49c558f050fe6f563d70091374496063b1ba71&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/*~hmac=a98e1180f2900fd9d5071d27c2c729a584af2e9f47d38f71d3a053d1f27f3bd2|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAnmolCinema2_BTS/WDVLive/*~hmac=a98e1180f2900fd9d5071d27c2c729a584af2e9f47d38f71d3a053d1f27f3bd2&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Cinemalu" tvg-name="Zee Cinemalu" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298488388_l_medium.jpg",Zee Cinemalu
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=3db8e82140e6504d8637dd423e6431b5:22333ba7ccf62d4fe9934adb8d1b81c3,3852c9e26a805f4c998f64080fbf95b2:5cfd2f3d176975da7fce0c35a644ae2d,c4ce419a51d75db8bc150d177e457b7d:69e103a770cd110fe88767a5236ce33a,e0cce49ed0385d59b42ad7ec7217cca8:768662ebf4d6a57c1722bfb9be194448,74f80e0684175c20887d1f3e9367c38f:b9321eccbeca86c19f7f80446c635837
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=48cd40ee7317150dd102e0ce19c84da771cbde145d9bafca9896041e5c2848dd|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=48cd40ee7317150dd102e0ce19c84da771cbde145d9bafca9896041e5c2848dd&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=c8888ebb15e3ab8b2ff1f9ac3178befbab6984e52e362d47027d26c4d6a2352f|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=c8888ebb15e3ab8b2ff1f9ac3178befbab6984e52e362d47027d26c4d6a2352f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Action" tvg-name="Zee Action" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/14/88/300350_1750315442962_l_medium.jpg",Zee Action
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=d2fb0c818acb5684865ecf55afec644c:f6720a3844a47959f4cbd77c84de7533,bee67e0de5a15717b6a871614b91b0f3:c9127c8927ffe95446ed7acdc03da664,1e93a2d066d65a419ff727950c5878be:a47fe0841077a4f434597146436574b5,0b045160e98c5e138819b41b659470dc:fd539c538e9cd79a6b65fd61e1421219,6eeaa4f6093657e78c816ce4f27c862f:5cec930ed19d64d7b336ce2dbfb27f9a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=5ca4ec5b7986d65b33f29405c60c92a02da8d9df47902508d5acf8d8f7e8657e|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=5ca4ec5b7986d65b33f29405c60c92a02da8d9df47902508d5acf8d8f7e8657e&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=e1e169ad570c033866dd277567e4ae86cbf2e94ac18b512dc1782183b2191671|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=e1e169ad570c033866dd277567e4ae86cbf2e94ac18b512dc1782183b2191671&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Talkies" tvg-name="Zee Talkies" group-title="Movies" tvg-language="Marathi" tvg-logo="https://img.media.jio.com/tvpimages/1/19/300351_1750317659918_l_medium.jpg",Zee Talkies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=b495c6bba74d52039b0d310ef2bc9cc2:8672293f4472f01fdf74660e2e0fd602,d017974d08965ef19ddb80da7bbd9678:14cc669c720dca403ec5566fc97dbff8,ca5d6e1f882750ec8ec4ae5072acd431:d41408529436e60492dde72f0ef493e5,15fd29096c4f52a4b546cc2558a6c1d8:a8f9efa6a718abc90da7eb6d039ab688,dca1d44892b452a7a1121842007ef3b4:c0709e63f9ed2eb851f7a325c7e65b3e
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=81ed881049cd957ec1fcb33fdbb4c6c6984ff5cee736a36e25c41ee84392a639|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=81ed881049cd957ec1fcb33fdbb4c6c6984ff5cee736a36e25c41ee84392a639&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=34596c8f3d3b27f9bfcc27ffc2f06d1718128d229d6b6b3db5368e058f39a87c|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=34596c8f3d3b27f9bfcc27ffc2f06d1718128d229d6b6b3db5368e058f39a87c&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Classic" tvg-name="Zee Classic" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/18/29/300374_1768298260213_l_medium.jpg",Zee Classic
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=9cc3ecd62e0c573c8290d06012aeb0b7:a1b674c4b99cf993e07a703b1991ffb6,d2aaf9dc3f165be5973078114f39a404:37eb60ac36fcb79cdc61873e2e344ca0,3f9b0df9e5cf5ddaac5ecb9dbde78e90:a8785da8f516b51bf0f6ae4455751ac2,0d5f5d55b69f59498c822cbf351e278d:4f67e1403384b9815bb15b56c7a03abf,5486cdf952e7504693de561eb56545b4:83e0d2442faff2af5be31175d1e1f9ec
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=632aa814520f25e1fd40bfd7eca7bd01e4255c6de2cedb74da3447db351e25ef|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=632aa814520f25e1fd40bfd7eca7bd01e4255c6de2cedb74da3447db351e25ef&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=bda14f3bcdd2f61224b1b907b78aaebb3b75abcd1a45bd8556a4c95af97ad5ab|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=bda14f3bcdd2f61224b1b907b78aaebb3b75abcd1a45bd8556a4c95af97ad5ab&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Power HD" tvg-name="Zee Power HD" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/30/22/300488_1757404126262_l_medium.jpg",Zee Power HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=9e3738b60d4b51cbafd4d3d23d4eec11:8c0304153e927e7a230c272fee7140e1,5411e462c9885b42824a284ade093e9d:2b0de3a72666ea6e9287b33a15629e46,7358114c3c6e5fd9b368d0643b0e71a7:50fa63fedfabf3596d18bd4222bf19e9,569ae734a8d952b3bc572a939aaeca0e:ec992346d3fa42b58f938f551e37b908,0194eda326dd53cc8798e2e4e1299c79:d25d3211bc57554bfdb615d4445d14ee
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=10daaaa54b193ed340fc62fdd6533af1654d0b3fd8f9585eeeaa8d33f22a8e39|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=10daaaa54b193ed340fc62fdd6533af1654d0b3fd8f9585eeeaa8d33f22a8e39&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=614dd7e940efc29fa8a692bd04e31181ac10d12d403a16d86c8ef546b929b31a|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=614dd7e940efc29fa8a692bd04e31181ac10d12d403a16d86c8ef546b929b31a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Cineplex Bollywood" tvg-name="Colors Cineplex Bollywood" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/imagespublic/26/56/301024_1619522312668_l_medium.jpg",Colors Cineplex Bollywood
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=756763a5d99053b4bd65813bd9a9f907:043276975b2680b7b8b63591a26528e0,5da7836c77cb5ea89835bca1174881f8:b5fd398d4965c01da20d7a218eae75f3,8cdce560f1e55fe4b8db4f456c3d0143:c3d4e9b5fe5253ee4af3b5c4716f3ccc,df97f9d0b17b5e66a6d1ab2316fae21c:e8afbee62b73529075a9f7815670f90b,5c63c965d93e508395cefb7dc3404adf:6d9b468c1499a56d21b6d0876aed44c6
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/*~hmac=94e7b91249a6d6952e42e77ffaf467c73b4d8de608bf1910ee7130b494c4519b|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/*~hmac=94e7b91249a6d6952e42e77ffaf467c73b4d8de608bf1910ee7130b494c4519b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/*~hmac=ea96c18dd847dfc166be8d093e1fab021b2a6d6ccebda3f6dcf3856490dfc955|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/*~hmac=ea96c18dd847dfc166be8d093e1fab021b2a6d6ccebda3f6dcf3856490dfc955&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Cineplex Superhits" tvg-name="Colors Cineplex Superhits" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/imagespublic/60/76/301384_1683104125728_l_medium.jpg",Colors Cineplex Superhits
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=e6155ab8c7085be892141ab0bee9fffb:8295ae40c472be09795ce9bbdd9524a6,c29659d415e95f33883ef00817f3022a:d56cad9f8a0036bb88a60f389a29075c,bd7fef10257850f39ff9a38a93afd966:d1b4180b35ac7df8409d6e8cefa56779,fde2920f1c7d53e78ba09a06cd964923:f7012dfb6b033de4acccfd8dd558e581,ade44c346c555fae9de0d8fbc1be65f9:12208829574e5df4940be8eadc12d631
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/*~hmac=1fefd0e5acfcd557ac343afb2860e89586629766e49f7291aa1991ac663b1094|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/*~hmac=1fefd0e5acfcd557ac343afb2860e89586629766e49f7291aa1991ac663b1094&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/*~hmac=e73f0887158f9e1e61690a2b4b01c9cbf63ee00f0a8aef80b774fbb8d028da2f|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/*~hmac=e73f0887158f9e1e61690a2b4b01c9cbf63ee00f0a8aef80b774fbb8d028da2f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sony MAX 2" tvg-name="Sony MAX 2" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/imagespublic/81/86/301559_1697790293245_l_medium.jpg",Sony MAX 2
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=e6747f14bca759f3901f60bb6d21bff9:b8de2b210461c1e72d310a63861a8ecf,13f768ab77d65b86bf58220222d4dcd5:9a66eee6ba47cee9ca5a85917b20f843,0e045197d8925853854ce3939f1d10a3:50e7cbe8a1c5c3c1754ae83348aba3b7,47498c7f847c5d31a350305e76f28638:ae785f83923fbdcdc92e021fb2c3a372,39f8e597beb856e4bfc021dddc284a40:5f8e6a1503e1844e61af7bdf4f364c0d
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_MAX2_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_MAX2_BTS/WDVLive/*~hmac=e90cb05bb8f97752a8bcf415b35c84fef279a86ef0229ad981cf45256832c1b8|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Sony_MAX2_BTS/WDVLive/*~hmac=e90cb05bb8f97752a8bcf415b35c84fef279a86ef0229ad981cf45256832c1b8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sony_MAX2_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_MAX2_BTS/WDVLive/*~hmac=5216d701fc783e1672a5f59411411178599b8e926ba28340ce177abb76a7ec81|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Sony_MAX2_BTS/WDVLive/*~hmac=5216d701fc783e1672a5f59411411178599b8e926ba28340ce177abb76a7ec81&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold HD" tvg-name="Star Gold HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/65/42/301971_1796609175678_l_medium.jpg",Star Gold HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=873cfe2ed7635dbf8e0c39e22f706b34:c2b4de8e33fb8473e9624356b2ad4d58,a551f23ac0825b20a3e9c4a078e295e5:3cbc91a60cd405a1d7d1897159a68f09,3fcef7e8ae415feb9046968d76c63142:cb559ed453f5d1e00b910df388888079,dd1541b88e185e0db42ad3b6fdceb29f:60e337cef226bfc3ec81b59656097588,4350b9a03068551b89d2234285e385fb:c2ccc73227a4506f76a0c562a609da85
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=0d357edbffac7b1914c0755a84fb79dec6ded1118c4cca758ce456088d169e5d|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=0d357edbffac7b1914c0755a84fb79dec6ded1118c4cca758ce456088d169e5d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=f9656f742d2d384202119a9270785b3a7a6dee9669b220390ce37c7128ddd767|cookie=__hdnea__=st=1798109362~exp=1798130962~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=f9656f742d2d384202119a9270785b3a7a6dee9669b220390ce37c7128ddd767&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Maa Movies HD" tvg-name="Star Maa Movies HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/84/38/301978_1749652834239_l_medium.jpg",Star Maa Movies HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=ec20650df1c05eb28f27abfea9896127:a5a441ddedde99fe45403abd05acd3af,6f5a365ebad05933abf9d544f28f9a8a:eebc03ee1261f8a54778027c3e18919d,082282bb870055eea896e1442fd36722:ead1ec1c78f8e55124687987aec04db8,a472ac0cb17b59848b1e8a0b37685f5d:3a91e873c2f68b7ad8b2510146dd9d39,9b608f7ebaa85045a84ca1ad57f752cf:fb057aa26eaa860fab662ce439f7912f
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=1fe7e3691ebd9708667f2407a88c943ff4b06b5eb965111a9bb867de06a7a594|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=1fe7e3691ebd9708667f2407a88c943ff4b06b5eb965111a9bb867de06a7a594&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=d0bbc957977c786aaba5c80e2dab1027cebdc51f84cfbc0bf1ab985a08679636|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=d0bbc957977c786aaba5c80e2dab1027cebdc51f84cfbc0bf1ab985a08679636&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Movies HD" tvg-name="Star Movies HD" group-title="Movies" tvg-language="English" tvg-logo="https://img.media.jio.com/tvpimages/57/79/301980_1753202724101_l_medium.jpg",Star Movies HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=aad950e256545544b847fe5de5a1b83e:579c6c3d3ed74b82e779103f10c3aff7,39e34c77778e54c8b193f7e56e70c7d9:cb5ea4fa8dd1315594b6b14f6a4e0c33,f97a713cf2e157e6857067136f99b06f:3f285b5ddf7ba785a9f411cdd8dc7c25,2234b2214db4543e90cc58e92ed0dfb8:858e95e4741c2ee8a0384505b6c02014,0a718777cde25d9a8e0fc4a766df3926:e534ca5741431ae715670ee29b2b0253
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/StarMoviesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/StarMoviesHD_BTS/WDVLive/*~hmac=6b3770b1be3f263dab1cac35b6c1934555784d2aa5abb08507196710918be231|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/StarMoviesHD_BTS/WDVLive/*~hmac=6b3770b1be3f263dab1cac35b6c1934555784d2aa5abb08507196710918be231&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/StarMoviesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/StarMoviesHD_BTS/WDVLive/*~hmac=ee965a55f5830e12e756ee21e524a207286a3a3720936d5939553c7884a81aed|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/StarMoviesHD_BTS/WDVLive/*~hmac=ee965a55f5830e12e756ee21e524a207286a3a3720936d5939553c7884a81aed&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Movies Select HD" tvg-name="Star Movies Select HD" group-title="Movies" tvg-language="English" tvg-logo="https://img.media.jio.com/tvpimages/79/1/301984_1753202771128_l_medium.jpg",Star Movies Select HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=3e0965e7f72a5769a5149ce587a120c4:0555333e829be8de67761bfae78fcb17,77a0c2be912850d6b861e11839e60c54:f343c1802e7de9ef645a71354bf370b8,e572ff9c051650db8bd8b8dd4f1e5746:8696756b957685e0fe84929703ef3c82,e5707aa2068a51ad845cd5231ed44f9a:4789a8a706d900604a72e45586b543d4,70dada9e38915c2a91f711ea6b48ec3e:78f0251180fd09884f53ff0cc023e660
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/*~hmac=08e05e8a06454025fa544757b4e63e875b31f26fea05cf29a78e165e59a03551|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/*~hmac=08e05e8a06454025fa544757b4e63e875b31f26fea05cf29a78e165e59a03551&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/*~hmac=14dd2a58c8787ec8619c819601475d2b6b6f11c3b86860392d205bdf7d752e88|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/*~hmac=14dd2a58c8787ec8619c819601475d2b6b6f11c3b86860392d205bdf7d752e88&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Star Maa Movies" tvg-name="Star Maa Movies" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7421/567421-h",Star Maa Movies
+#EXTINF:-1 tvg-id="Star Maa Movies" tvg-name="Star Maa Movies" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/39/9/301985_1749652884224_l_medium.jpg",Star Maa Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key=18b7ece05d094614a3839978b9330000:267ba7674fbd4076bbf797eaa1dd16d0
-https://livetv.hotstar.com/mp1/gec-india-1540057036/9b002b1b2a3748b7a80a8512aef0bb8d/index.mpd|User-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&cookie=hdntl=exp=1798121932~acl=%2f*~id=5b25cf2c66c15acc0e7fd9ced5fb694e~data=hdntl~hmac=d0a6173d505c306de8d391fceb3a547efb3debe25faa848cfa6349de51dff26f&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+#KODIPROP:inputstream.adaptive.license_key=273a6c0640945832ba8bede9bec8247d:9983e3c8a0fc964aabd459d194b82e2f,786ee6318aa25582be7fdaa53b43cd05:dbfb7c9bab26b2d446576beba8b49696,d768b8b8f12d5e6e9925c6f9367c8faf:517fef9be84575cb63f6f1da36714fec,770d623f90fe576f91e27bedabee4db2:b26a383425b974cf0dbe0d4489bc7275,587cd1a4b36e5f25b3b4177277732fcc:0cd3bdc9e5d43a22bda431ee1ab23dd8
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Movies_BTS/WDVLive/*~hmac=fc20b0fabc445121c78a1eeebe3e93cd185dd19964a79233ea6ce0e8b3303446|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Movies_BTS/WDVLive/*~hmac=fc20b0fabc445121c78a1eeebe3e93cd185dd19964a79233ea6ce0e8b3303446&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold Select HD" tvg-name="Star Gold Select HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/90/90/301988_1753204123581_l_medium.jpg",Star Gold Select HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=78e4554863ba5e37aa138586efc2a0c7:abb380a8bed73fa959998cf5ddc61bb6,443ffbb3389c532eb865bf0bd019cf63:bc6975f391d8bc2de164a1999defe956,50f27016b2a05728ae5882879f21f26c:f0bd506fa1ce4dd3775637ae341a4716,3b3e8f2a768258d8bdc70d7ec3db9704:acc37d2d4358897cf2bc9786a91a5f57,ce1810a0a43f54469b3a21a2c3b09859:462773af0b88a8ae475c889d71e32875
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=cbca7cf2466defb494fc53bfbdc018501cdb0ae129b7cc695fa8ff1ff36c2dbb|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=cbca7cf2466defb494fc53bfbdc018501cdb0ae129b7cc695fa8ff1ff36c2dbb&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=d9ad88b16497689c2e63086a74788b68d8a302df4f20b4e083932106b2098b30|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=d9ad88b16497689c2e63086a74788b68d8a302df4f20b4e083932106b2098b30&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Movies" tvg-name="Star Movies" group-title="Movies" tvg-language="English" tvg-logo="https://img.media.jio.com/tvpimages/30/15/301990_1753204237734_l_medium.jpg",Star Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=f98876a815f1598e8bf5f44e67dead99:c1cca1ada8b0c124d0213d2462581641,7197fdf573345c5eb0fafc1967a3058b:84c993f1b62c03f8ec6cddb4795fc765,2bb2e5a93844549ba564eb7210d0962c:98b7681d04d9e8921bafa8dda8f4313f,59731b024ddd51829d3065724ac4bea9:2d88e2f734a910af84c32ca7d9c70c73,0144d8659949554f82b0cc685c4a44d7:167317a82375f146ff71f619fc956ac2
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=bf45230f8bac1bf42eeca4d7ca681daea45a7ef07d9e7ae12b92a04bbe0ccbba|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=bf45230f8bac1bf42eeca4d7ca681daea45a7ef07d9e7ae12b92a04bbe0ccbba&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=cbe1cd7d134cc05ec3bb6c43bb7ed1a5c49f8b38b4294d8092d5356c098ae11b|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=cbe1cd7d134cc05ec3bb6c43bb7ed1a5c49f8b38b4294d8092d5356c098ae11b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Vijay Super" tvg-name="Vijay Super" group-title="Movies" tvg-language="Tamil" tvg-logo="https://img.media.jio.com/tvpimages/33/63/301997_1753204388486_l_medium.jpg",Vijay Super
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=de77b4352b1256e19451a4ac35c4dcec:1cc558a5a79db96f8d1fb673342213a5,08003491469e5a83890346f69a395e71:760d6812454d25a9249e3ad1bdf5ebf7,5d7b4b2ea1d453a7bf727b026b9ee13f:eb2ef18465bbf51743338b4b8e55e7ed,8949bb5bb69a584f87e247d2cd99172c:072c61207aeb5cba9ee486c4a320eb94,59371a43c32a548a834206067b6521f7:8d82caef458744616dfe32e9993b3e21
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=7e8d09079d381807db015c72c70d1b785c21495500ad379f3d74c20b2f0f8297|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=7e8d09079d381807db015c72c70d1b785c21495500ad379f3d74c20b2f0f8297&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=fa7dcbef21f0e60a571d8a8a4be7d48b3126d39dc84c01ac83003990a06fe7c4|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=fa7dcbef21f0e60a571d8a8a4be7d48b3126d39dc84c01ac83003990a06fe7c4&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Utsav Movies" tvg-name="Star Utsav Movies" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/59/51/302000_1753204345248_l_medium.jpg",Star Utsav Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=d6465131aa215f3ab237827f21659928:d68995d8ba9a4e237d094f8e05070612,0c8a6ce607b35403874ea9572bb35f78:c545b4933227b11e5fb03f4a3db62920,44ddcb1fc1aa59d898b240467841e66c:b98b1f30f5da0cf19fbff27f353e41d1,fcbc8cad67e15fe2b5ff1d488a4ee0f9:bd1935a034868c7ab29fa95d8aa5d3e0,25c3dca19fed535db5233e3859d4f582:1e8cac37bd2965ee2994e34621b84d91
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/*~hmac=3472afa528f10f94cce8662ce2e7e685144d0d18e712582c6212e156a37d3ca5|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/*~hmac=3472afa528f10f94cce8662ce2e7e685144d0d18e712582c6212e156a37d3ca5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/*~hmac=5e57979d07fc8748d6f733a0ff4f4a2292b0c7c13eb825d73b5fe2ae30fa8cce|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/*~hmac=5e57979d07fc8748d6f733a0ff4f4a2292b0c7c13eb825d73b5fe2ae30fa8cce&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Maa Gold" tvg-name="Star Maa Gold" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/92/8/302001_1753187715915_l_medium.jpg",Star Maa Gold
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=9c4e0451d59051ce935201be970e6ac0:553802b1c0037ca9bc182bcf321bc72c,04076e7eb3be57c78d8aed666c7fecae:2a412f7e9c66f8890be2aa90ddce50d0,6583941b02d25ddc93c5a3bd54a6229c:c33043291db7399db6649a9b70768659,f7fb2c48c6975d2a9154f559903434be:fb845b7800b8fbecb3b9fbc950ea5d16,0cba9ae687f85521a31c8db0d1a21aa1:38039ea95509a3e7ac3e51383cd7f0e2
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=04aba507fea42ba32a6a5ce58dd62ca0c0ffce23befdf27752b67a006942af5f|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=04aba507fea42ba32a6a5ce58dd62ca0c0ffce23befdf27752b67a006942af5f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=3ed62b2500ad0a51917f1d1743905fb439bc94eabc5de9225922d6438704fc56|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=3ed62b2500ad0a51917f1d1743905fb439bc94eabc5de9225922d6438704fc56&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold 2" tvg-name="Star Gold 2" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/87/52/302077_1753204067118_l_medium.jpg",Star Gold 2
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=ce54c367b6c25f67a26fd9098bcfa166:8cfae438d8900dc0f7495b6ab37c1748,332029dc650d5ec78e0258044dd58f4b:e614e564476e15ec1a46787c4d978112,7d8528a12c885000a9701ae7323d4c13:7803195ef761d75f05739ab791ed9b9f,5fdb33b0b6de5d3c806a0708f89b840d:cdeadd719d7bdb21082f715f803016ee,cb345026282e5b52bb2e85297573602f:ce5ceecc2a78c8cbc98e070d8874ebfa
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=6dbcdbf717f73160a67bd2ce898806cb474f64eb5c91415cae162439d346f07d|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=6dbcdbf717f73160a67bd2ce898806cb474f64eb5c91415cae162439d346f07d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=7c1f48a0fd5b8bd65a9411b753afda5c161f3b8d119f7151d2e2b00a5abeeeb0|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=7c1f48a0fd5b8bd65a9411b753afda5c161f3b8d119f7151d2e2b00a5abeeeb0&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold Select" tvg-name="Star Gold Select" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/81/53/302078_1753204173796_l_medium.jpg",Star Gold Select
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=3f2f5d5712415dcd8737c0ff8e0b5625:b0a49ccff56ce56eafb8d46885403eb9,51a34200881d5132920712092111e316:6e9083078cef651ca995d5f6c8320c42,f5184fb580805133a9188272f324fe2e:b4cc81305edd433ebe9098bc0153fd85,8a25671d8aa75adcb7029cf5840e9185:4da791815ce5de25014849e577c26203,e43ec11c1dad588daf3b029b1c3027b1:dab73d8101c3a6c85b052e1cc1d3a926
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=0f19c84a3b847c792170442096f24a72e7a294da1c7be399fd89604892430d0b|cookie=__hdnea__=st=1798084162~exp=1798105762~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=0f19c84a3b847c792170442096f24a72e7a294da1c7be399fd89604892430d0b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=1d023bb95998ec1c995d93314d55ef882d4d2951e8516e955c45af6260d2b2af|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=1d023bb95998ec1c995d93314d55ef882d4d2951e8516e955c45af6260d2b2af&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="Star Suvarna Plus" tvg-name="Star Suvarna Plus" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/82/94/302081_1753202838405_l_medium.jpg",Star Suvarna Plus
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=fc3c7d4408595bed85f7a1a3d086154e:7679f94ffa701a75a55cb9bf7b883cb4,aa7c3b80182250f5b2791fbbe84ac2be:74fc39986e10d764cd7867bd14cdbd83,09c8398bd18e564aaed2134b966ba9a0:a82140c0f35194348693d124b2822da1,a4858386e395593da7d2a381b9375ea0:e74b9c489e79821b949287ba1a841ba2,872124cc42f4562a948ba23af4d4424a:d4569b9842da662ef38175274436e9b0
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Suvarna_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=33cb2b64b82b7ba7f5a3bf23a22e4ed8da4af8d16d6506500d39937cb39fa6e3|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Suvarna_Plus_BTS/WDVLive/*~hmac=33cb2b64b82b7ba7f5a3bf23a22e4ed8da4af8d16d6506500d39937cb39fa6e3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Pravah Pictures HD" tvg-name="Star Pravah Pictures HD" group-title="Movies" tvg-language="Marathi" tvg-logo="https://img.media.jio.com/tvpimages/48/78/302094_1753185803940_l_medium.jpg",Star Pravah Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=d38892cc44be5800af0607090a387bb9:1912473752c7d36fb092fd67f2890e16,ddf7f2fe49e859a7bb5b04f72dc338b8:20fbb6a6c418c3e03dee23e4788fe22a,9812a1df70fd5f29b855f8f9b78a4648:091cd0f39187be5f3665579283e92bf2,4e85d76d0fb55da5bd60caff982b73c9:63f6f77f1cc13f1488f200f505d7d775,d9bd450b1b435481948cf8a2860ed59e:e965450ff844f54a26a6a9a9a141c9fb
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=36be922fea85be1553f83a70db9662a7f140e5e5d8534947a5d5b3ab932ef526|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=36be922fea85be1553f83a70db9662a7f140e5e5d8534947a5d5b3ab932ef526&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=f2e35c1a91bda506c79283b24646fe4ffda9a3d80f481c8ffc6b673572774654|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=f2e35c1a91bda506c79283b24646fe4ffda9a3d80f481c8ffc6b673572774654&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Jalsha Movies HD" tvg-name="Jalsha Movies HD" group-title="Movies" tvg-language="Bengali" tvg-logo="https://img.media.jio.com/tvpimages/92/42/302096_1749652323250_l_medium.jpg",Jalsha Movies HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=a5e75eb3139b50bd89ac9c763a71209e:a445a782098891a4180e74cfb858bc49,fa3ffe458df65aaa84d476ead304951f:e9f0a3496ea6492d9cd72afa8c6ac0f6,51ec60a01ca2582489222d86dd403554:2efb6de4c53c82828b6dee4c52bedb1e,d036596045ca5eb4ae1fb45571b2f718:6a95317b5c8b0ec3fe0bc5f5b79a36c9,54a7928fe7c050f1baaa947bada1f26a:dae226e7c86c1e6ac720e9f5e32a019f
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/*~hmac=5c8d361f4dfa43e60211c01dbbd1da8d4c9eb31f4c08604c26b57eee30eceb70|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/*~hmac=5c8d361f4dfa43e60211c01dbbd1da8d4c9eb31f4c08604c26b57eee30eceb70&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/*~hmac=aed8961e142adc0d162d09288581728ea4d2381468ac0ac7308dbfeff68edaa3|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/*~hmac=aed8961e142adc0d162d09288581728ea4d2381468ac0ac7308dbfeff68edaa3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Asianet Movies" tvg-name="Asianet Movies" group-title="Movies" tvg-language="Malayalam" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7400/567400-h",Asianet Movies
+#EXTINF:-1 tvg-id="Asianet Movies" tvg-name="Asianet Movies" group-title="Movies" tvg-language="Malayalam" tvg-logo="https://img.media.jio.com/tvpimages/47/31/302099_1753203208252_l_medium.jpg",Asianet Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key=53e552bf422a4feeb017e38ba43e0000:9cf91549836b4ce98e9d8137591dd38e
-https://livetv.hotstar.com/mp1/gec-india-1540057039/96454b89b9cd49df822108b6975a1a60/index.mpd|User-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&cookie=hdntl=exp=1798121932~acl=%2f*~id=5b25cf2c66c15acc0e7fd9ced5fb694e~data=hdntl~hmac=d0a6173d505c306de8d391fceb3a547efb3debe25faa848cfa6349de51dff26f&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+#KODIPROP:inputstream.adaptive.license_key=c45b434f882f52719016cf7d2ef8538c:1e84a0fed1a2e416c16fa1f22649e0f1,38557b45b7ce52d6b63f10466af0dca2:9f36fa29c278390144c47a1590d9abbd,c2dc2776122a5eda83a284504830107a:607e57f7a55552d3cba407cf31adb76c,782df1bdadaf502bb3e9804ec5418c9c:92bc6be912c11a48d53751cb3106fe16,409fb50367c15b64af726ff58f52a8e8:9a28f562697f32e67a9723fa22b417ee
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=363e3dd12ec68352822cfa56464cbd79f068b20585bba78d0470d64f175c09dd|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=363e3dd12ec68352822cfa56464cbd79f068b20585bba78d0470d64f175c09dd&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Pravah Pictures" tvg-name="Pravah Pictures" group-title="Movies" tvg-language="Marathi" tvg-logo="https://img.media.jio.com/tvpimages/1/56/302102_1753201905584_l_medium.jpg",Pravah Pictures
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=361676e3fdd35743bcad0d240d4b75c5:2f2e5babfe2d5e31eeb683c12572d17e,eabfa370506e546f803535e515d6e591:33671b02dcee9dfaca7c37a7b5cc81a1,b0113d6060525d139dc572307a317223:5d0ca6e12ee9782b9d2d1f85ea3a6490,03cd1e3ee02b543abd24540fbf78731f:dfea67acbc4b513cd52370495c3354c7,0e7b240148b65bef932dffcad53dee8e:cad0a3c624e2bc2548abec44af285676
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=b5da4eb9bf1863a1abaa865bc3320a2f207a96be5e295f639678ca39758ce52a|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=b5da4eb9bf1863a1abaa865bc3320a2f207a96be5e295f639678ca39758ce52a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=4f8ba5f69763ec808027915df5119a71f31449e3fb8c1be8e0dc5894cad9399b|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=4f8ba5f69763ec808027915df5119a71f31449e3fb8c1be8e0dc5894cad9399b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold Romance" tvg-name="Star Gold Romance" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/26/56/302103_1753186907075_l_medium.jpg",Star Gold Romance
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=8c78072ee848511882ad863d43a6c4fe:264037ff801602e3dcfe927bcef8c90a,d670b6369f7c5b92919baf16f2e82ac8:c26ca1eb6195beb190901d8b1a5e2731,62b3554475e05dadbcca01c092f3bcdf:c4d7c813a30b4657dcca9d8a658c1345,5c2d28e3b667527aa0588bcc612c894b:3e82eef9b5d5c5d2b9b1479918c552ef,e02f67a6cff2511b94eb9b5caa74427d:4d3c9eeaef4389daa561204bf8b94810
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Romance_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=bf107ee0448a7163ed75941707b03d90b9bc50dac0efabd1e827202686b63014|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=bf107ee0448a7163ed75941707b03d90b9bc50dac0efabd1e827202686b63014&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Romance_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=302cfa6f52c3596901d6f67a298cac8ec2dc03de02c8fdb26226f0dca32502df|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Romance_BTS/WDVLive/*~hmac=302cfa6f52c3596901d6f67a298cac8ec2dc03de02c8fdb26226f0dca32502df&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold 2 HD" tvg-name="Star Gold 2 HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/73/72/302104_1753204022975_l_medium.jpg",Star Gold 2 HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=89ef6ed31dc95fe6a93d419c9e1ec170:f4febdd6a9e606a5886af20233491466,c36a6e569233553aba59769f4836fdc5:8dc7e83aebd6aaa7cd024d273ec04354,40f43a4517f8546a920c02b41da475f9:74bef3786bf0cd52f5953de55fd73ecc,2ac1945910ad5236962147f22f1a6a97:953279bc4dfa0aa40decf919ca388568,43155c2950d55de094d215bc4b1bbee5:aeb7b0f26f5d97a185f1ddf4de7258b2
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=51c8506ac3356957420b499422e234820738fe2e90e1fb91d89213b2cb58b2d5|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=51c8506ac3356957420b499422e234820738fe2e90e1fb91d89213b2cb58b2d5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=3d5424254ec2823471a036af1911172f1db65d319bf529659b703774c79d02db|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=3d5424254ec2823471a036af1911172f1db65d319bf529659b703774c79d02db&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Movies Select" tvg-name="Star Movies Select" group-title="Movies" tvg-language="English" tvg-logo="https://img.media.jio.com/tvpimages/73/98/302106_1753204271264_l_medium.jpg",Star Movies Select
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=2b7d642f9131595d91c70feb015e185e:4ad82d6840af4127076475428f7a946a,e686634e3b0559e1b16e9b20984acb4a:b3a25d429f39832d3ab5ec4202bf21ee,782231e47ec45bf1b8e92378c521218d:7b76189e6a1ea691490f5443cdf8b2b6,0dcdf6830c455a82aa70d3d23a03fd2d:5006019c5cfda5ae1d338bf681e1e38f,917cb01d6ea8552ea0cbee12f97d934f:ecb9aece4b442a6506674332238fbaff
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=703eaec6ca72886b051d4418433a53a2b6bf9cf61cee8ad596e94b10c91b4804|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=703eaec6ca72886b051d4418433a53a2b6bf9cf61cee8ad596e94b10c91b4804&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=c32dee6bc50c7e8d10cd08aa2e87b954766dcf681f84065aec2704e9f1b99c5e|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=c32dee6bc50c7e8d10cd08aa2e87b954766dcf681f84065aec2704e9f1b99c5e&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Star Gold Thrills" tvg-name="Star Gold Thrills" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/0/16/302108_1753186948065_l_medium.jpg",Star Gold Thrills
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=78ba6a1a77d0513c89c0f83fa36d5610:81c2038627d0dc2be6987f515693f5e9,c4482270cc0e593e84707b4f57f68b6a:ea6d5a68c7d4533719b307e7b4701c38,f5d2e11810a05c028e52bd099b422c6c:d105220308c713f9e9af1190542276f6,676f2f9575d35d2e947a998a77b01c03:9189716fd1d0193b1cc4546e56ea3ba6,99bbf15137485dc2ba3da4f0e0a69e98:5b43588f4cf039e5e54d3e6d8a948550
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/*~hmac=fb2a51211b3dac96fa3ee134a770ec960543a23047cf47fd10020520908ac2e5|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/*~hmac=fb2a51211b3dac96fa3ee134a770ec960543a23047cf47fd10020520908ac2e5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/*~hmac=ad0ce07ec4dc21ba5954c981274ad8fce717715f36f283fc0746687427ad7a90|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Star_Gold_Thrills_BTS/WDVLive/*~hmac=ad0ce07ec4dc21ba5954c981274ad8fce717715f36f283fc0746687427ad7a90&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Talkies HD" tvg-name="Zee Talkies HD" group-title="Movies" tvg-language="Marathi" tvg-logo="https://img.media.jio.com/tvpimages/82/8/304091_1768289478480_l_medium.jpg",Zee Talkies HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=784d6511ea4d5941a3f9314bf3fa4b90:7e09f01537acdee0dad3ade6a6e0a31d,4e0f0739a3af56e99880d55741f6d93d:39b3272f860c3cc1f35c2b7465333709,99f70585a63354afa003d58566b0c40d:4e4b2881e4b5061d5cc8bdc9d47d0e9a,344307eee6615e06a36194ad4290c445:0a279a2096e60b28b32c23f062051b3b,3da15a5b9a6d5b57a54c3a69342130d4:0168bebf1d0d8b8130c6d16ec7c1a7ec
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=2b803eceb91b439824259a469fdcf35addb320871707f6c1dc9afb6b3b656893|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=2b803eceb91b439824259a469fdcf35addb320871707f6c1dc9afb6b3b656893&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=f74330eb41627eadcee40c66e1e6239bd38b1a4369fad827950386c16f2ec2b4|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=f74330eb41627eadcee40c66e1e6239bd38b1a4369fad827950386c16f2ec2b4&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Cinemalu HD" tvg-name="Zee Cinemalu HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467978244_l_medium.jpg",Zee Cinemalu HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=eef2842de0e15f42a6c4fb1a738e1d57:2919274f6d2e46938389bbddf3773efb,759378e46835516b8d94d681509af874:84f2d21a721e8ea6e03dadafeca958e3,507a76b7d73455f6b1bb302467e555e4:f9be546a1a19eedf4f67a7739b7afb20,8410744eb1845e629475f0e7fa5fd0bf:ab83e1703f052520a2a1ef3bfb55d8ab,730ed5cd30895628a4db7ef0a49db01a:518d8c106dfae40459b231119ecd80d7
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=bfbdc9786e5531060f28286c298cc9567518bf95cbb40b5afc88477ed97aaf67|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=bfbdc9786e5531060f28286c298cc9567518bf95cbb40b5afc88477ed97aaf67&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=c84d07fbcfd125261311d8cef7b70f862a368ae969a9adcc4d2307e8db68e1aa|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=c84d07fbcfd125261311d8cef7b70f862a368ae969a9adcc4d2307e8db68e1aa&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Thirai HD" tvg-name="Zee Thirai HD" group-title="Movies" tvg-language="Tamil" tvg-logo="https://img.media.jio.com/tvpimages/59/93/304103_1768463712650_l_medium.jpg",Zee Thirai HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=58d0716748ee52f4a55cf7baa6e072bb:8fc185a1015f026fec82236bb0e096f4,88aaf3c74a8258ce8c75c74d259e9d95:12c0cc0b355a86ff3e942123284b94fa,7ddfa2e971cd5ebf8d5337f404ed2878:49d966969a62e77d4ff1004772988b61,c87a82b43b1e5902829e408335628cd4:7b858623533c561989358530c6ad7af7,c2d762acbea256c0bd67b92d59f69757:46c59697457af3a687426a4691393774
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=d4df4f0431761ae470ccd25f12421a94356a402d893468ce931f5d746eab78d8|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=d4df4f0431761ae470ccd25f12421a94356a402d893468ce931f5d746eab78d8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=3d363b75b002360c92966d0e461e22459e126142ad797d17087e1bedd68c775e|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=3d363b75b002360c92966d0e461e22459e126142ad797d17087e1bedd68c775e&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Cineplex" tvg-name="Colors Cineplex" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/24/54/304137_1774031008571_l_medium.jpg",Colors Cineplex
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=bd67c5b5a8765b288c3b2e281596a712:85b20f251e1ff576b67d314c4f152de8,23f61956dd355a2683c72075ae27b04d:afa8d765230baf7b4273bc3cee20d682,f87dbf8521dd5ead845ad3c068d99b9c:cb25999aa28eb82e79d0cba9f71564a8,dd81c6f0db485e728ee41d8840c3590f:464357fed4efc6be9597ef1c95ea765d,7a3e581a33c654a99123d9cf3f1d2cc3:cd51969e7c873765eb180addb7c99fc3
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Cineplex_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Colors_Cineplex_BTS/WDVLive/*~hmac=b69590f95cdbd65b09a373d49a00a5e35bf528c0ad6e18124289eeda27743094|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Colors_Cineplex_BTS/WDVLive/*~hmac=b69590f95cdbd65b09a373d49a00a5e35bf528c0ad6e18124289eeda27743094&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Colors_Cineplex_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Colors_Cineplex_BTS/WDVLive/*~hmac=89fa0dd89cf6da659a7a30a388af806d3457da9a333f728ccc3ab2ad4cc38590|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Colors_Cineplex_BTS/WDVLive/*~hmac=89fa0dd89cf6da659a7a30a388af806d3457da9a333f728ccc3ab2ad4cc38590&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Udaya Movies" tvg-name="Sun Udaya Movies" group-title="Movies" tvg-language="Kannada" tvg-logo="https://img.media.jio.com/tvpimages/42/37/304156_1777559708601_l_medium.jpg",Sun Udaya Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=48f7a8fc7f30554ab0ab5389ccae9291:9e598dfafe4debe23433897f435b66e7,5d6c368cebd4523d856c177fed3a1e98:8ae58fc043522ec8f0887fd0f5518ec1,f7719798cecb5c23a4302473906d9877:83a76dcf0ba24bed7d77cc00932436b2,51a77c4b71fd5826b32b3e58500d4566:566f1bb74e368c9b9789d84b9da010be,0d6a66316b4a506abfd67cec656f485a:acb294baf27b5501709bd6d3d8fb29c9
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=81835ed7adab2485fbad17dd697813ae7dba187749cabf54234c11954472837d|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=81835ed7adab2485fbad17dd697813ae7dba187749cabf54234c11954472837d&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Udaya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=be9988c72fad120292ecaf17f373131266354f322ff6232810c9bc2fcafbca14|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Udaya_Movies_BTS/WDVLive/*~hmac=be9988c72fad120292ecaf17f373131266354f322ff6232810c9bc2fcafbca14&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Marathi" tvg-name="Sun Marathi" group-title="Movies" tvg-language="Marathi" tvg-logo="https://img.media.jio.com/tvpimages/92/35/304159_1777560600578_l_medium.jpg",Sun Marathi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=f16ea0c964f0516a8e3bb8953ebeab1e:c5313ef059a18e2301a1dd06859773c3,fd33d8948d4d5cb49e63447f85de76b8:29a1c327e78d41dc43a692d71f9528a7,c2b08be762125a4391b814411e6b33e5:d52c930fa3f28920e62054042b93babd,34bd78689929515e99ec6078b19f5ea7:66213f258cebdafb4839cd2d952a3ede,ae77b180f89a539f9990acb54a2775a7:ec61fb1cc0be33fbbab0cc348d0ea42a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sun_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Sun_Marathi_BTS/WDVLive/*~hmac=5d48411ed8584180f8342712a3229a3bd959ea4fc9b673ef92dab7f523d02f62|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Sun_Marathi_BTS/WDVLive/*~hmac=5d48411ed8584180f8342712a3229a3bd959ea4fc9b673ef92dab7f523d02f62&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sun_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Sun_Marathi_BTS/WDVLive/*~hmac=c1d742ec78c38a5e4c81be8b6fe9bb90b1a41047b6437e6c145386a5592ccb26|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Sun_Marathi_BTS/WDVLive/*~hmac=c1d742ec78c38a5e4c81be8b6fe9bb90b1a41047b6437e6c145386a5592ccb26&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Surya Movies" tvg-name="Sun Surya Movies" group-title="Movies" tvg-language="Malayalam" tvg-logo="https://img.media.jio.com/tvpimages/0/52/304160_1777560819699_l_medium.jpg",Sun Surya Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=46699f51b8c55806b8ef51f99f6ba1e1:567fcf6039264b3e3ef55be2f95bc2a1,1f9de644706c55d88e730ff2857d258e:9db003d7b65216ea62b4e7d7eec93e25,6d63c7b02bc6539eba113cd9f9a1c85f:988bd2800ec8250d645be00dcb1afa6c,b01bb1cda57b53ad8f186bf1afca5fd1:4e833ab24aa9e07059d325a71cf22d1e,49150778fe2a533d8af138f4c08cade2:f3912dcad44cc792bf6cd149ab577e15
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Surya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Surya_Movies_BTS/WDVLive/*~hmac=487b4c7829a64f3867306f39ad1840acd05aec4748d60274fea84640d69e5973|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Surya_Movies_BTS/WDVLive/*~hmac=487b4c7829a64f3867306f39ad1840acd05aec4748d60274fea84640d69e5973&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Surya_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Surya_Movies_BTS/WDVLive/*~hmac=52734b74de616027727c63fc4f543f1e41bd0aabf313424f73f8f8f7837995e2|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Surya_Movies_BTS/WDVLive/*~hmac=52734b74de616027727c63fc4f543f1e41bd0aabf313424f73f8f8f7837995e2&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="KTV HD" tvg-name="KTV HD" group-title="Movies" tvg-language="Tamil" tvg-logo="https://img.media.jio.com/tvpimages/7/85/304170_1777562240917_l_medium.jpg",KTV HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=05659b2df5f855e4a2c25af098c20dab:772b459b92e3365767ffa1df0ef20438,c6a1f3381a0d57f8b9647b9e121a5ce0:4e2bb26e41cab19f93ea8c7384439d3e,b4a6b6982b35569a80a303f1a5966d8f:b9ccf501e5c52b39dac491951b66a274,dd7a02fa815f5f07a4ade64c11f6e558:7877803dcdbbbdd7a46c7be53ab57db9,4b507e93aa695de8a0b2d3389a48582b:14ce449f2c7dc92764b317b3046e3c22
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/KTV_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/KTV_HD_BTS/WDVLive/*~hmac=f10fac7285d1943fdb07e0e90788b5ca2c25f5fcc7a6b152ccdac383d43aad33|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/KTV_HD_BTS/WDVLive/*~hmac=f10fac7285d1943fdb07e0e90788b5ca2c25f5fcc7a6b152ccdac383d43aad33&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/KTV_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/KTV_HD_BTS/WDVLive/*~hmac=dae446f7911937796c863e5b065a35101c48311152bf7309fad3ce9eb62b37d3|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/KTV_HD_BTS/WDVLive/*~hmac=dae446f7911937796c863e5b065a35101c48311152bf7309fad3ce9eb62b37d3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Gemini Movies HD" tvg-name="Sun Gemini Movies HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/96/3/304171_1777562277465_l_medium.jpg",Sun Gemini Movies HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=16b0aa335a5f5064a1e8534e4730b107:c56af05b8bf4351853ef89f5c4bdc026,a2491c75781d5c8d8ed17d739050a1bd:238b68b7183e69a2f941c362e9fb8f01,2c091a2c2ff55e3a83ad5a51d74b226b:118b5971b0633990d137b5aef98fba6d,b3ac1a63563150d1be8821cf2a28a7dd:01de027eea797584a6fc1c6561ee768a,ec43809088c25fc1a5d93419075bec8d:4ce320f7163340110ea098022fdd9185
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=86fde3fe858a3d55b33d42f10f905a42606991c48cb9a3eee1c3cc48f0e2e132|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=86fde3fe858a3d55b33d42f10f905a42606991c48cb9a3eee1c3cc48f0e2e132&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=908b1b064b74becd6d5590fea84fbcff3e1f45c791509c07f5247d237a86f6e0|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Gemini_Movies_HD_BTS/WDVLive/*~hmac=908b1b064b74becd6d5590fea84fbcff3e1f45c791509c07f5247d237a86f6e0&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sun Gemini Movies" tvg-name="Sun Gemini Movies" group-title="Movies" tvg-language="Telugu" tvg-logo="https://img.media.jio.com/tvpimages/97/76/304186_1778667413633_l_medium.jpg",Sun Gemini Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=6beb39e392125363bea40a8b61e2f1fe:01c387d6be05eb6a3593c17c57a9c0de,78de9950cf4e51feac60a38258a60cbb:c9d4c67e2a29e98341f770717f70d411,2b1a93962ce85738a19a7da9cee36e4a:12d132c016c648dffeaa4f5f698c4834,f524372384d85e9e899cb1c89d178ad1:1b1449cdd554e51523865cb43aa48eb8,48603981976f5a6fb1cbf35870bc3a14:8c5c8dad02531054be5ec0718f0a42d0
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=a9ba3d42549b402add316912a4ca1a846e497381ea06f97c72c9d0f9e7d9f52b|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=a9ba3d42549b402add316912a4ca1a846e497381ea06f97c72c9d0f9e7d9f52b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Gemini_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=09473aaa5cd0292b94ecc2fde5870451c78bd8b6b42e36dd1245a2e27300a852|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/Gemini_Movies_BTS/WDVLive/*~hmac=09473aaa5cd0292b94ecc2fde5870451c78bd8b6b42e36dd1245a2e27300a852&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="KTV" tvg-name="KTV" group-title="Movies" tvg-language="Tamil" tvg-logo="https://img.media.jio.com/tvpimages/24/25/304192_1778669308364_l_medium.jpg",KTV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=01ea41d5d7a25e96a478d3e447f69fe8:ab77f11c012998fd4ef0b35c66b8e4bf,0d98170fc93e576695e9b25e24dacd1a:62c7ce0d7ebfa05304a145bee8bc9c52,63c9b5654b235c3d83fa1804de042e5f:42e3cc09216d3863a86245ab3cdb5f9e,0c3e457c352058d39adc9a805178c734:d0446c92bd5cc6c3f7d286a7f0476b76,84f9866489f85360a4cac796c48f848e:c902596f2ea580929cd113655e57e884
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/K1_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/K1_TV_BTS/WDVLive/*~hmac=ccdf18f8cc18239682395302e7e7e08c6f546ec482e8d7c6e0292d4c27f72b45|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/K1_TV_BTS/WDVLive/*~hmac=ccdf18f8cc18239682395302e7e7e08c6f546ec482e8d7c6e0292d4c27f72b45&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/K1_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/K1_TV_BTS/WDVLive/*~hmac=4952bf19c470403675dfafcdb5ff97dac7834c0ab767f2c15b1ed3d8a3f502dc|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/K1_TV_BTS/WDVLive/*~hmac=4952bf19c470403675dfafcdb5ff97dac7834c0ab767f2c15b1ed3d8a3f502dc&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sony PIX HD" tvg-name="Sony PIX HD" group-title="Movies" tvg-language="English" tvg-logo="https://img.media.jio.com/tvpimages/40/55/304243_1787562153974_l_medium.jpg",Sony PIX HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=d01a618715035ef6964cc1279521c621:c72c7411c89ef0260cc70bf7927d5fa7,10b09a6f4e9b547fb9bd635c3eebd2c6:e45e1060b2becf9d48e114794e082338,937d77e77dda52b48e087aec86fe0cd1:49346d93e7db1d5981f500d4f9c3d54a,6b7303bb3d9553339bc97cdf5ae00bfe:b27ea600de31e9b25256fd93f87266e6,5f7c31a7ea7356eeaeb5524dc7a7de7d:775a924716e5b190a68f948607fa9914
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyPIX_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/SonyPIX_BTS/WDVLive/*~hmac=9333d4eb6b205af480fe176bb521ae73cef0d74e5daa815d0bbdfff932016584|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/SonyPIX_BTS/WDVLive/*~hmac=9333d4eb6b205af480fe176bb521ae73cef0d74e5daa815d0bbdfff932016584&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyPIX_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/SonyPIX_BTS/WDVLive/*~hmac=dab67d065d0b8042a236a88e9daa5623efa9ae6cbb95acdf04fccb8761bcb71b|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/SonyPIX_BTS/WDVLive/*~hmac=dab67d065d0b8042a236a88e9daa5623efa9ae6cbb95acdf04fccb8761bcb71b&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sony MAX1" tvg-name="Sony MAX1" group-title="Movies" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/37/57/304244_1787562500652_l_medium.jpg",Sony MAX1
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=13f0ed7aadc1519ab5cf50575ef487ef:46f4d9ff75af1d2a2465619a2e4187f3,0a15aac5e4165585a93926128f0e4794:2cb0a0e09ac2eb013f1cbdef79634121,7a964d2aa0905147af4ab57763f34539:e6c8067dbc8c5df14255820d5cba9bd0,eefefbfcbc1e54ec81f9fee0351ea69a:b841ff410fab415137969810f2a0b850,8ee88a42e23b5a2d9d1a5ed9cd14b319:7aa969510f9c1fd5390c338877d0be42
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyMAX1_BTS/WDVLive/index.mpd?__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/SonyMAX1_BTS/WDVLive/*~hmac=bab1f35f2739662e2027f694abf408be2dfbbbf4eab87c069c4ec8e22d63bab4|cookie=__hdnea__=st=1798084163~exp=1798105763~acl=/bpk-tv/SonyMAX1_BTS/WDVLive/*~hmac=bab1f35f2739662e2027f694abf408be2dfbbbf4eab87c069c4ec8e22d63bab4&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/SonyMAX1_BTS/WDVLive/index.mpd?__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/SonyMAX1_BTS/WDVLive/*~hmac=6179c19e912373ab912d2af3df6a750543706c1aafb0279e49a474b23a85b2f7|cookie=__hdnea__=st=1798109363~exp=1798130963~acl=/bpk-tv/SonyMAX1_BTS/WDVLive/*~hmac=6179c19e912373ab912d2af3df6a750543706c1aafb0279e49a474b23a85b2f7&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Colors Cineplex Superhit" tvg-name="Colors Cineplex Superhit" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png",Colors Cineplex Superhit
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"bzsgC-ULXO-YdnkozTKnQw","k":"sq4xQtR_u__-qKVYbB4lUg"},{"kty":"oct","kid":"UDYNz-lVXPOGu0oDiRxvaQ","k":"I-ffxM-gQThi3wDDITVSqg"},{"kty":"oct","kid":"e5lUGl6UXB6jEXb0s2FaFg","k":"-3pc3rc9XGfAZJVgloT7iw"},{"kty":"oct","kid":"6J1AdWaoVQClb96S7Dz1bQ","k":"beXLPFGu4Y2Dq_2oQ-fVcw"},{"kty":"oct","kid":"cFiHeQ6KWtypQ8TW2Tljgg","k":"hK0PlQVZk3_9Nl3N_K44eg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="EPIC Bhojpuri" tvg-name="EPIC Bhojpuri" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png",EPIC Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ch4Q9iErVH-YTapC0sWsLA","k":"S3QLyWxKK2HO4eDpdamm7A"},{"kty":"oct","kid":"7SHeZQmTXvGC2ApIrvbuUg","k":"KSAlO59QRyjJ6Pih2tJtvA"},{"kty":"oct","kid":"IEqWdQyGW3-9TqyjbEfYJQ","k":"PTGbDpyhNkPlvL59trW12Q"},{"kty":"oct","kid":"unPj8fGkXKaYidGHclm7xA","k":"NuLOc_0xEDnXG8_9TKJ1zQ"},{"kty":"oct","kid":"3TusJ4vMWKywgC-kzUjgUg","k":"IOYvj5jC_VytPCXmx13lUg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="B4U Bhojpuri" tvg-name="B4U Bhojpuri" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/B4U_Bhojpuri.png",B4U Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AozSBucPX5OT1GMEtQF1CQ","k":"LQZ44uifpie6jHaaUGUqhg"},{"kty":"oct","kid":"mgdrWL7NU_inDzfAAUqFXg","k":"VVRl952GUClGWd9lbCjT0A"},{"kty":"oct","kid":"9g5ibTZcXwGrk-wiJkYBSA","k":"xH4wKrIl-7Dq-BEAcqIXSw"},{"kty":"oct","kid":"Vxlv23tjXQOvakDB6FxeVg","k":"t-ilPRoxTSjbosD-lDZ_Rg"},{"kty":"oct","kid":"3FXHxaOWUd2nBhpzkDnmdA","k":"3Fwu3mkpKtgglQQwedBLAA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/B4U_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/B4U_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="NH BollyFlix" tvg-name="NH BollyFlix" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blyflx.png",NH BollyFlix
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="NH BollyGold" tvg-name="NH BollyGold" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blygld.png",NH BollyGold
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Shemaroo MarathiBana" tvg-name="Shemaroo MarathiBana" group-title="Movies" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Shemaroo_MarathiBana.png",Shemaroo MarathiBana
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BmcdmCX3UJyERJ7DgZ6lpw","k":"N_kFf4WWZfydS_80cFRpvQ"},{"kty":"oct","kid":"e5Bn5PCkVgyPd1D9zq2UrA","k":"NJhSpHxpF7sIgrWmCpkLqw"},{"kty":"oct","kid":"mCQiO4BqU922z4gwNOYCcQ","k":"j5SKNG7NJ5tegwHfh33PqQ"},{"kty":"oct","kid":"3Dj4RivNU5eJO2RnE90RUg","k":"0rR8vcFXcQvgKYQe7lNoeQ"},{"kty":"oct","kid":"KhdRATejW-mqEkzuZxFReA","k":"KutCMehOIT-nyP5bJQl86A"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Shemaroo_MarathiBana_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Shemaroo_MarathiBana_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Oscar Movies" tvg-name="Oscar Movies" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Osar_Movies.png",Oscar Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CbIJxkRoWOKJjREbN_AWLw","k":"fDlceRm-8TTrjn3VF5bEsQ"},{"kty":"oct","kid":"jeNtd0R3WviJ-s5lwhoGzA","k":"hXFU_cpomkFHXMnrIqYHQw"},{"kty":"oct","kid":"0f_PjlfhW9GAJeJ8jYCZKQ","k":"pwmflBOzspvMX6u53VuUag"},{"kty":"oct","kid":"aLh7i2zeWgm_d73sNsw_9A","k":"ft8A-veIObdJL4OfKBn-EA"},{"kty":"oct","kid":"Xmgtp2QBUeWbR25adrK5bQ","k":"r6MtevQNMzFLrlV0kKl24g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Oscar_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Oscar_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sidharth Gold" tvg-name="Sidharth Gold" group-title="Movies" tvg-language="Odia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sidharth_Gold.png",Sidharth Gold
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"J3lbnwXxUkiI6p4pKbmmYQ","k":"rx3A6TrVcOvSWQxREeXVlw"},{"kty":"oct","kid":"B4MrvraaVn-dibHsZePofA","k":"-M9D_G1DZvAEp06s13pCBg"},{"kty":"oct","kid":"wwZq5ArAWRO9WcEJ6jud8w","k":"XdX8SL9MGjSRjfalVai15w"},{"kty":"oct","kid":"3DPQ0-m8XJmYlCuT4RYK7g","k":"BN4f-x-Fc8YProYyqgyhbw"},{"kty":"oct","kid":"2nYpGPmsUUG43vzcJBO_sw","k":"DqBC79YykgtWswM-Gz0UNw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sidharth_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sidharth_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Public Movies" tvg-name="Public Movies" group-title="Movies" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_Movies.png",Public Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rbsArWOzX4us76KsDDtL6w","k":"1W-Z7IMsbidL3CvorNk9ag"},{"kty":"oct","kid":"BJvlzvsnXWSBEVGoCcyDwA","k":"UWbitnIIgtSQOHZN2SA7hA"},{"kty":"oct","kid":"ZTzTuI_GX5mYBNh2xSJlEA","k":"YALCzmcDZ7KDrA4LgvVr3g"},{"kty":"oct","kid":"qATrz7KcWOmDvGjTXVXzFQ","k":"KcsvyCjB88BMyjsEpMB1_A"},{"kty":"oct","kid":"jmgDHRUTULqVFNIbM0P_NQ","k":"jSFV2oKHiq2p4vX1qjiFYQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Public_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Raj Digital Plus" tvg-name="Raj Digital Plus" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Raj_Digital_Plus.png",Raj Digital Plus
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zMd3yjt5VouTWzRMTn-Jiw","k":"zPwwztnYHFDvZ13TB7oxkw"},{"kty":"oct","kid":"BjMO-PIaUde715qWlnL85w","k":"cWYbjuWXuaofLpd59FpQYg"},{"kty":"oct","kid":"_jjr6x8-VL2SRBQuuT3yGQ","k":"y0vPqJt7KOHaZY4APztv3Q"},{"kty":"oct","kid":"MHe4hQ6bXsaua017EIsYvg","k":"Oqg2uhicU6Ye0eTuaWoONA"},{"kty":"oct","kid":"Vf1-PuxrWFm7UL9A1cJ52Q","k":"wqsZ7x0HamUh9K21CDcmWw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_Digital_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Raj_Digital_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="J Movies" tvg-name="J Movies" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/J_Movies.png",J Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"3ZsEpsTbVUSPG3H-ngaVEQ","k":"uR07uXYlP0WTpPZkue6mZw"},{"kty":"oct","kid":"vPuwrmRcVmi7vGy9EDumYA","k":"O3yRx8of7vB03YPeLPmClw"},{"kty":"oct","kid":"BdqiEtq7XTuIZywD0TvGzw","k":"eP9Mzr7NGkJijUhxTXjACg"},{"kty":"oct","kid":"rLvVJfMNWH-FyTMCE-X3Bg","k":"kXkf66R223IEAnZtuhR9fA"},{"kty":"oct","kid":"FoLbaJcqU4aErphy46w7Bg","k":"Uo7_mGbQOttZrBQyRuT4wQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Alankar" tvg-name="Alankar" group-title="Movies" tvg-language="Odia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Alankar_TV.png",Alankar
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"G2MlXdNbV1qZ8UDJ6ygflA","k":"9zgXuDfYowzeIlLgimGFQQ"},{"kty":"oct","kid":"jFu4OYuvVqi1IsbXcdD3Eg","k":"0ooT8Zr8wxdnqMn_DFrPYQ"},{"kty":"oct","kid":"exd3xkeXXJiQHH5UqB_TDA","k":"LEfeTcJ1-luX4xA3o--kYg"},{"kty":"oct","kid":"SG4EGmjqXsu7bAgdGJLThw","k":"nbGXNVqYsZTiQze81rexmw"},{"kty":"oct","kid":"NI-YzsHtV7iCoTi1NGdaXA","k":"PBl513g3ctaoQrZGE3hpAQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Alankar_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Alankar_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Movies Now HD" tvg-name="Movies Now HD" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png",Movies Now HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QPAZuGJB0j7wdWM_1_HpJw","k":"BY3shFvTQBeKOI7dEEoBXg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://times-live-jio.vgcdn.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://times-live-jio.vgcdn.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="B4U Movies" tvg-name="B4U Movies" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png",B4U Movies
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="And Pictures HD" tvg-name="And Pictures HD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AndPicturesHD.png",And Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kow1oCVDVjm55WFy3b5ozQ","k":"LEgfHgEfrpWvA7xSVlWMaw"},{"kty":"oct","kid":"RSciEP4IWc60VxKDX_c04g","k":"1dQepch4GJpGaPVXbh3VtQ"},{"kty":"oct","kid":"S1Jp6dVUXECxOt7i6NdT1Q","k":"MZJELZa6EpyNdTTv_gh9UQ"},{"kty":"oct","kid":"vgjvpUMAUk2IL0VU_IkvMg","k":"QHGBsG-I5g9LykzGS4dh6g"},{"kty":"oct","kid":"6uVOTnYiX0qPiBOHBvzYLw","k":"mGcdcMz4jvNk73rlSYQWaw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/AndPicturesHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/AndPicturesHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="ETV Cinema" tvg-name="ETV Cinema" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema.png",ETV Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0GbePJcwW0uXkcwnoig6Kw","k":"4oth0jbVrATbGqBB89eIhw"},{"kty":"oct","kid":"riYn2T9wWDWA23bUo5VUxg","k":"Pd0Zt21R4Vv5UgP8yuFsmQ"},{"kty":"oct","kid":"YxOe9jvCWladoNbO6A-7Qg","k":"KMeU8rWG6955P9bKmdAwBA"},{"kty":"oct","kid":"u6Ncny6XX8SuUSZgJgw55A","k":"XzANhsPtLL25TxPUtSYAbA"},{"kty":"oct","kid":"6ZKmOTBmXLSUy6psHDYteA","k":"c4ibQg9r18ved_wevrmFrQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sony Max SD" tvg-name="Sony Max SD" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png",Sony Max SD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"azRNFihUX1edKRGEiAvRSA","k":"9irWO9C5ZT0PD-JHOv6iJQ"},{"kty":"oct","kid":"lwlXpAK6Wq-8PR7e4rdpkw","k":"PRN7YbiJrlMiZe5A90spEQ"},{"kty":"oct","kid":"BmvZkgfvVCeSVv2Dm0mwXw","k":"UIKqVG8usqVUiEHnr0kvVw"},{"kty":"oct","kid":"WaxIHbJ_UCu82nWPOuzAag","k":"dYhGb5UfdvYY_QENQ3Xz0w"},{"kty":"oct","kid":"wY4XStJ_Xd22VXVRBV6Iow","k":"Jd01AhwunBnpL7M5W8j80w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_Max_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_Max_SD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="MN+ HD" tvg-name="MN+ HD" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MNPLUS.png",MN+ HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QPAZuGJB0j7wdWM_1_HpJw","k":"BY3shFvTQBeKOI7dEEoBXg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://times-live-jio.vgcdn.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://times-live-jio.vgcdn.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sony MAX2" tvg-name="Sony MAX2" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX2.png",Sony MAX2
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"3lU0fo08VLaeHokPZkAs7w","k":"kj8r7MYITugJLpk4UaS3zQ"},{"kty":"oct","kid":"QZQimKZ1Ul-4SNvR4wi9ug","k":"SVebRZcXVa3qsrgJvVGfFA"},{"kty":"oct","kid":"_5Ktq-EeXkS2-qms38wsOQ","k":"lVaGyvdXomH8VQE3F_Bq7w"},{"kty":"oct","kid":"W3RkyDmDX_eytj8-bOek1A","k":"ZhJNAbcTsEw1xnlDlAVYmQ"},{"kty":"oct","kid":"ANArFQWlU4mNKmVHsd01Tg","k":"Rdhfh51hIJGYY6S9ROERCw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonyMAX2_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/SonyMAX2_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Bhojpuri Cinema" tvg-name="Bhojpuri Cinema" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhojpuri_Cinema.png",Bhojpuri Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9eBaNfonVRW_a2YJo9MSsQ","k":"PIsQ4LmCFghDJ4AW2nwXDg"},{"kty":"oct","kid":"MDW9ZH1vXgOmkVMWMWZgLw","k":"-h3hG7AJ6YtL0YVR6vI22Q"},{"kty":"oct","kid":"FP4vPvyGXUqRRG47pN-Kew","k":"xFY1KeCcY1RRgLDg2qCUpw"},{"kty":"oct","kid":"tmdpxBafVpWbIB0rUL65Jw","k":"b1OrRVdAwCCb8_v5F-H3vw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Fakt Marathi" tvg-name="Fakt Marathi" group-title="Movies" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Fakt_Marathi.png",Fakt Marathi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Rfg0PtvSW9e0FFG84kETVA","k":"abR7a93FZf-859aK_F6qqA"},{"kty":"oct","kid":"2XlpQei5UZqsM7G0eY28MA","k":"RliaAMAmyCTJs3Y-93ZpPA"},{"kty":"oct","kid":"InoVbyW5XN6xR_G2azCqmg","k":"mBkFwbg8vUqexXIgmBCdIQ"},{"kty":"oct","kid":"XaCeBz8fWHiWSbji5dI_rQ","k":"tIyAca1FzVe3imHmcfHcqQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Fakt_Marathi_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Fakt_Marathi_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="MNX HD" tvg-name="MNX HD" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now2_HD.png",MNX HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QPAZuGJB0j7wdWM_1_HpJw","k":"BY3shFvTQBeKOI7dEEoBXg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://times-live-jio.vgcdn.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://times-live-jio.vgcdn.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Pitaara" tvg-name="Pitaara" group-title="Movies" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pitaara.png",Pitaara
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CWgwT5NsUR-u6vncSK8ejA","k":"NDhold9TM7e95ibGW9L7LA"},{"kty":"oct","kid":"dNos3guWWAi_v8Af3GmiNg","k":"GTSdEOqhs2Ke1xg_OYRptQ"},{"kty":"oct","kid":"gPNC6OW_Ur2WA0nVL7ZW9g","k":"EEqB1aPRTYinMYhpuHQfeQ"},{"kty":"oct","kid":"ijjEoXD6Vze9tlCrRgMXBQ","k":"zAxl86U9VDh2G3kKKJb5kA"},{"kty":"oct","kid":"Rycz5h3UUXiGg2bWUkNYbQ","k":"_nH-Dx-9gpJDCA9U7Y3DwQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pitaara_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pitaara_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
+
+#EXTINF:-1 tvg-id="Maa Gold" tvg-name="Maa Gold" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MaaGold2.png",Maa Gold
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_nzNeVwRVHOuG2fJuRhMlg","k":"l391W2dLEK-5IYVUMV04JA"},{"kty":"oct","kid":"PCA0pRXFVVycLaIlqAKceg","k":"B_mzzWoFEBIaXqHzo3jfJQ"},{"kty":"oct","kid":"Zioh5GgwVAS07S1uNn4qow","k":"dE-SLGJbz_nv2ojyBUofjg"},{"kty":"oct","kid":"t6ERqS4LUfKl7oi7YN7TSQ","k":"it9imrWNqce2zPMU75ZMDA"},{"kty":"oct","kid":"ia-OFUfoWb-_3inPHsVJZg","k":"Mlt0G_2TPrGA10nJQKepvg"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Maa_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Suvarna Plus" tvg-name="Suvarna Plus" group-title="Movies" tvg-language="Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SuvarnaPlus1.png",Suvarna Plus
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"u9BjSWqTWr2Dodqwqcvl_A","k":"Zjwc_1n8iXHk55nxhs0qCg"},{"kty":"oct","kid":"vjKCF7U-XxulznnIaQ4JLg","k":"uHeiG3M0leTmtZ2K6pRpeQ"},{"kty":"oct","kid":"Omk_9yaNXdWEVsI0Wwjvog","k":"9EKvrWqk4TOTLn_OHnIgIg"},{"kty":"oct","kid":"hHsMs6WtV3qPhR6hcOxtFA","k":"fPqqhEh53ZHTr0fJtfSHBg"},{"kty":"oct","kid":"_v4TAIC2VxGWukYSCfGvrw","k":"SAVLh2JNp5ukCGQvjGResQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Suvarna_Plus_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="PTC Punjabi Gold" tvg-name="PTC Punjabi Gold" group-title="Movies" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PTC_Punjabi_Gold.png",PTC Punjabi Gold
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"EZQp-wDxXBWQBXGFPIEreA","k":"El8Jm5i7_HnAsIielslCQg"},{"kty":"oct","kid":"joX7dh3OWhidk5SzUmSnMQ","k":"ElQj0Y7DoTn_2MSmF_y7lQ"},{"kty":"oct","kid":"IgQU755-WiW3VxHbUiOEfg","k":"LfWM35J09JVLNpsoz-GpJw"},{"kty":"oct","kid":"V5eLeJPbVDm_QoulnIwudA","k":"yHBeXkyRWbM6snUPDP-naQ"},{"kty":"oct","kid":"YFQ_JkabV8iW58d0blSiiA","k":"m67iEGzMDOelxd97qYK1hQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/PTC_Punjabi_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/PTC_Punjabi_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="B4U Kadak" tvg-name="B4U Kadak" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/B4U_Kadak.png",B4U Kadak
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="And Flix HD" tvg-name="And Flix HD" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AndFlixHD.png",And Flix HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2YhTlpM7WsGv5yq3Lq6woQ","k":"sm7Wg-IH7s5h0tsCFy7gog"},{"kty":"oct","kid":"OCxnUReqXdyCUkwPVReDSQ","k":"dUUbi1fNqVd4Vizg1b4xng"},{"kty":"oct","kid":"gHNVCgxBUTK4RAQfx5iL5A","k":"Bb4USBTa6UVV2dlA-4QFbw"},{"kty":"oct","kid":"SfhdVxJaWautWFqsEcRRWw","k":"Dug1Q5EQi5NDcijZq1MzAA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/AndFlixHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/AndFlixHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Romedy Now" tvg-name="Romedy Now" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Romedy_Now_HD.png",Romedy Now
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QPAZuGJB0j7wdWM_1_HpJw","k":"BY3shFvTQBeKOI7dEEoBXg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://times-live-jio.vgcdn.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://times-live-jio.vgcdn.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="ETV Cinema HD" tvg-name="ETV Cinema HD" group-title="Movies" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Cinema_HD.png",ETV Cinema HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HIZ60w1sWy2aOVHKMV5EUg","k":"L4lmDPKU7vqyZnhOhocY8w"},{"kty":"oct","kid":"vndOChSRWx2TkVDF9J_eKQ","k":"9b7h8DJZoyzFJ_OwEMkZRQ"},{"kty":"oct","kid":"mj875cLRUzSgRjoNNrKK4A","k":"yqOIf4zMWG1muGa_CT2Xag"},{"kty":"oct","kid":"NAiFfXBbVbexv9LIx5Q4cg","k":"R1NPdIFqCzxMuPP1_Da97Q"},{"kty":"oct","kid":"u37RNLwMUHa5D_LWwtKwNQ","k":"s_6K78xWP90ZcNV4iNoZRg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ETV_Cinema_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="PlusTest2 HD" tvg-name="PlusTest2 HD" group-title="Movies" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PlusTest2_HD.png",PlusTest2 HD
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/PlusTest2_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/PlusTest2_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Aaryaa Cinema" tvg-name="Aaryaa Cinema" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aaryaa_Cinema.png",Aaryaa Cinema
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Aaryaa_Cinema/Aaryaa_Cinema.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/Aaryaa_Cinema/Aaryaa_Cinema.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Tabbar Hits" tvg-name="Tabbar Hits" group-title="Movies" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png",Tabbar Hits
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"25q9xE_wX_2L_0A8M_HFVA","k":"4Q_Pglt9dqQplNOe822poQ"},{"kty":"oct","kid":"KBReOfxoV0akIOM0izXTtg","k":"hqXobIIGpLG8yyqez7QrEg"},{"kty":"oct","kid":"cvod-E-yU6eJGyjAauhZ7g","k":"uF1Hac0sLd7gObN02nbjoQ"},{"kty":"oct","kid":"Pcpd0XHxWSmVWnuMTQyrPw","k":"6qNUVv-anlEWoBbRORYrFA"},{"kty":"oct","kid":"QqF6lcAdUHCkGj6X_A_5rQ","k":"I6UDCfPtGmPyDOB3V76ybQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tabbar_Hits_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tabbar_Hits_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sony Max HD EPG" tvg-name="Sony Max HD EPG" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png",Sony Max HD EPG
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpklive.cdn.jio.com/bpk-tv/Sony_PayWall/Fallback/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sony MAX2 EPG" tvg-name="Sony MAX2 EPG" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_MAX2.png",Sony MAX2 EPG
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"igER6RbXV9eP-TNgLrB3Ig","k":"atoIREBqSltlNhh0i7rCnQ"},{"kty":"oct","kid":"SEglI2VUULaVPIqaFW66Vg","k":"tzyaMqjsyd0OW1sI8C5TFw"},{"kty":"oct","kid":"4q1wscZVXgmTwq4qOqoz5g","k":"9XSwTP3ydHNJ-TVTlj6mWg"},{"kty":"oct","kid":"qv0fI2N_VD2ASFmk6_ayOA","k":"RB-FR2hEW2GbZ1jR3-j9kQ"},{"kty":"oct","kid":"3GVuR8bBXDScuJPaok4wXQ","k":"6uoUqmBna2_lDSA3d9RM9g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_MAX2_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_MAX2_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sony Wah EPG" tvg-name="Sony Wah EPG" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",Sony Wah EPG
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"N606vVrxUoGFHcxG5kfxug","k":"AWmwQAD8bYpDcY_aNrhRFw"},{"kty":"oct","kid":"V0yIqhsRWp-bAeqlEFYrJQ","k":"xg9esgT5YlKeoTKMhhhr5w"},{"kty":"oct","kid":"BeYs4dwrVyKKTSIjVpBHGw","k":"snjTVOJudCF4hjm0fuhuew"},{"kty":"oct","kid":"TdE53y6WVn2uRw7lGGKMAg","k":"EDKJPveRRKCsFiC_JEZ8-w"},{"kty":"oct","kid":"h1WslNs5XYWje30BL8g65w","k":"rp7M8AZ4CLWuBe8Y84Y6Yg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_Wah_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_Wah_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Shemaroo Bollywood" tvg-name="Shemaroo Bollywood" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/smrbol.png",Shemaroo Bollywood
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Sangam TV" tvg-name="Sangam TV" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sangamtv.png",Sangam TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/sangamtv/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/sangamtv/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Star Pravah Picture HD" tvg-name="Star Pravah Picture HD" group-title="Movies" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/StarPravahPictureHD1.png",Star Pravah Picture HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CIyTfe_RWvOG6aZUGbs1wQ","k":"_PmosXFs4I4Zzv8RCq05_w"},{"kty":"oct","kid":"ccu2VydRXiCczo9qVQD-og","k":"93jM6bmkKzX9E46HMqILrQ"},{"kty":"oct","kid":"JFa6qrsQVnqdXxF4w0A5Dw","k":"ca-r0FoCelufiM9ZyCRDcg"},{"kty":"oct","kid":"Z1xp4j2rV3ScZJ8Rua-hxA","k":"w-BNH6IHcND3R-Ytz7di-w"},{"kty":"oct","kid":"V5l6fvygWfq0-G6cACKitg","k":"0v3ht4qX0F8mu8Jt7DaS-w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Pocket Films" tvg-name="Pocket Films" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png",Pocket Films
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Jio Adipoli Movies" tvg-name="Jio Adipoli Movies" group-title="Movies" tvg-language="Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jio_Adipoli_Movies.png",Jio Adipoli Movies
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67da9f5180067121c180ec1c/67da9f5180067121c180ec1c/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67da9f5180067121c180ec1c/67da9f5180067121c180ec1c/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="VROTT" tvg-name="VROTT" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VROTT.png",VROTT
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/679783ea66b26bbe7930abc1_v12/679783ea66b26bbe7930abc1_v12/index_jtv_mobile_premium_mnp.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/679783ea66b26bbe7930abc1_v12/679783ea66b26bbe7930abc1_v12/index_jtv_mobile_premium_mnp.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Jio Semma Cinema" tvg-name="Jio Semma Cinema" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jio_Semma_Cinema.png",Jio Semma Cinema
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67f7abbb568ef4ad7eaca57d/67f7abbb568ef4ad7eaca57d/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67f7abbb568ef4ad7eaca57d/67f7abbb568ef4ad7eaca57d/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Mahua Play" tvg-name="Mahua Play" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuaplay.png",Mahua Play
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/mahuaplay/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/mahuaplay/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="ZB Cinema" tvg-name="ZB Cinema" group-title="Movies" tvg-language="Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",ZB Cinema
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Superfine Films" tvg-name="Superfine Films" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_supjio.png",Superfine Films
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Box HD" tvg-name="Box HD" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BoxHD1.png",Box HD
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Roja Movies" tvg-name="Roja Movies" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojamovies.png",Roja Movies
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Punjabi Shorts" tvg-name="Punjabi Shorts" group-title="Movies" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PunjabiShorts.png",Punjabi Shorts
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"IFAnKk7SVeeNGRnjqaGBRA","k":"g_0APwo_a5hJVXFReKoeTA"},{"kty":"oct","kid":"rzP33X3oUWaK_ZT-dJ336A","k":"EQK5hNe5czyaaGiVUWNxBw"},{"kty":"oct","kid":"eJFSrQJiV-ON77_Ho_qWPw","k":"aSrod_DyrKXsIjL6PxMSlw"},{"kty":"oct","kid":"hJ93XFm-WCqnmxG6-4hlqg","k":"A5s5HS1tnB65g6pmBV3cCw"},{"kty":"oct","kid":"iD_QgbYcUbGgbfQh3Cy9Qg","k":"rxyD1dsQgOd54hv_ECWkJA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/PunjabiShorts_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/PunjabiShorts_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Tamil Times" tvg-name="Tamil Times" group-title="Movies" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TamilTimes.png",Tamil Times
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/69d61e4d787f0a903379198a_v5/69d61e4d787f0a903379198a_v5/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/69d61e4d787f0a903379198a_v5/69d61e4d787f0a903379198a_v5/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Eros Universe Bollywood Cinema" tvg-name="Eros Universe Bollywood Cinema" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blywcm.png",Eros Universe Bollywood Cinema
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/blywcm/HLSPartner/index.m3u8?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/blywcm/HLSPartner/index.m3u8?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Jallosh" tvg-name="Jallosh" group-title="Movies" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jallosh.png",Jallosh
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2Ru8TpogUvKudZtqgafXvw","k":"66RhEbxmt8maL7JlDEJCFg"},{"kty":"oct","kid":"v_Sv5C5PXdGjc7Z0B9jdEg","k":"sEGLBQ52B9TyMtluuAlmFQ"},{"kty":"oct","kid":"8j7RHCRUXP-f5SBXvAZyDg","k":"PpSOJ3T7jMJyE0vjViHD1w"},{"kty":"oct","kid":"qUl_hYjRW3G0B_HwdfWNxw","k":"CYsQFe_qZ5lvintG6CBvjg"},{"kty":"oct","kid":"tGQpxSNWWJ27NNW9bDGd_A","k":"qiQDD0Igguljd011yuRPug"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Jallosh_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Jallosh_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
 
 #EXTINF:-1 tvg-id="Venus Movies" tvg-name="Venus Movies" group-title="Movies" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VenusMovies2.png",Venus Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"OvTG9Z4JWKOIJk-2l2IClQ","k":"PxkZQ7EuNbRH2G4NoaEJqg"},{"kty":"oct","kid":"XnJO0YrpW_elm-GRQwNcLg","k":"wjaPSKwpK6v8FnbFxVfrUA"},{"kty":"oct","kid":"vcZ9DzVuX_uAScVstrNX4w","k":"_X_W1lzhzdMXzeoMv1x6dA"},{"kty":"oct","kid":"GBlkiEPKU-KtcgDfo2QOJw","k":"DZNz9otl9HHSL_tZVb4R2Q"},{"kty":"oct","kid":"nDnJEIqoVtKkK2AW5u7Z8Q","k":"e4BF9DW9cmBRfFfdVVyT9w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/VenusMovies_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
+#EXTHTTP:{"cookie":"__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/VenusMovies_MOB/WDVLive/index.mpd?__hdnea__=st=1798109362~exp=1798130962~acl=/*~hmac=53c5e084d0bdb5cd761c58c0382fea974eaf993217bc2487bb1ff701666d290c
