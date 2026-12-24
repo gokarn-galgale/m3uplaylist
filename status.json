@@ -1,37 +1,38 @@
 {
-  "updated_at": "2026-12-23T19:55:43Z",
+  "updated_at": "2026-12-24T00:09:44Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Wednesday, 23 December 2026 at 10:19:31 pm",
+      "upstream_date": "Thursday, 24 December 2026 at 02:21:04 am",
       "ok": true,
-      "route": "http://103.244.169.150:8080",
-      "latency_s": 4.94
+      "route": "http://103.51.21.138:83",
+      "latency_s": 5.08
     },
     {
       "name": "jiotvplus2",
       "file": "jiotvplus2.m3u",
-      "channels": 220,
-      "upstream_date": "Wednesday, 23 December 2026 at 05:34:07 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTP 429"
+      "channels": 219,
+      "upstream_date": "Thursday, 24 December 2026 at 05:33:12 am",
+      "ok": true,
+      "route": "http://45.195.91.59:8080",
+      "latency_s": 2.58
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Wednesday, 23 December 2026 at 10:19:32 pm",
+      "upstream_date": "Thursday, 24 December 2026 at 02:19:24 am",
       "ok": true,
-      "route": "http://122.252.225.148:8080",
-      "latency_s": 4.05
+      "route": "http://103.41.97.225:83",
+      "latency_s": 6.85
     }
   ],
   "totals": {
-    "raw_channels": 1595,
+    "raw_channels": 1594,
     "unique_channels": 1229,
-    "duplicates_removed": 366,
+    "duplicates_removed": 365,
     "hd_channels": 162,
     "with_logos": 1229
   },
@@ -39,8 +40,8 @@
     "with_expiry": 1229,
     "active": 1229,
     "expired": 0,
-    "earliest_expiry": "2026-12-23T21:49:24Z",
-    "latest_expiry": "2026-12-23T21:49:25Z"
+    "earliest_expiry": "2026-12-24T01:49:24Z",
+    "latest_expiry": "2026-12-24T04:49:23Z"
   },
   "stream_types": {
     "mpd": 1032,

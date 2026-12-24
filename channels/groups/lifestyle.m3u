@@ -1,179 +1,179 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Wednesday, 23 December 2026 at 10:19:31 pm
+#DATE: Thursday, 24 December 2026 at 02:21:04 am
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="Lifestyle" tvg-language="English" tvg-logo="https://img.media.jio.com/imagespublic/79/31/301582_1707144744790_l_medium.jpg",TLC
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=1418bc97ca965cff80154a51938a22c1:2de51d6bfe340457f6d63353de9a090a,707e79a278f559c6b332374146c7abfc:c4e3e3b077b485fcf95de620d35db8ea,56ba7ad9d65c546ab8bff9988e37ff7c:7fa9e1fa823bfa599d802187061efdbb,4777ee8caeff5d2a9c170789fbbef1e0:f8fed54d4811ed1135ac678c3435318a,4fc103be7d055093945540308a7c6ad5:71d9a4d510b4239dd766ee126b2e7afd
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=89c9529d75fbaa3217cc275c089509d55681bacf1eaa449661ebbb7b47668a3a|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=89c9529d75fbaa3217cc275c089509d55681bacf1eaa449661ebbb7b47668a3a&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=37dda4874f4af5f99310e86767141e3053090b921cbfd4fc3be719cd1d84cc44|cookie=__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=37dda4874f4af5f99310e86767141e3053090b921cbfd4fc3be719cd1d84cc44&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Zee Zest HD" tvg-name="Zee Zest HD" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/87/13/301612_1769501848614_l_medium.jpg",Zee Zest HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=6ec8d596bfa85ff3852c3fc517566367:1442a9835f96adbc9c5b8e22d1499eb9,3e45f99639c55551856fe370ba6715c9:193a559202fb97165641f51def37d4e7,55d373df957f5c799873d0f73b6aa7ef:386ffd3b38f02df0c35fe53788ad9588,b237f630a35353d6b02dbe11a4df7430:fbda528517a3db9539b338ddf990c121,112efd8855bc5d879fc07e642601f7e8:bc12ceac86b553d5c320a89057f338ec
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=67034b92ec79226880ebfe46d9d9754dc12c52c8b4e5802575990a866337784c|cookie=__hdnea__=st=1798040964~exp=1798062564~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=67034b92ec79226880ebfe46d9d9754dc12c52c8b4e5802575990a866337784c&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=3cff51a0e94103998d8bbdc36932045399445ee910ea95893526fdde8a8122a0|cookie=__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=3cff51a0e94103998d8bbdc36932045399445ee910ea95893526fdde8a8122a0&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC HD" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/11/73/304071_1765355350834_l_medium.jpg",TLC HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=843aafcfc09f5b078257d8605e141cb5:af1efe44b276bb6603bc514dfc82fa99,e6a36bc4ffdb5b128a5d6a610404c3cc:eb81ffae3ba04c65b251e98def70ca04,49d564d43da459fcb449e5b09134faee:979b70d1c472ce34d905e0b58cc6df62,f425e64fbbd058a59f0d930c46450273:b0428299b5dd914bb741bc625ce2ecee,7e4caeb1d65357f197ce1d443fb8fbec:bca10061134f81601c1531b9b536d8c1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHDHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=d88544ad7923448d4f9ee26f8e5c959107194fb79ff6a40a66cc2525bec60eb5|cookie=__hdnea__=st=1798040965~exp=1798062565~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=d88544ad7923448d4f9ee26f8e5c959107194fb79ff6a40a66cc2525bec60eb5&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHDHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798066163~exp=1798087763~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=9da193063c452b74940a8f0d67a2027a2f807b68703faa2bd531a79993fbf352|cookie=__hdnea__=st=1798066163~exp=1798087763~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=9da193063c452b74940a8f0d67a2027a2f807b68703faa2bd531a79993fbf352&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Travelxp HD" tvg-name="Travelxp HD" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP_HD.png",Travelxp HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wwpiZFxpWumULpGWgRGmfw","k":"sqrXZ5Dka6MHCzBfXMNd-w"},{"kty":"oct","kid":"lXMusz4aV8q2nozb_3VznQ","k":"W5f1pTpKZ7P71s3owc8EvA"},{"kty":"oct","kid":"pE7IePj_WWqceh6VODIHDA","k":"eA4e65qMPV_bxLDdiXfxZQ"},{"kty":"oct","kid":"otceMjejUHW4_noeLgo4mQ","k":"aqkC7er0FZ-SzHg23ttqpQ"},{"kty":"oct","kid":"rKyNXzgEVZe1ZvpxvPRP9w","k":"N3IdBLeoolJs8evEk_9n7w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TLC HD English" tvg-name="TLC HD English" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCHDEnglish.png",TLC HD English
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_iIWUZ9vWCu0xmyguqRhsw","k":"Uig4FZYOOHesgn4mlDbMww"},{"kty":"oct","kid":"Pln1ZAQyVpCaJdxr87IvVQ","k":"FiUdqcVKhyg_4exafJdh6w"},{"kty":"oct","kid":"Hl8I-Ks6Wfe3zc4KD-VpDA","k":"wDC98TLmId4llinA9CGHNQ"},{"kty":"oct","kid":"pGunZu9oUHqiexCCfliQdw","k":"RN368hJ3RYrMjeMHp2kOXw"},{"kty":"oct","kid":"JZnw4VmdW5yHQeUnUi46uA","k":"lY-uN2XYmAu0z3or4eXfZw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHDEnglish_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHDEnglish_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="GOOD TiMES" tvg-name="GOOD TiMES" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NDTV_Good_Times.png",GOOD TiMES
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4vJJWzuPUAK2T2ZnmHpyzQ","k":"LYa10NgBETHzv5c1VIhF8Q"},{"kty":"oct","kid":"TIiFwGKLXTS83vzPaMEWTA","k":"FSV8Li6k96_L7XVFYb0h_w"},{"kty":"oct","kid":"pID1TKfKWXieec0mM3gWsA","k":"F4xpRCQz4J5r6jDfe7-ZiA"},{"kty":"oct","kid":"eD395f8sWVW4hY8cyk4U-Q","k":"3f47w8T2VnSE_0MYweeTeQ"},{"kty":"oct","kid":"yHpgHzG_XoyBRGL341P3ew","k":"NAhALdQbQPEooMaFYhDbKw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NDTV_Good_Times_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NDTV_Good_Times_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Food Food" tvg-name="Food Food" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Food_Food.png",Food Food
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6GsFPGUMWxiVUJFKIyE9_Q","k":"2jC8t8UlFadG7h60-0EXjg"},{"kty":"oct","kid":"vUBAxPuuUriv0oCLBkaBiw","k":"hBKF4C_dlbDR8HDlFTX_CA"},{"kty":"oct","kid":"UPlbcsxRWl6F8ywbFvHC6A","k":"8NLCNP8QPTncKRyoJ7Lwgg"},{"kty":"oct","kid":"LnC5CYi4XK2ouC38T4rIUA","k":"jt1QkxP4sSIuJaN0Y-7H5Q"},{"kty":"oct","kid":"kODPJkSAUquwh2cUNyeeLA","k":"rKyRddbohzI9ohbvFpAn0w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Food_Food_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Food_Food_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Travelxp HD Hindi" tvg-name="Travelxp HD Hindi" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP.png",Travelxp HD Hindi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"M_bEDMrQXv2tZzSyS78ZLQ","k":"WK6SP1J3tyDuFZtXbS1sbg"},{"kty":"oct","kid":"bIDhzPI5WGSzb29J9DKHjw","k":"_4qegi54Fr9UP9Wsj5ncLQ"},{"kty":"oct","kid":"1smfwAhcVnyb25rJ5ROTQw","k":"O6WJM5NdjSEC9XvA3HlHHQ"},{"kty":"oct","kid":"VsdOzjVrU5eXx1qtlQdd7A","k":"y-jkF8TJNe5gW0bsH5x6RQ"},{"kty":"oct","kid":"9lSdnB9vXtmspYb98E7eLg","k":"cPeHaPiAs81uit9eElxm6g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Kaumudy TV" tvg-name="Kaumudy TV" group-title="Lifestyle" tvg-language="Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kaumudy_TV.png",Kaumudy TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"EBlFeYWmWNS-Qtj02ZFEzw","k":"RxhZdsgmVaJrb4ynPycz5A"},{"kty":"oct","kid":"8QuldPUFWTCwfFpk-x-7sg","k":"5JYUT_T64ztqpYEQO0eerQ"},{"kty":"oct","kid":"weTIg6z4XMeQoiWh8MQbkw","k":"NMQOg0whXisWSwA9-IAiGw"},{"kty":"oct","kid":"FX6ebIAyUjmJqSfs8nzoXw","k":"NoPKK-3x6Ld1NmxatYVc4w"},{"kty":"oct","kid":"tiJYiv5FVqKKG1Y4srOFjA","k":"UT9p2G8cqGujpZQ1kD9gKw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Kaumudy_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Kaumudy_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TLC Hindi" tvg-name="TLC Hindi" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCHindi.png",TLC Hindi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lHBDO2ytVnWyLj0WF_aZNw","k":"TZbdQftgv529hHPn58G0gg"},{"kty":"oct","kid":"UP0zamBhVaqPIuVkO-oEYw","k":"dxX_vKRuSJmkZRIz0t08Yw"},{"kty":"oct","kid":"8CB3ES0jWfKwQIqI_YYXcQ","k":"_qLfTPqmDVd3UrmyJPKmeQ"},{"kty":"oct","kid":"t3Zf0tDgVdmAjx4ajq7faw","k":"8WIfmOG6HZMxGNoOYOdsZQ"},{"kty":"oct","kid":"2VSkIG9HXW66VfverwH4CA","k":"Zc0l0Nha9OhDSGKRPdrS5g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHindi_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHindi_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TLC English" tvg-name="TLC English" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCEnglish.png",TLC English
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"PlCAeG67XMGFKOYS4Xq9OQ","k":"sFecXVpUE9yXSxPdTm0stA"},{"kty":"oct","kid":"rsB7jazzWGW2UYs7Mzv_IQ","k":"8WNEdAmor99kfDVitbDF6A"},{"kty":"oct","kid":"DEFvF_E3X7ybL1C6bdU7Qg","k":"vZ0cnljLkQAzGX3Stj4a0A"},{"kty":"oct","kid":"xQZ5ZWk7W0-mkKuxnpUkyg","k":"JOGfxMZ_BsL_XYHoLz4Gsg"},{"kty":"oct","kid":"QonZ79XnW8-qJzUZkA2mgA","k":"4nXBSQUy13CyEEkMRYdLKA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCEnglish_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCEnglish_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="testa" tvg-name="testa" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wellness.png",testa
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/hellomeghalayatv/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/hellomeghalayatv/HLSPartner/index.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Travelxp Tamil" tvg-name="Travelxp Tamil" group-title="Lifestyle" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP_Tamil.png",Travelxp Tamil
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-MFKhacLUa2nxJAnrpxpZw","k":"LK6Vtra7yqLEEXksLVjlsg"},{"kty":"oct","kid":"4VKtwAeoWbGw_8YrBcW9_A","k":"dq25yt4l86NRcAVWhwaEGQ"},{"kty":"oct","kid":"hnGP3rdBVRyUqM4M6oAO_Q","k":"3gmLBRBOS2TQD9yH896Whw"},{"kty":"oct","kid":"P3azVB8nU9C3b09MUBg-Gg","k":"019xZoUNrj-fowjzDX4NAw"},{"kty":"oct","kid":"pAhjSgQ0XHy8G3b_GkrLoA","k":"VYxx1iE8QLHHJ0NmHWbkQQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Propex TV" tvg-name="Propex TV" group-title="Lifestyle" tvg-language="Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Propex_TV.png",Propex TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zkOW5OBIWyayDRB-u4m29Q","k":"AUUO4vVJg0zy80LolejeTw"},{"kty":"oct","kid":"v6LoSPjwVYSGgE-g6cuQbQ","k":"yId9x2yMb0GLHCjC1cRSUA"},{"kty":"oct","kid":"jLA0N-NOVg2ygwxA4n-HRA","k":"ImzhXycqwmQpxQqBdcJeww"},{"kty":"oct","kid":"CAUrJbAcWcCGsZRGjY_ifA","k":"19l2De7DQpBEk4prZ_3Xog"},{"kty":"oct","kid":"hOYEoMtaU7uHnlbPyXA4ig","k":"JW8YTkalSUJBFqrDhgroXQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Propex_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Propex_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Gomantak TV" tvg-name="Gomantak TV" group-title="Lifestyle" tvg-language="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gomantak_TV.png",Gomantak TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"yVbgjwRUWNOG54X5gM0aOQ","k":"zY5VRQKJN6gp9dT-H4jA1g"},{"kty":"oct","kid":"6vz_mVeGUFSDF10EmN70mg","k":"u2jTgpLrpVQDlMGBeA_waQ"},{"kty":"oct","kid":"eF98PY5dUyGwxiyLj7-W6g","k":"59fXl6aaJhlkHHZT6_wIUg"},{"kty":"oct","kid":"lOXL94F1VkCtaHVpvf_ggA","k":"6lWaafX8kVLll_Kt-OYHhQ"},{"kty":"oct","kid":"veTYuGcFVquugsw1C1_QIw","k":"O1RXryzUiJ19DIrM3kpaTQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gomantak_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gomantak_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="FTV HD" tvg-name="FTV HD" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/FTV_HD.png",FTV HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"SwqjiuM8XjCcuvmZhx9oAw","k":"3q6l3xOp2CNMSG7qkmCZXQ"},{"kty":"oct","kid":"xvVSzVE5Us6kDs8SdAx6vA","k":"5QyBGCIrthWzrBDRq-am6g"},{"kty":"oct","kid":"KDDgGL3oULumPuNDF7-XjQ","k":"Vdjwn0nEPclAhfCILXh3vA"},{"kty":"oct","kid":"UL-4bAn5Wu-XaVZfXW9z9Q","k":"NawkwdijMKcxSgbHmQSxAg"},{"kty":"oct","kid":"KULn3DiZVgi74NQte_E44w","k":"kjRXML57XzUaLPvtT4pQVg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/FTV_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/FTV_HD_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="LUXE TV" tvg-name="LUXE TV" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Luxe_TV.png",LUXE TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"3zG64xm_XNC97dDFt_84-A","k":"QxkDCUGnymmEEKSr-vfP7w"},{"kty":"oct","kid":"y8xD22fXWZuGIY-pnZgfIA","k":"_-HNaznu0O2YBS8GfK3JeQ"},{"kty":"oct","kid":"RiGT5yqvXdGYPJ8W6eGFsA","k":"949-11Iwzfrq6xm4xFAC1A"},{"kty":"oct","kid":"i61ccL7JUdO-UXmzZYsegA","k":"CLxgqpMjBVsUqQpGBrmC-Q"},{"kty":"oct","kid":"R_R5SdRDU4y_1rbrOP3_Jw","k":"FCtKhzgTAjk-1GSQ43t43Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Luxe_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Luxe_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Foodxp" tvg-name="Foodxp" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Food_XP.png",Foodxp
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zChWfu2SUCS8Yc4FMCXn5g","k":"f1RRQksoFQ9m_ujbK-PBNQ"},{"kty":"oct","kid":"fn91fRxfVhmH6AAeXd6QQw","k":"dFaeMNxHzU3NJs5A-rHESQ"},{"kty":"oct","kid":"pB72MqS4UIurg4VaBIBqQw","k":"FroVktM9WHI3eg7AsNAtMw"},{"kty":"oct","kid":"kNDW4X_bVrKf4CaKaUU7Jg","k":"IMz0Dlr-biAj8P8UDcyHMQ"},{"kty":"oct","kid":"qgakpQ9yUYSf2H_3OZgDnw","k":"Az-gr1gkgSSO2BhY38Hb0w"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Food_XP_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Food_XP_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Fashion India" tvg-name="Fashion India" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Fashion_India.png",Fashion India
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"LD9CQxODVDSS_klIrV_VpA","k":"o0PCU2G2bAm_kMP8yA59ww"},{"kty":"oct","kid":"QTIp5M_yVdm_E6sMkkKQOw","k":"G_iurTt0RJj2Pv3r_I8nDg"},{"kty":"oct","kid":"qHgWV-kKVN-7489wuv4I6A","k":"KovXy0XszjIfg09na8TVkA"},{"kty":"oct","kid":"fUcGiI31W1Kv_07_TcRrig","k":"GwFuEkf0WFKl1pcF5pW2kQ"},{"kty":"oct","kid":"_ZKe3pGiUlOLukD8v23spg","k":"Nm35fO4ZSy31HNmgCm3Jgw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Fashion_India_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Fashion_India_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Gusto TV" tvg-name="Gusto TV" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png",Gusto TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"jhBuEBAIXmiSABGPM-Ne2g","k":"BHURirN_JUWPo7kCuB4Qrw"},{"kty":"oct","kid":"3pM_dcNLXLWFtsdKynpnbA","k":"LIjbvw65q44AfIMTCi54OQ"},{"kty":"oct","kid":"tX7gKju0VEikCBB9HY-snQ","k":"qykdwQPee6mE4cV8j-gURg"},{"kty":"oct","kid":"nJEZc3kTWKyNzqx995VXBQ","k":"ai6bMnvNYzx83EpaPjcasw"},{"kty":"oct","kid":"N4QUk77DViqpwv6vbMhDKg","k":"TdHGk0xSBGzPLO26ewS9Dg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gusto_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gusto_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Yoga for Beginners" tvg-name="Yoga for Beginners" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yoga_for_Beginners.png",Yoga for Beginners
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/6790daecec8104fac62c3920/6790daecec8104fac62c3920/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/6790daecec8104fac62c3920/6790daecec8104fac62c3920/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Manage Stress" tvg-name="Manage Stress" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Manage_Stress.png",Manage Stress
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/676e7da71086ea2463a987ed_v10/676e7da71086ea2463a987ed_v10/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/676e7da71086ea2463a987ed_v10/676e7da71086ea2463a987ed_v10/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Weight Loss Yoga" tvg-name="Weight Loss Yoga" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Weight_Loss_Yoga.png",Weight Loss Yoga
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/679080e7b4954fd1d88f783e/679080e7b4954fd1d88f783e/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/679080e7b4954fd1d88f783e/679080e7b4954fd1d88f783e/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Guided Meditation" tvg-name="Guided Meditation" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Guided_Meditation.png",Guided Meditation
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/678658071442611ae9b75bb1_v17/678658071442611ae9b75bb1_v17/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/678658071442611ae9b75bb1_v17/678658071442611ae9b75bb1_v17/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Flexibility Yoga" tvg-name="Flexibility Yoga" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Flexibility_Yoga.png",Flexibility Yoga
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/678657f9a5e25c939628841a_v10/678657f9a5e25c939628841a_v10/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/678657f9a5e25c939628841a_v10/678657f9a5e25c939628841a_v10/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Restful Sleep" tvg-name="Restful Sleep" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Restful_Sleep.png",Restful Sleep
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67902550b9ce8ac00ec8e720_v1/67902550b9ce8ac00ec8e720_v1/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/67902550b9ce8ac00ec8e720_v1/67902550b9ce8ac00ec8e720_v1/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Muscle Strength" tvg-name="Muscle Strength" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Muscle_Strength.png",Muscle Strength
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/6793628294f2cb8d8ce6751d_v4/6793628294f2cb8d8ce6751d_v4/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvvod.cdn.jio.com/bpkvod/jiotv/default/6793628294f2cb8d8ce6751d_v4/6793628294f2cb8d8ce6751d_v4/index_jtv_mobile_premium.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TLC HD Hindi" tvg-name="TLC HD Hindi" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCHDHindi.png",TLC HD Hindi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mms1IbH1WYORCnmOrZ7q7A","k":"FUu1iXZbbqPVvlkURqXSvQ"},{"kty":"oct","kid":"8hPGnTXxVD6UEr_srO3Zrg","k":"KylFF6Qe_CZuYpTsO2D8bQ"},{"kty":"oct","kid":"J-BANl-gUg-nND0aHMUG7A","k":"zpjLsPQjqjgghVUoClbVgQ"},{"kty":"oct","kid":"f42KrcA2VOSm9xTNLxCGbg","k":"EvQx0o9nWBL5bmE4GzY6Fg"},{"kty":"oct","kid":"8837fGvjUO2hg8LZBiMcTA","k":"KRwINqodVwX8xTiTZP0_vg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHDHindi_MOB/WDVLive/index.mpd?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TLCHDHindi_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="Journy" tvg-name="Journy" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/amg02159c11.png",Journy
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TV5 Voyage" tvg-name="TV5 Voyage" group-title="Lifestyle" tvg-language="French" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tvfvo.png",TV5 Voyage
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfvo/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfvo/HLSPartner/index.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
 #EXTINF:-1 tvg-id="TV5 Chefs" tvg-name="TV5 Chefs" group-title="Lifestyle" tvg-language="French" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tv5ch.png",TV5 Chefs
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/tv5ch/HLSPartner/index.m3u8?__hdnea__=st=1798040964~exp=1798062564~acl=/*~hmac=b95d62a40f25c7d165ce9691ac597f8214f7587b6b7ead0ac1aac709a12e3222
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tv5ch/HLSPartner/index.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
