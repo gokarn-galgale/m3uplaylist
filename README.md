@@ -12,18 +12,20 @@ Auto-updating JioTV M3U playlists generated hourly via GitHub Actions.
 ## Live Stats
 
 <!-- STATS:START -->
-_Last updated: **2026-12-24T03:54:35Z**_
+_Last updated: **2026-12-24T04:56:41Z**_
 
 | Playlist | File | Channels | Upstream Date |
 | --- | --- | ---: | --- |
-| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Thursday, 24 December 2026 at 02:21:04 am |
-| `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 05:33:12 am |
-| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Thursday, 24 December 2026 at 02:19:24 am |
-| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1229** | 365 duplicates removed |
+| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Thursday, 24 December 2026 at 10:19:29 am |
+| `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 09:19:58 am |
+| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Thursday, 24 December 2026 at 10:19:29 am |
+| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Wednesday, 23 December 2026 at 10:52:50 pm |
+| `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Thursday, 24 December 2026 at 05:31:53 am |
+| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1262** | 405 duplicates removed |
 
-- **HD channels:** 162 · **Active tokens:** 219/1229 · **Earliest expiry:** `2026-12-24T01:49:24Z`
-- **Top genres:** News (322), Entertainment (219), Devotional (145), Movies (115), Educational (85), Music (78), Infotainment (73), Sports (72)
-- **Top languages:** Hindi (381), English (235), Tamil (118), Telugu (107), Malayalam (63), Kannada (59), Bengali (57), Punjabi (52)
+- **HD channels:** 170 · **Active tokens:** 1262/1262 · **Earliest expiry:** `2026-12-24T09:49:22Z`
+- **Top genres:** News (322), Entertainment (234), Devotional (145), Movies (105), Sports (89), Educational (85), Music (79), Kids (78)
+- **Top languages:** Hindi (392), English (248), Tamil (121), Telugu (109), Malayalam (64), Kannada (61), Bengali (56), Punjabi (52)
 <!-- STATS:END -->
 
 ## Local Usage

@@ -1,120 +1,120 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Thursday, 24 December 2026 at 02:21:04 am
+#DATE: Thursday, 24 December 2026 at 10:19:29 am
 #EXTINF:-1 tvg-id="Newslive" tvg-name="Newslive" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Newslive.png",Newslive
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wbGnbIb_VYm5dMsaphe9Qg","k":"Zb8tKX22YFR8AC7QGDPi2w"},{"kty":"oct","kid":"OhofRfvxXpOwCYuKsdvrRw","k":"2eRq_wyFnvPcdPGts2pw0Q"},{"kty":"oct","kid":"A4fr1-NKVZuRSqdHCIudcA","k":"89HI0qvFzkhWW_OTeZ4X7w"},{"kty":"oct","kid":"XgHRhJNtWUSdJeoYmM-gDQ","k":"MxR8SBbjdPfn11B_frqWLQ"},{"kty":"oct","kid":"-C8Q1xCKV9ChR022m_hjEg","k":"_rYeApbEdxWVXAPfUTiiWQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Newslive_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Newslive_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Rang" tvg-name="Rang" group-title="Entertainment" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rang.png",Rang
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_d37TlL6V-mbZ9nj2khq4A","k":"5w6bvuXkT7ZZfiDxoYQvqQ"},{"kty":"oct","kid":"BjSirox9WL-ABQQMPlEt-Q","k":"r4mH3860jqcoSkkxmtoRHQ"},{"kty":"oct","kid":"V4dlCgpqWOG7MArMeY59kw","k":"NRg2wqGxQuayoSLeiI4GsQ"},{"kty":"oct","kid":"zMA0eDu8WlCiO80VUcBSbQ","k":"SOF3bGl3rt5dDxt2vM6nuA"},{"kty":"oct","kid":"nYbN3V8hUgWfKbS3PyQ1Iw","k":"Bl2Ir6B_8x12-Kp-Qu1K9Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Rang_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Rang_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Prag News" tvg-name="Prag News" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prag_News.png",Prag News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ifM9srvoXW-sLAu_tKgI_Q","k":"Ffkg9grDLK6Sk_bd6wW-3g"},{"kty":"oct","kid":"TEozImIMXUW7c-lzk-RH_w","k":"mcJ4PHP_Cgz6ouW0qFdE9g"},{"kty":"oct","kid":"1K5WrS6fXcakbu3JxpTYLA","k":"5WfrHG5btnugWc5IqIseIg"},{"kty":"oct","kid":"C8Xarn-JVzyX5W5Gnz__TA","k":"9lfI49OSCKOzosNChFU8tg"},{"kty":"oct","kid":"s0mQ7HlHV4y6KbCDjI12AA","k":"5mM-SoiKx1L59bJCstT8mQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Prag_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Prag_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="News18 Assam NE" tvg-name="News18 Assam NE" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18AssamNE.png",News18 Assam NE
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"A9MOLu7BXh2yqWQSXIvdIQ","k":"orppMc821MrFhP3N91qhtw"},{"kty":"oct","kid":"pNa-pjrHWBe5YVtDGxb7og","k":"qu2S92fLVlDCZUjkyoJkAA"},{"kty":"oct","kid":"3mdBbs2BUEyVVe_fvMU_tw","k":"oy_FEsy2zNRqhd0DchDkEQ"},{"kty":"oct","kid":"IFPQ6as5UM2Qge79w4Ntfg","k":"cs_tWn2Uz4vz33yC0y8_TA"},{"kty":"oct","kid":"4wEsYwJ_VDyLTGwCutoirg","k":"QekfEVIX90-HCTTKUMPRLA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18AssamNE_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18AssamNE_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="DY 365" tvg-name="DY 365" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DY_365.png",DY 365
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"T6vCf4a_VsyRzQFcFai6hg","k":"ABr-a4p2Nyo4uH84sCsKKQ"},{"kty":"oct","kid":"F0INA4F0UeOIL86fWoAWaQ","k":"mb3YNStg69KWaWVDKii2dw"},{"kty":"oct","kid":"hGSoV2X3UOCysqy2q0N4kQ","k":"MLdOt2NF7ZDFnVkxNX7Ltw"},{"kty":"oct","kid":"5-S0-bxIX5-WQtQM-tbplw","k":"UU0NKqtaV5mpkIr2aFRdfA"},{"kty":"oct","kid":"RuT0frMYWR6hdSvuN5R5ng","k":"sDdGkJHCggFCYPleL1Ohtw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DY_365_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DY_365_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Rengoni" tvg-name="Rengoni" group-title="Entertainment" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rengoni.png",Rengoni
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"n1FFaKohVQmwQp7Iv6squw","k":"62O5wQ9JGIUxRECnY8g4Pg"},{"kty":"oct","kid":"AhLD3B6jVDyZNUt0XqSyXA","k":"FpH6sEM_pgg7SfAQM-oovQ"},{"kty":"oct","kid":"gH8laJt_XCuBqqDD8Mw61w","k":"CQrZBIwNXA2xxtyCYX0ryA"},{"kty":"oct","kid":"1wowqSb0XIuTMlhcTr5iPQ","k":"Xfmlb25drDMpeLYEYGqd5Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Rengoni_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Rengoni_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="North East Live" tvg-name="North East Live" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/North_East_Live.png",North East Live
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"C41Lh8CPXheQvyvAgfR0Yw","k":"Sqn5lF8gAokgTVLK4celxQ"},{"kty":"oct","kid":"RSMqVgnGXOusqtCeSEOAkQ","k":"JlI-HbzyoWGthHaSw_mvqQ"},{"kty":"oct","kid":"fuO9ciKhVIeS20mF-J-vRQ","k":"FHLoJ01i2cKLlzGqZ9mIvg"},{"kty":"oct","kid":"m_PBwGXrWzCpm_gmo-5V-A","k":"cPVjwEfGhSdYU6w4HeLH6Q"},{"kty":"oct","kid":"bCC_wjIGWOutujtXKF6t6w","k":"vCWTLvpdCSKy1l6t41ILsA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/North_East_Live_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/North_East_Live_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Ramdhenu" tvg-name="Ramdhenu" group-title="Music" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ramdhenu.png",Ramdhenu
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"tWTsLuPPWIGk_urYXvuTuQ","k":"gRMSxLfjSDPVgdky0z66qQ"},{"kty":"oct","kid":"SPWva6-AWd2SrqwGmgf0gQ","k":"RR9fUXkPE5yhYONSle3S4Q"},{"kty":"oct","kid":"OhkQVLwHXNCdxpTIe-d2qw","k":"qZEbxhH3E9riJ0x0lCJTJQ"},{"kty":"oct","kid":"14Sb-P38W2ybzTZIO7Yl7Q","k":"IdhuRMNdkOmqO8Euw5koWw"},{"kty":"oct","kid":"eFRfY3QTV4O41qA8RL0LIw","k":"T2Y_ll77PkUCjqRYBlt9PQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Ramdhenu_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Ramdhenu_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Pratidin Time" tvg-name="Pratidin Time" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pratidin_News.png",Pratidin Time
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QR6D-Ga5VbKsdSyOQ47gPw","k":"nW94nwwl2sZmnlIzg_BVCg"},{"kty":"oct","kid":"uK8Fc4umWHSeRKl50YwltA","k":"1SZDgWg5r_bxi23A9bCVoA"},{"kty":"oct","kid":"XZK2WrUyUfagT6_3i0ypkw","k":"HjtaFWEAS7sy-5qfnKofMQ"},{"kty":"oct","kid":"mTv0yhInUzKhiQIociC6Nw","k":"YqsRnlBQS0xC2TvBURunAQ"},{"kty":"oct","kid":"Er3UzCnPWhuZxr8f8UFWqQ","k":"ZFGViCRMWApcSsBTKiO2EA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pratidin_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Pratidin_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Assam Talks" tvg-name="Assam Talks" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Assam_Talks.png",Assam Talks
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"YAd611PXUvSwWcHo9Jph0A","k":"F1B58lOsdQfwuw_Cxmj6ww"},{"kty":"oct","kid":"EUVBfDIsXTKATgY9zHygVw","k":"_2heWSRDRzpiC3hQckBLOQ"},{"kty":"oct","kid":"P6dNTGYZWyKwxUwZ6Cwb5w","k":"QSZQsEREYl2KATCKBPSTxA"},{"kty":"oct","kid":"IAChPhiFX9C4l9q52tqFMg","k":"mDrS_iG5W5mK3FhXEQswlA"},{"kty":"oct","kid":"GJjg8pWWXY2e1RvsxOYjyQ","k":"_Jj9NZjy5RcdMSzfnQH4rQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Assam_Talks_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Assam_Talks_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Jonack" tvg-name="Jonack" group-title="Entertainment" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jonack.png",Jonack
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"98VZ0n6VUMuDkrlU8QrMlA","k":"WFOYFyw4Y1gtO4-1KoOK9A"},{"kty":"oct","kid":"khWEcOmNVZel9CGg72oSfA","k":"agmQTPWi1JqL-UnHGeqOeg"},{"kty":"oct","kid":"sFk8zze-VWS0yE2eBPX_5w","k":"n3eVEvEcihNYSbOLrhVCEA"},{"kty":"oct","kid":"8hxCus_MUZK8f-_CBPScaA","k":"X2b7leNDlfcAPhhw8QHzaA"},{"kty":"oct","kid":"zEcJF8nlUWSsEFJF2uNfJw","k":"yj0DCxcqosTfki4XRLeUBQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Jonack_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Jonack_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="ND 24" tvg-name="ND 24" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ND24.png",ND 24
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"dlREA5eJXpaexSyDlejqoA","k":"w9PXebvcbHULGw-NLeyOGg"},{"kty":"oct","kid":"0DCr1deTU3yBWO79NXLOng","k":"LotZsbSvMhs86TFrC5nqFQ"},{"kty":"oct","kid":"dv9oVsuwVlCLFcebEugkww","k":"RujiLr1KRsVNy90c0DadWg"},{"kty":"oct","kid":"92P-gRg5U7-BBHwv6D1O-A","k":"EmjatJWqcGoNKtVeiVCUFQ"},{"kty":"oct","kid":"uQH4rhyNXSu5YR0NKMRhxA","k":"tXepMe9v_M9dRQ1ZszgsCw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ND24_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ND24_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="NK TV Plus" tvg-name="NK TV Plus" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NK_TV.png",NK TV Plus
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"czoxd-CtViCEThE_2DJKUQ","k":"fOEKD0153nC_UrkLfWL8SA"},{"kty":"oct","kid":"2ncsxMWpULWsz_7Bh2B5SQ","k":"03igI99qXm3B3oRM2MBSgg"},{"kty":"oct","kid":"E1S2D9PMXQWyiGyqswbaNg","k":"cE9NsL7_7LGvEe5V4-MvYA"},{"kty":"oct","kid":"S8AoaG7wUqOOUMZiWCrCpA","k":"RHA08tKGf-YWmEITljFRfQ"},{"kty":"oct","kid":"tdsXjRXqXluwUHLR4SboZQ","k":"0FnQ-5qloSVklwhdXAcDmQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NK_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NK_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Asom Live 24" tvg-name="Asom Live 24" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asom_Live_24.png",Asom Live 24
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wUrwHqQfVDeWuQbkAnLWMw","k":"LmMLCAkeB7jRFn_wZqWHvQ"},{"kty":"oct","kid":"TY9b6ZPIXgCyAum5Nw-ZzA","k":"dTpXiN0lCV4oGta4S2URrg"},{"kty":"oct","kid":"XQLBdg5pWJmG1NAc13qNmA","k":"6I7vi1BrxSmRa2JdLIJsCg"},{"kty":"oct","kid":"l81npmfDVYSPsO9YniiTSg","k":"7u4gf1mKVzViAsEMBYUW0A"},{"kty":"oct","kid":"lUQacT7_ULaqKbf31gsmYg","k":"4G-Exjoa56dAhHrS1CdtcA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Asom_Live_24_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Asom_Live_24_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="Spondon" tvg-name="Spondon" group-title="Entertainment" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Spondon.png",Spondon
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1MVr59v1VkeacDWYgwtZRA","k":"DtwvU4wmAYKWK6osDAzjOg"},{"kty":"oct","kid":"nOI_wNIZV6K-Q8uvfvdLUw","k":"jMJdzxcs4AwcnZrWbA47mQ"},{"kty":"oct","kid":"airN-vdlU-OYeE7RtoFxjA","k":"mNsfwy_Xr-P9xB4A_5c0Cw"},{"kty":"oct","kid":"TfdI6hWxXxeVSleNnN00Aw","k":"Ly5RozdtWe6jil24fWqYdA"},{"kty":"oct","kid":"xWT2qsIRVvu5d_B1n2SE6Q","k":"Gufavt24jLcO7MTG16mHhw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Spondon_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Spondon_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="DD North East" tvg-name="DD North East" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_North_East.png",DD North East
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"yWQoYQB4UmuG0A835H-rtA","k":"ME4CQ6533lxw3HFiu7RK8g"},{"kty":"oct","kid":"Jk5v8OFuX2eIJeQB5VyRuQ","k":"z7EJ2IR2q6UIdwi3HV1qqg"},{"kty":"oct","kid":"DMTarjc_UpGXwblHZsDldA","k":"VnX_Z8msvTRivVDUdoF5Hw"},{"kty":"oct","kid":"BMXReHktVEyIV6dhDLR1mw","k":"dR6J-CxrRxpSrOZdXCj2aA"},{"kty":"oct","kid":"Q7fbTO7BW_mjn8v3VzWiyA","k":"SNw01qbnj_GVgRpTUxaZnA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_North_East_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_North_East_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
 
 #EXTINF:-1 tvg-id="NE News" tvg-name="NE News" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NE_News.png",NE News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mVw3GrXrX7igK-YAs2BLHg","k":"I6bO3WyVoivXNWwa7XfoFw"},{"kty":"oct","kid":"s20m99KBXmqyzXZG8TeeeA","k":"FOsoKgM2boCrIfTUY6FU-w"},{"kty":"oct","kid":"tfrG7TVeU0uN14q9duw54Q","k":"yDJZDW-9BOoB5WJM4x_pZw"},{"kty":"oct","kid":"XEt9nSfSUpGf9ZpdtX24dQ","k":"MJFVleodCjvrSHeZuY5blw"},{"kty":"oct","kid":"vNNSpoG4V0Csv80_PQt4Ww","k":"bna8EG79IbqpjaetbvLzfQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NE_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
+#EXTHTTP:{"cookie":"__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NE_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798084162~exp=1798105762~acl=/*~hmac=5c6dd67c13c6cfa20d8c67e4a0d946fd98d5f889a9e105be2ca503a0923299ec
