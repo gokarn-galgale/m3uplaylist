@@ -1,66 +1,66 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Thursday, 24 December 2026 at 09:19:59 pm
+#DATE: Friday, 25 December 2026 at 01:50:32 am
 #EXTINF:-1 tvg-id="Zee Biskope" tvg-name="Zee Biskope" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://img.media.jio.com/tvpimages/40/46/300300_1751286393559_l_medium.jpg",Zee Biskope
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=36d43ee102d2546d8df9f2d1890f9205:b497e091b08d776d25950b73c19335f3,24e4bc0e77c35115a84ca6f560b89da8:74150238d982256e304dfdfcd30c0b9d,76f648b0b326519087b86a935d6b68f6:d77b914cb922450d354d7c10ee8624b4,aa52be06c12d51cdaace6b824de32120:9417fbf504035da78c665db0d24f629b,417f8f0a2b6b588e9e6c12e1346fa5d5:7e7d076be866a0fdea797b7adf2440a1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=c162dddc720573d4e0be23b47105cb15d2505d36b7f27b7b4000363c82f53d54|cookie=__hdnea__=st=1798125562~exp=1798147162~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=c162dddc720573d4e0be23b47105cb15d2505d36b7f27b7b4000363c82f53d54&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1798141762~exp=1798163362~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=3f70c3cec54dab7fad59d2dc3f9afb25cb69941ea98ae3a5c143461f18f290cc|cookie=__hdnea__=st=1798141762~exp=1798163362~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=3f70c3cec54dab7fad59d2dc3f9afb25cb69941ea98ae3a5c143461f18f290cc&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="EPIC Bhojpuri" tvg-name="EPIC Bhojpuri" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png",EPIC Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ch4Q9iErVH-YTapC0sWsLA","k":"S3QLyWxKK2HO4eDpdamm7A"},{"kty":"oct","kid":"7SHeZQmTXvGC2ApIrvbuUg","k":"KSAlO59QRyjJ6Pih2tJtvA"},{"kty":"oct","kid":"IEqWdQyGW3-9TqyjbEfYJQ","k":"PTGbDpyhNkPlvL59trW12Q"},{"kty":"oct","kid":"unPj8fGkXKaYidGHclm7xA","k":"NuLOc_0xEDnXG8_9TKJ1zQ"},{"kty":"oct","kid":"3TusJ4vMWKywgC-kzUjgUg","k":"IOYvj5jC_VytPCXmx13lUg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="B4U Bhojpuri" tvg-name="B4U Bhojpuri" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/B4U_Bhojpuri.png",B4U Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AozSBucPX5OT1GMEtQF1CQ","k":"LQZ44uifpie6jHaaUGUqhg"},{"kty":"oct","kid":"mgdrWL7NU_inDzfAAUqFXg","k":"VVRl952GUClGWd9lbCjT0A"},{"kty":"oct","kid":"9g5ibTZcXwGrk-wiJkYBSA","k":"xH4wKrIl-7Dq-BEAcqIXSw"},{"kty":"oct","kid":"Vxlv23tjXQOvakDB6FxeVg","k":"t-ilPRoxTSjbosD-lDZ_Rg"},{"kty":"oct","kid":"3FXHxaOWUd2nBhpzkDnmdA","k":"3Fwu3mkpKtgglQQwedBLAA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/B4U_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/B4U_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Oscar Movies" tvg-name="Oscar Movies" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Osar_Movies.png",Oscar Movies
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CbIJxkRoWOKJjREbN_AWLw","k":"fDlceRm-8TTrjn3VF5bEsQ"},{"kty":"oct","kid":"jeNtd0R3WviJ-s5lwhoGzA","k":"hXFU_cpomkFHXMnrIqYHQw"},{"kty":"oct","kid":"0f_PjlfhW9GAJeJ8jYCZKQ","k":"pwmflBOzspvMX6u53VuUag"},{"kty":"oct","kid":"aLh7i2zeWgm_d73sNsw_9A","k":"ft8A-veIObdJL4OfKBn-EA"},{"kty":"oct","kid":"Xmgtp2QBUeWbR25adrK5bQ","k":"r6MtevQNMzFLrlV0kKl24g"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Oscar_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Oscar_Movies_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Bhojpuri Junction" tvg-name="Bhojpuri Junction" group-title="Entertainment" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhojpuri_Junction.png",Bhojpuri Junction
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"qYzgo8KiU-G6u4wm0uOS-A","k":"Mh3zj4PXOSsubstgyioAeA"},{"kty":"oct","kid":"B9kqprGJX3utTxM5gJVlTg","k":"QCb30LAK7-VU0b0visj4mA"},{"kty":"oct","kid":"gqxT4q1zV9Wx2cWaEVvj2g","k":"WTJezK65CewCl88KldcqLQ"},{"kty":"oct","kid":"_YhoUY2NUC66-wAxJlQmmw","k":"_cNs9EyCsNwGgg9CY62-Fw"},{"kty":"oct","kid":"1Ej1LUAaUcqBN6Wn0Ei_5g","k":"D5yFWNi0SGiqMWgYYJKNOA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Junction_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Junction_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Sangeet Bhojpuri" tvg-name="Sangeet Bhojpuri" group-title="Music" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Bhojpuri.png",Sangeet Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"n2TojUlYV7Cvot2M76GbdA","k":"8W_PGcqiLZia4oj2YXAvnA"},{"kty":"oct","kid":"aQZq8leMVqy6fBUI_zCyxg","k":"30Bd6-gEn1cCHuRY0X9ZsQ"},{"kty":"oct","kid":"2SXXNYKkW9GQXeihjgmXQA","k":"JaSovHeJyQU2cMWrxFWzJw"},{"kty":"oct","kid":"Wgah_7y7UuyIIZSRumVcqQ","k":"IdN9hTmIlqC13ULsREtQXw"},{"kty":"oct","kid":"ydLFAQERWtO182k9CWR3lA","k":"rkgjt2BwhQhIoLnQfVdV_Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sangeet_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sangeet_Bhojpuri_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Bhojpuri Cinema" tvg-name="Bhojpuri Cinema" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhojpuri_Cinema.png",Bhojpuri Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9eBaNfonVRW_a2YJo9MSsQ","k":"PIsQ4LmCFghDJ4AW2nwXDg"},{"kty":"oct","kid":"MDW9ZH1vXgOmkVMWMWZgLw","k":"-h3hG7AJ6YtL0YVR6vI22Q"},{"kty":"oct","kid":"FP4vPvyGXUqRRG47pN-Kew","k":"xFY1KeCcY1RRgLDg2qCUpw"},{"kty":"oct","kid":"tmdpxBafVpWbIB0rUL65Jw","k":"b1OrRVdAwCCb8_v5F-H3vw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Bhojpuri_Cinema_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="MH1 Dil Se" tvg-name="MH1 Dil Se" group-title="Entertainment" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MH1_DilSe.png",MH1 Dil Se
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"cVhQCNNUUi6SVXcLDygRYQ","k":"pGrR0SQD7AtUaZ2tMolOSQ"},{"kty":"oct","kid":"iFawmWSzWD2EiUy5BL0U1w","k":"HwLz6ou6A2CndxTSjkf02g"},{"kty":"oct","kid":"ytS3hzDpUpST_cPQ12sBZQ","k":"lT9irz2hn3Udzy_G6xPVkQ"},{"kty":"oct","kid":"yYWimAZ1VZeWp4tV5wlgKA","k":"SeWV4mG6LZD22HwI2lDLMw"},{"kty":"oct","kid":"ainOLH0tVcamWY5scyLCng","k":"_fz4SQatpKJtmVzpnTUQvw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/MH1_DilSe_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/MH1_DilSe_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Apex Entertainment" tvg-name="Apex Entertainment" group-title="Entertainment" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Apex_Entertainment.png",Apex Entertainment
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"I7NZ4nl6WZSHwBWxTf83Bw","k":"j-otE4h3EpySw7uUF2xgfg"},{"kty":"oct","kid":"TmiXEqYsUe2carqjV5DBAQ","k":"1ZCn5lIFZsJhiq2coNUhbQ"},{"kty":"oct","kid":"TmFOkoxwXgybrPV-aWhSjw","k":"4AHsbue832brW5NSgstZgQ"},{"kty":"oct","kid":"mo16AfZSV727L8jkMzVqXg","k":"O6liwIWvy5Nsuor88UbBlw"},{"kty":"oct","kid":"Jmff5ef7VsOUAnKVQ-8yMA","k":"cF7niJTkuKkYHbDqCWrKqg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Apex_Entertainment_MOB/WDVLive/index.mpd?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+#EXTHTTP:{"cookie":"__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Apex_Entertainment_MOB/WDVLive/index.mpd?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428
 
 #EXTINF:-1 tvg-id="Mahua Play" tvg-name="Mahua Play" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuaplay.png",Mahua Play
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/mahuaplay/HLSPartner/index.m3u8?__hdnea__=st=1798125562~exp=1798147162~acl=/*~hmac=9b201a9938f495c248eabe591d04fe6c5a359ef77607bc93a85015fe4fd853fb
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/mahuaplay/HLSPartner/index.m3u8?__hdnea__=st=1798140862~exp=1798162462~acl=/*~hmac=7b6c0c0f66b015fc71e57cd324a316adba83daade232166316a1e295ae420428

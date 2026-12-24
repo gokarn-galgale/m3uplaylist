@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T18:48:37Z",
+  "updated_at": "2026-12-24T23:33:07Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Thursday, 24 December 2026 at 09:19:59 pm",
+      "upstream_date": "Friday, 25 December 2026 at 01:50:32 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 7.73
+      "latency_s": 22.15
     },
     {
       "name": "jiotvplus2",
@@ -22,10 +22,10 @@
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Thursday, 24 December 2026 at 09:19:40 pm",
+      "upstream_date": "Friday, 25 December 2026 at 01:49:36 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 29.62
+      "latency_s": 8.63
     },
     {
       "name": "jiotvplus4",
@@ -34,7 +34,7 @@
       "upstream_date": "Thursday, 24 December 2026 at 05:56:25 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 5.47
+      "latency_s": 9.36
     },
     {
       "name": "jiotvplus5",
@@ -42,7 +42,7 @@
       "channels": 21,
       "upstream_date": "Thursday, 24 December 2026 at 05:31:53 am",
       "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
+      "error": "could not fetch playlist: HTTP 429"
     }
   ],
   "totals": {

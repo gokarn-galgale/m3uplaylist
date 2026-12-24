@@ -12,13 +12,13 @@ Auto-updating JioTV M3U playlists generated hourly via GitHub Actions.
 ## Live Stats
 
 <!-- STATS:START -->
-_Last updated: **2026-12-24T18:48:37Z**_
+_Last updated: **2026-12-24T23:33:07Z**_
 
 | Playlist | File | Channels | Upstream Date |
 | --- | --- | ---: | --- |
-| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Thursday, 24 December 2026 at 09:19:59 pm |
+| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Friday, 25 December 2026 at 01:50:32 am |
 | `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 09:19:58 am |
-| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Thursday, 24 December 2026 at 09:19:40 pm |
+| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Friday, 25 December 2026 at 01:49:36 am |
 | `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Thursday, 24 December 2026 at 05:56:25 pm |
 | `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Thursday, 24 December 2026 at 05:31:53 am |
 | **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1262** | 405 duplicates removed |
