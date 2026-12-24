@@ -1040,7 +1040,7 @@ https://jiotvbpkmob.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__h
 #EXTHTTP:{"cookie":"__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff"}
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/Thanti_One_MOB/WDVLive/index.mpd?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
-#EXTINF:-1 tvg-id="Sundrani TV" tvg-name="Sundrani TV" group-title="Entertainment" tvg-language="21" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png",Sundrani TV
+#EXTINF:-1 tvg-id="Sundrani TV" tvg-name="Sundrani TV" group-title="Entertainment" tvg-language="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png",Sundrani TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6R_FJ0ZAXT-iDvUroOJveg","k":"c4xSEVM3JF7f-A_WB8cvIQ"},{"kty":"oct","kid":"2VlnrLksWq2uyCDjbp6XjA","k":"qgH9HBTKh19f6qMlfUR0HA"},{"kty":"oct","kid":"2ETdA8zHWCqhSQh6PZaYOQ","k":"nHwhxQ-pPGjEi9vYLnFrxg"},{"kty":"oct","kid":"QkhQTUc4VWCMJBQjvSZ-0Q","k":"1D1CUtFXEu0hNS-WCCzVaA"},{"kty":"oct","kid":"f3_dFC7MVcC88-u7Mg-xAg","k":"GoUctoCPP66Sgi9nHEmLag"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0

@@ -1,6 +1,0 @@
-#EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Thursday, 24 December 2026 at 02:21:04 am
-#EXTINF:-1 tvg-id="Zee Business" tvg-name="Zee Business" group-title="Business" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/84/17/301348_1789985478920_l_medium.jpg",Zee Business
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key=5712a5aee9de5b939414c5151a519157:632031b72b36b6acb64361d6ff2bd9ea,3386eb5f19f55ee199efdf9e87a2b646:fcc70a159df241840cb4677390da80ec,cff0b83d57d85a2bb902fd4019a3d65a:da093c098733b96d9026ff6235292b69,2b16c79a28ca5cc59cc3232bb6a8eb50:99b2c98d8ce273f968bc39317f03b47a,cdad55e1f5ee5c05ae707639236227a3:1c7b70aec63b946f5eabebeb382eea0a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Zee_Business_BTS/WDVLive/index.mpd?__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=5f9afa1f316b194127a8e5e11c9df19a780c3de0278537110f0adb334817bbe8|cookie=__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=5f9afa1f316b194127a8e5e11c9df19a780c3de0278537110f0adb334817bbe8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1

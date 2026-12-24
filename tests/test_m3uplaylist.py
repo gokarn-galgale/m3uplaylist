@@ -178,6 +178,67 @@ https://example.com/good.m3u8
             self.assertIn("Footer", content)
             self.assertNotIn("\nold\n", content)
 
+    def test_normalize_group_and_language_and_channel_attrs(self) -> None:
+        self.assertEqual(m3u_tools.normalize_group("business"), "Business News")
+        self.assertEqual(m3u_tools.normalize_group("  Business  "), "Business News")
+        self.assertEqual(m3u_tools.normalize_group(""), "Uncategorized")
+        self.assertEqual(m3u_tools.normalize_language("21"), "Unknown")
+        self.assertEqual(m3u_tools.normalize_language("   "), "Unknown")
+        self.assertEqual(m3u_tools.normalize_language(" Hindi "), "Hindi")
+
+        ch = m3u_tools.Channel(
+            name="Test Biz",
+            url="https://example.com/biz.m3u8",
+            attrs={"group-title": "Business", "tvg-language": "21"},
+        )
+        self.assertEqual(ch.group, "Business News")
+        self.assertEqual(ch.language, "Unknown")
+        norm = ch.normalize()
+        self.assertEqual(norm.attrs["group-title"], "Business News")
+        self.assertEqual(norm.attrs["tvg-language"], "Unknown")
+
+    def test_write_split_playlists_prunes_stale_files(self) -> None:
+        pl = m3u_tools.parse_m3u(SAMPLE_LAYOUT_A, source_name="jiotvplus")
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp) / "channels"
+            (base / "groups").mkdir(parents=True)
+            (base / "languages").mkdir(parents=True)
+            stale_group = base / "groups" / "business.m3u"
+            stale_lang = base / "languages" / "Test.m3u"
+            stale_group.write_text("#EXTM3U\n", encoding="utf-8")
+            stale_lang.write_text("#EXTM3U\n", encoding="utf-8")
+
+            m3u_tools.write_split_playlists(pl.channels, base, pl.header)
+            self.assertFalse(stale_group.exists())
+            self.assertFalse(stale_lang.exists())
+            self.assertTrue((base / "groups" / "sports.m3u").exists())
+            self.assertTrue((base / "languages" / "hindi.m3u").exists())
+
+    def test_proxy_route_redaction_default_and_opt_in(self) -> None:
+        proxy = {"http": "http://1.2.3.4:8080", "https": "http://1.2.3.4:8080"}
+        key_b64 = base64.b64encode(b"\x22" * 32).decode("ascii")
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            env = {"JIOTV_KEY": key_b64, "JIOTV_URL1": "https://example.com/pl"}
+            with (
+                mock.patch.dict(os.environ, env, clear=True),
+                mock.patch.object(jiotv, "screen_transports", return_value=[proxy]),
+                mock.patch.object(
+                    jiotv,
+                    "fetch_playlist",
+                    return_value=(SAMPLE_LAYOUT_A, "CFP1.test", proxy, 1.25),
+                ),
+            ):
+                rc = jiotv.main(["--dir", str(out_dir), "--status-json"])
+                self.assertEqual(rc, 0)
+                status = json.loads((out_dir / "status.json").read_text(encoding="utf-8"))
+                self.assertEqual(status["playlists"][0]["route"], "proxy")
+
+                rc_raw = jiotv.main(["--dir", str(out_dir), "--status-json", "--include-route-ips"])
+                self.assertEqual(rc_raw, 0)
+                status_raw = json.loads((out_dir / "status.json").read_text(encoding="utf-8"))
+                self.assertEqual(status_raw["playlists"][0]["route"], "http://1.2.3.4:8080")
+
 
 if __name__ == "__main__":
     unittest.main()

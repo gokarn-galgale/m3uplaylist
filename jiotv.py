@@ -468,6 +468,8 @@ def build_parser() -> argparse.ArgumentParser:
                      help="maximum proxy candidates to probe")
     net.add_argument("--min-channels", type=int, default=DEFAULT_MIN_CHANNELS,
                      help="refuse to overwrite an existing playlist with fewer channels")
+    net.add_argument("--include-route-ips", action="store_true",
+                     help="record raw proxy IPs in status.json and logs (redacted to 'proxy' by default)")
 
     proc = parser.add_argument_group("playlist processing & features")
     proc.add_argument("--clean", action="store_true",
@@ -585,7 +587,8 @@ def main(argv: list[str] | None = None) -> int:
                 if not args.dry_run:
                     atomic_write_text(out_path, final_text)
 
-                route = used_px["https"] if used_px else "direct"
+                raw_route = used_px["https"] if used_px else "direct"
+                route = raw_route if (not used_px or args.include_route_ips) else "proxy"
                 print(
                     f"  x-test: {used_header[:24]}... · route: {route} · "
                     f"{len(parsed.channels)} channels · "

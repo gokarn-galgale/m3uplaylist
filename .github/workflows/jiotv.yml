@@ -3,8 +3,8 @@ name: Update JioTV playlists
 on:
   workflow_dispatch:
   schedule:
-    # Every 2 hours at :07 past — off the hour avoids GitHub's busiest slot.
-    - cron: '7 */2 * * *'
+    # Hourly at :07 past — keeps short-lived tokens refreshed before expiry and avoids :00 congestion.
+    - cron: '7 * * * *'
 
 concurrency:
   group: update-jiotv-playlists

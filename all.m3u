@@ -240,7 +240,7 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hd
 #KODIPROP:inputstream.adaptive.license_key=9a7b7d73aa0a5b43816e6b49f165a259:7f2a792780d98c33c7802c5e87aaf912,e29d63aa2de45eeabc1597e4f0421c41:da8a650fc975a6e1b4aca78dddad64db,109cae9a239f5614bef97cea6691d725:e98f10f14538414b9a52980903359be0,edd3cbe655135afbbc08149ab2e70810:0b8859d4d028a5790c62a4bc78e6a4e6,f988a6024e36523f9db50fc0fb9b43ae:891c50ea3b8a185e9ae5c994b0c1d884
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/MTV_BTS/WDVLive/index.mpd?__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/MTV_BTS/WDVLive/*~hmac=67b2f78b09151cfe0bad1724f3604b44d23701388ee4afc443eef10d9fde58dc|cookie=__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/MTV_BTS/WDVLive/*~hmac=67b2f78b09151cfe0bad1724f3604b44d23701388ee4afc443eef10d9fde58dc&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Zee Business" tvg-name="Zee Business" group-title="Business" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/84/17/301348_1789985478920_l_medium.jpg",Zee Business
+#EXTINF:-1 tvg-id="Zee Business" tvg-name="Zee Business" group-title="Business News" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/84/17/301348_1789985478920_l_medium.jpg",Zee Business
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=5712a5aee9de5b939414c5151a519157:632031b72b36b6acb64361d6ff2bd9ea,3386eb5f19f55ee199efdf9e87a2b646:fcc70a159df241840cb4677390da80ec,cff0b83d57d85a2bb902fd4019a3d65a:da093c098733b96d9026ff6235292b69,2b16c79a28ca5cc59cc3232bb6a8eb50:99b2c98d8ce273f968bc39317f03b47a,cdad55e1f5ee5c05ae707639236227a3:1c7b70aec63b946f5eabebeb382eea0a
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Zee_Business_BTS/WDVLive/index.mpd?__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=5f9afa1f316b194127a8e5e11c9df19a780c3de0278537110f0adb334817bbe8|cookie=__hdnea__=st=1798066162~exp=1798087762~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=5f9afa1f316b194127a8e5e11c9df19a780c3de0278537110f0adb334817bbe8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
@@ -6031,7 +6031,7 @@ https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798055364~exp=1798076964~acl=/*~hmac=41bc68651f56058d1486cc345f884f23e3639726c82172fd6b84e28b0eb3f2ff
 
-#EXTINF:-1 tvg-id="Sundrani TV" tvg-name="Sundrani TV" group-title="Entertainment" tvg-language="21" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png",Sundrani TV
+#EXTINF:-1 tvg-id="Sundrani TV" tvg-name="Sundrani TV" group-title="Entertainment" tvg-language="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png",Sundrani TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6R_FJ0ZAXT-iDvUroOJveg","k":"c4xSEVM3JF7f-A_WB8cvIQ"},{"kty":"oct","kid":"2VlnrLksWq2uyCDjbp6XjA","k":"qgH9HBTKh19f6qMlfUR0HA"},{"kty":"oct","kid":"2ETdA8zHWCqhSQh6PZaYOQ","k":"nHwhxQ-pPGjEi9vYLnFrxg"},{"kty":"oct","kid":"QkhQTUc4VWCMJBQjvSZ-0Q","k":"1D1CUtFXEu0hNS-WCCzVaA"},{"kty":"oct","kid":"f3_dFC7MVcC88-u7Mg-xAg","k":"GoUctoCPP66Sgi9nHEmLag"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0

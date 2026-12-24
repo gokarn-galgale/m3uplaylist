@@ -41,6 +41,12 @@ HEX32_RE = re.compile(r"^[0-9a-fA-F]{32}$")
 STATS_START = "<!-- STATS:START -->"
 STATS_END = "<!-- STATS:END -->"
 
+GROUP_ALIASES: dict[str, str] = {
+    "business": "Business News",
+}
+
+LANGUAGE_ALIASES: dict[str, str] = {}
+
 
 def b64url_encode(raw: bytes) -> str:
     """Base64url encode without padding."""
@@ -176,6 +182,22 @@ def normalize_name_key(name: str) -> str:
     return re.sub(r"\s+", " ", (name or "").strip().lower())
 
 
+def normalize_group(value: str) -> str:
+    """Normalize a channel group label using whitespace trimming and alias mapping."""
+    cleaned = re.sub(r"\s+", " ", (value or "").strip())
+    if not cleaned:
+        return "Uncategorized"
+    return GROUP_ALIASES.get(cleaned.lower(), cleaned)
+
+
+def normalize_language(value: str) -> str:
+    """Normalize a channel language label, mapping blank or numeric IDs to Unknown."""
+    cleaned = re.sub(r"\s+", " ", (value or "").strip())
+    if not cleaned or cleaned.isdigit():
+        return "Unknown"
+    return LANGUAGE_ALIASES.get(cleaned.lower(), cleaned)
+
+
 # ---------------------------------------------------------------------------
 # ClearKey format conversion (hex kid:key <-> JWK JSON)
 # ---------------------------------------------------------------------------
@@ -277,11 +299,11 @@ class Channel:
 
     @property
     def group(self) -> str:
-        return self.attrs.get("group-title", "").strip() or "Uncategorized"
+        return normalize_group(self.attrs.get("group-title", ""))
 
     @property
     def language(self) -> str:
-        return self.attrs.get("tvg-language", "").strip() or "Unknown"
+        return normalize_language(self.attrs.get("tvg-language", ""))
 
     @property
     def logo(self) -> str:
@@ -322,11 +344,15 @@ class Channel:
         return normalize_name_key(self.tvg_id or self.name)
 
     def normalize(self, clearkey_format: str = "keep") -> Channel:
-        """Trim attribute whitespace and optionally convert ClearKey format."""
+        """Trim attribute whitespace, normalize labels, and optionally convert ClearKey format."""
         clean_attrs = {k.strip(): re.sub(r"\s+", " ", v.strip()) for k, v in self.attrs.items()}
         clean_name = re.sub(r"\s+", " ", self.name.strip())
         if "tvg-name" in clean_attrs:
             clean_attrs["tvg-name"] = clean_attrs["tvg-name"] or clean_name
+        if "group-title" in clean_attrs:
+            clean_attrs["group-title"] = normalize_group(clean_attrs["group-title"])
+        if "tvg-language" in clean_attrs:
+            clean_attrs["tvg-language"] = normalize_language(clean_attrs["tvg-language"])
         clean_directives = [
             convert_clearkey_line(d.strip(), clearkey_format)
             for d in self.directives
@@ -567,6 +593,7 @@ def write_split_playlists(
     langs_dir.mkdir(parents=True, exist_ok=True)
 
     group_files: dict[str, dict[str, object]] = {}
+    written_groups: set[str] = set()
     for label, items in split_channels(channels, "group").items():
         slug = slugify(label)
         filename = f"{slug}.m3u"
@@ -574,9 +601,15 @@ def write_split_playlists(
             groups_dir / filename,
             render_m3u(items, header=header, upstream_date=upstream_date, clearkey_format=clearkey_format),
         )
+        written_groups.add(filename)
         group_files[label] = {"file": f"channels/groups/{filename}", "count": len(items)}
 
+    for existing in groups_dir.glob("*.m3u"):
+        if existing.name not in written_groups:
+            existing.unlink(missing_ok=True)
+
     lang_files: dict[str, dict[str, object]] = {}
+    written_langs: set[str] = set()
     for label, items in split_channels(channels, "language").items():
         slug = slugify(label)
         filename = f"{slug}.m3u"
@@ -584,7 +617,12 @@ def write_split_playlists(
             langs_dir / filename,
             render_m3u(items, header=header, upstream_date=upstream_date, clearkey_format=clearkey_format),
         )
+        written_langs.add(filename)
         lang_files[label] = {"file": f"channels/languages/{filename}", "count": len(items)}
+
+    for existing in langs_dir.glob("*.m3u"):
+        if existing.name not in written_langs:
+            existing.unlink(missing_ok=True)
 
     hd_channels = [ch for ch in channels if ch.is_hd]
     atomic_write_text(

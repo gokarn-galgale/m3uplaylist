@@ -1,32 +1,23 @@
 {
-  "updated_at": "2026-12-24T00:09:44Z",
+  "updated_at": "2026-12-24T03:54:35Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Thursday, 24 December 2026 at 02:21:04 am",
-      "ok": true,
-      "route": "http://103.51.21.138:83",
-      "latency_s": 5.08
+      "upstream_date": "Thursday, 24 December 2026 at 02:21:04 am"
     },
     {
       "name": "jiotvplus2",
       "file": "jiotvplus2.m3u",
       "channels": 219,
-      "upstream_date": "Thursday, 24 December 2026 at 05:33:12 am",
-      "ok": true,
-      "route": "http://45.195.91.59:8080",
-      "latency_s": 2.58
+      "upstream_date": "Thursday, 24 December 2026 at 05:33:12 am"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Thursday, 24 December 2026 at 02:19:24 am",
-      "ok": true,
-      "route": "http://103.41.97.225:83",
-      "latency_s": 6.85
+      "upstream_date": "Thursday, 24 December 2026 at 02:19:24 am"
     }
   ],
   "totals": {
@@ -38,8 +29,8 @@
   },
   "tokens": {
     "with_expiry": 1229,
-    "active": 1229,
-    "expired": 0,
+    "active": 219,
+    "expired": 1010,
     "earliest_expiry": "2026-12-24T01:49:24Z",
     "latest_expiry": "2026-12-24T04:49:23Z"
   },
@@ -62,10 +53,9 @@
     "Sports": 72,
     "Kids": 70,
     "Lifestyle": 31,
-    "Business News": 10,
+    "Business News": 11,
     "Comedy": 4,
-    "Shopping": 4,
-    "Business": 1
+    "Shopping": 4
   },
   "languages": {
     "Hindi": 381,
@@ -84,7 +74,7 @@
     "Bhojpuri": 10,
     "French": 3,
     "Nepali": 1,
-    "21": 1
+    "Unknown": 1
   },
   "splits": {
     "hd": {
@@ -134,7 +124,7 @@
       },
       "Business News": {
         "file": "channels/groups/business-news.m3u",
-        "count": 10
+        "count": 11
       },
       "Comedy": {
         "file": "channels/groups/comedy.m3u",
@@ -143,10 +133,6 @@
       "Shopping": {
         "file": "channels/groups/shopping.m3u",
         "count": 4
-      },
-      "Business": {
-        "file": "channels/groups/business.m3u",
-        "count": 1
       }
     },
     "languages": {
@@ -210,12 +196,12 @@
         "file": "channels/languages/french.m3u",
         "count": 3
       },
-      "21": {
-        "file": "channels/languages/21.m3u",
-        "count": 1
-      },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",
+        "count": 1
+      },
+      "Unknown": {
+        "file": "channels/languages/unknown.m3u",
         "count": 1
       }
     }

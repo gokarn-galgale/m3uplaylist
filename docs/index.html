@@ -66,6 +66,24 @@
       flex-wrap: wrap;
       gap: 8px;
     }
+    .split-drawer {
+      margin-top: 10px;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    .split-drawer summary {
+      cursor: pointer;
+      color: var(--muted);
+      font-size: 0.85rem;
+      user-select: none;
+    }
+    .split-section-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: 10px 0 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
     .btn {
       background: var(--card);
       color: var(--text);
@@ -76,6 +94,7 @@
       cursor: pointer;
     }
     .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.small { padding: 4px 9px; font-size: 0.78rem; }
     .controls {
       display: grid;
       grid-template-columns: 2fr repeat(3, 1fr) auto;
@@ -105,6 +124,14 @@
       cursor: pointer;
     }
     .chk input { width: auto; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -150,6 +177,12 @@
       padding: 1px 6px;
     }
     .badge.hd { color: var(--accent); border-color: var(--accent); }
+    .load-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 18px;
+      gap: 10px;
+    }
     .status-ok { color: var(--ok); }
     .status-warn { color: var(--warn); }
     .status-bad { color: var(--bad); }
@@ -186,6 +219,13 @@
     <section class="panel">
       <div class="sub" style="margin-bottom:8px;">Quick copy playlist URL (for TiviMate, OTT Navigator, Kodi, VLC):</div>
       <div class="links" id="playlistLinks"></div>
+      <details class="split-drawer" id="splitDrawer">
+        <summary>Browse genre &amp; language playlist URLs</summary>
+        <div class="split-section-title">Genres</div>
+        <div class="links" id="groupLinks"></div>
+        <div class="split-section-title">Languages</div>
+        <div class="links" id="langLinks"></div>
+      </details>
     </section>
 
     <section class="panel">
@@ -202,13 +242,27 @@
       </div>
     </section>
 
-    <div class="sub" id="countLabel" style="margin-bottom:10px;"></div>
+    <div class="toolbar">
+      <div class="sub" id="countLabel"></div>
+      <button class="btn small" type="button" id="copyFilteredBtn" style="display:none;"></button>
+    </div>
     <main class="grid" id="grid"></main>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+      <button class="btn" type="button" id="loadMoreBtn">Load more channels</button>
+      <button class="btn" type="button" id="showAllBtn">Show all</button>
+    </div>
   </div>
   <div class="toast" id="toast">Copied!</div>
 
   <script>
-    const state = { channels: [] };
+    const PAGE_SIZE = 120;
+    const state = {
+      channels: [],
+      filtered: [],
+      splits: { groups: {}, languages: {} },
+      visibleLimit: PAGE_SIZE,
+      earliestExpiryIso: null,
+    };
 
     function showToast(msg) {
       const el = document.getElementById("toast");
@@ -225,6 +279,30 @@
         .catch(() => showToast(url));
     }
 
+    function formatCountdown(isoString) {
+      const targetMs = Date.parse(isoString);
+      if (Number.isNaN(targetMs)) return "";
+      const diffMin = Math.round((targetMs - Date.now()) / 60000);
+      const absMin = Math.abs(diffMin);
+      const hrs = Math.floor(absMin / 60);
+      const mins = absMin % 60;
+      const dur = hrs > 0 ? `${hrs}h ${mins}m` : `${mins}m`;
+      return diffMin >= 0 ? `expires in ${dur}` : `expired ${dur} ago`;
+    }
+
+    function updateTokenCountdown(tok) {
+      const tokEl = document.getElementById("tokenBadge");
+      if (!tok || !tok.earliest_expiry) return;
+      const active = tok.active || 0;
+      const total = tok.with_expiry || 0;
+      const countdown = formatCountdown(tok.earliest_expiry);
+      const isExpired = Date.parse(tok.earliest_expiry) <= Date.now();
+      tokEl.textContent = `Tokens active: ${active}/${total} (earliest ${countdown} · ${tok.earliest_expiry})`;
+      tokEl.className = (active === 0 || isExpired)
+        ? "sub status-bad"
+        : (active < total ? "sub status-warn" : "sub status-ok");
+    }
+
     function populateSelect(selectEl, counts) {
       Object.keys(counts || {}).forEach((name) => {
         const opt = document.createElement("option");
@@ -234,9 +312,19 @@
       });
     }
 
+    function appendCopyButtons(container, entries, small = false) {
+      container.textContent = "";
+      entries.forEach((item) => {
+        const btn = document.createElement("button");
+        btn.className = small ? "btn small" : "btn";
+        btn.type = "button";
+        btn.textContent = `Copy ${item.label}`;
+        btn.addEventListener("click", () => copyRelative(item.path, item.label));
+        container.appendChild(btn);
+      });
+    }
+
     function renderPlaylistButtons(status) {
-      const box = document.getElementById("playlistLinks");
-      box.textContent = "";
       const entries = [{ label: "all.m3u (Merged)", path: "../all.m3u" }];
       if (status.splits && status.splits.hd) {
         entries.push({ label: `hd.m3u (${status.splits.hd.count})`, path: `../${status.splits.hd.file}` });
@@ -244,39 +332,50 @@
       (status.playlists || []).forEach((pl) => {
         entries.push({ label: `${pl.file} (${pl.channels})`, path: `../${pl.file}` });
       });
-      entries.forEach((item) => {
-        const btn = document.createElement("button");
-        btn.className = "btn";
-        btn.type = "button";
-        btn.textContent = `Copy ${item.label}`;
-        btn.addEventListener("click", () => copyRelative(item.path, item.label));
-        box.appendChild(btn);
-      });
+      appendCopyButtons(document.getElementById("playlistLinks"), entries);
+
+      const splits = status.splits || {};
+      state.splits = {
+        groups: splits.groups || {},
+        languages: splits.languages || {},
+      };
+      const groupEntries = Object.entries(state.splits.groups).map(([name, meta]) => ({
+        label: `${name} (${meta.count})`,
+        path: `../${meta.file}`,
+      }));
+      const langEntries = Object.entries(state.splits.languages).map(([name, meta]) => ({
+        label: `${name} (${meta.count})`,
+        path: `../${meta.file}`,
+      }));
+      appendCopyButtons(document.getElementById("groupLinks"), groupEntries, true);
+      appendCopyButtons(document.getElementById("langLinks"), langEntries, true);
     }
 
-    function renderChannels() {
-      const q = document.getElementById("search").value.trim().toLowerCase();
-      const group = document.getElementById("groupFilter").value;
-      const lang = document.getElementById("langFilter").value;
-      const type = document.getElementById("typeFilter").value;
-      const hdOnly = document.getElementById("hdOnly").checked;
+    function updateFilteredCopyButton(group, lang, hdOnly, type, q) {
+      const btn = document.getElementById("copyFilteredBtn");
+      let target = null;
+      if (group && !lang && !hdOnly && !type && !q && state.splits.groups[group]) {
+        target = { label: `${group}.m3u`, path: `../${state.splits.groups[group].file}` };
+      } else if (lang && !group && !hdOnly && !type && !q && state.splits.languages[lang]) {
+        target = { label: `${lang}.m3u`, path: `../${state.splits.languages[lang].file}` };
+      } else if (hdOnly && !group && !lang && !type && !q) {
+        target = { label: "hd.m3u", path: "../channels/hd.m3u" };
+      }
+      if (target) {
+        btn.style.display = "inline-block";
+        btn.textContent = `Copy ${target.label} URL`;
+        btn.onclick = () => copyRelative(target.path, target.label);
+      } else {
+        btn.style.display = "none";
+      }
+    }
 
-      const filtered = state.channels.filter((ch) => {
-        if (group && ch.group !== group) return false;
-        if (lang && ch.language !== lang) return false;
-        if (type && ch.stream_type !== type) return false;
-        if (hdOnly && !ch.hd) return false;
-        if (q && !`${ch.name} ${ch.group} ${ch.language}`.toLowerCase().includes(q)) return false;
-        return true;
-      });
-
-      document.getElementById("countLabel").textContent =
-        `Showing ${filtered.length} of ${state.channels.length} channels`;
-
+    function drawCards() {
       const grid = document.getElementById("grid");
       grid.textContent = "";
       const frag = document.createDocumentFragment();
-      filtered.slice(0, 300).forEach((ch) => {
+      const slice = state.filtered.slice(0, state.visibleLimit);
+      slice.forEach((ch) => {
         const card = document.createElement("div");
         card.className = "card";
 
@@ -317,6 +416,39 @@
         frag.appendChild(card);
       });
       grid.appendChild(frag);
+
+      const remaining = state.filtered.length - slice.length;
+      document.getElementById("countLabel").textContent =
+        `Showing ${slice.length} of ${state.filtered.length} matching channels (${state.channels.length} total)`;
+
+      const wrap = document.getElementById("loadMoreWrap");
+      wrap.style.display = remaining > 0 ? "flex" : "none";
+      if (remaining > 0) {
+        document.getElementById("loadMoreBtn").textContent =
+          `Load ${Math.min(PAGE_SIZE, remaining)} more (${remaining} remaining)`;
+      }
+    }
+
+    function renderChannels(resetLimit = true) {
+      if (resetLimit) state.visibleLimit = PAGE_SIZE;
+
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const group = document.getElementById("groupFilter").value;
+      const lang = document.getElementById("langFilter").value;
+      const type = document.getElementById("typeFilter").value;
+      const hdOnly = document.getElementById("hdOnly").checked;
+
+      state.filtered = state.channels.filter((ch) => {
+        if (group && ch.group !== group) return false;
+        if (lang && ch.language !== lang) return false;
+        if (type && ch.stream_type !== type) return false;
+        if (hdOnly && !ch.hd) return false;
+        if (q && !`${ch.name} ${ch.group} ${ch.language}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      updateFilteredCopyButton(group, lang, hdOnly, type, q);
+      drawCards();
     }
 
     async function init() {
@@ -325,6 +457,9 @@
           fetch("../channels.json"),
           fetch("../status.json"),
         ]);
+        if (!catalogRes.ok || !statusRes.ok) {
+          throw new Error(`HTTP ${catalogRes.status}/${statusRes.status}`);
+        }
         const catalog = await catalogRes.json();
         const status = await statusRes.json();
 
@@ -335,28 +470,31 @@
         document.getElementById("statGroups").textContent = Object.keys(catalog.groups || {}).length;
         document.getElementById("statLangs").textContent = Object.keys(catalog.languages || {}).length;
 
-        const tok = catalog.tokens || {};
-        const tokEl = document.getElementById("tokenBadge");
-        if (tok.earliest_expiry) {
-          const active = tok.active || 0;
-          const total = tok.with_expiry || 0;
-          tokEl.textContent = `Tokens active: ${active}/${total} (earliest exp: ${tok.earliest_expiry})`;
-          tokEl.className = active === 0 ? "sub status-bad" : (active < total ? "sub status-warn" : "sub status-ok");
-        }
+        updateTokenCountdown(catalog.tokens);
+        setInterval(() => updateTokenCountdown(catalog.tokens), 60000);
 
         populateSelect(document.getElementById("groupFilter"), catalog.groups);
         populateSelect(document.getElementById("langFilter"), catalog.languages);
         renderPlaylistButtons(status);
-        renderChannels();
+        renderChannels(true);
       } catch (err) {
         document.getElementById("updated").textContent =
           "Could not load channels.json / status.json. Run jiotv.py with --export-json --status-json.";
       }
     }
 
+    document.getElementById("loadMoreBtn").addEventListener("click", () => {
+      state.visibleLimit += PAGE_SIZE;
+      drawCards();
+    });
+    document.getElementById("showAllBtn").addEventListener("click", () => {
+      state.visibleLimit = state.filtered.length;
+      drawCards();
+    });
+
     ["search", "groupFilter", "langFilter", "typeFilter", "hdOnly"].forEach((id) => {
-      document.getElementById(id).addEventListener("input", renderChannels);
-      document.getElementById(id).addEventListener("change", renderChannels);
+      document.getElementById(id).addEventListener("input", () => renderChannels(true));
+      document.getElementById(id).addEventListener("change", () => renderChannels(true));
     });
     init();
   </script>
