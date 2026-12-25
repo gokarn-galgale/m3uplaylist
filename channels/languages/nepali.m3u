@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Friday, 25 December 2026 at 06:49:11 pm
+#DATE: Friday, 25 December 2026 at 11:19:41 pm
 #EXTINF:-1 tvg-id="Nepal one" tvg-name="Nepal one" group-title="Entertainment" tvg-language="Nepali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nepal_one.png",Nepal one
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"eaCovjA_US6macQ067GCjA","k":"nr4C6ClXeJgJtcEFd22ihg"},{"kty":"oct","kid":"UGpjBI4OXSerzRtkeJ3Ocw","k":"1E_JWQTmzmrscUyyZlR9cQ"},{"kty":"oct","kid":"0Y1cw2PEUoOYg9SgKIFLig","k":"o0LnvH4B7q1HXUrQw2Dvlg"},{"kty":"oct","kid":"_s3GXNmbXlqRYy4bbEx1dQ","k":"oSLq7SmS-JWy-1HIKO96KQ"},{"kty":"oct","kid":"AUFVF8XsXwitH3uke-oI1Q","k":"LxqOj58V2UCD2KkKapJMHw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798188542~exp=1798210142~acl=/*~hmac=c57b564c2ad410fb17ffa9f9bac18bff7e6f6553084a3c8737ed49ef9ed40558"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Nepal_one_MOB/WDVLive/index.mpd?__hdnea__=st=1798188542~exp=1798210142~acl=/*~hmac=c57b564c2ad410fb17ffa9f9bac18bff7e6f6553084a3c8737ed49ef9ed40558
+#EXTHTTP:{"cookie":"__hdnea__=st=1798220941~exp=1798242541~acl=/*~hmac=9bf709b6d10dd19190eaa22da3ad446436c933b77b7552d7c0f16a66e71628ad"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Nepal_one_MOB/WDVLive/index.mpd?__hdnea__=st=1798220941~exp=1798242541~acl=/*~hmac=9bf709b6d10dd19190eaa22da3ad446436c933b77b7552d7c0f16a66e71628ad
