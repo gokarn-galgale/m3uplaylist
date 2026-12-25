@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
+#DATE: Friday, 25 December 2026 at 09:31:35 am
+#EXTINF:-1 tvg-id="Jalsha Movies" tvg-name="Jalsha Movies" group-title="Movies" tvg-language="Bangla" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7404/567404-h",Jalsha Movies
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e
+https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd|User-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&cookie=hdntl=exp=1798231225~acl=%2f*~id=bb95624b836f70cc6c1eb7d79b89329d~data=hdntl~hmac=0aa863dee39f71e9bc87c2fcbf50e7bbf98266b976fb31bae41d44c779411ef0&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+
+#EXTINF:-1 tvg-id="Star Jalsha" tvg-name="Star Jalsha" group-title="Entertainment" tvg-language="Bangla" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7419/567419-h",Star Jalsha
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e
+https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd|User-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&cookie=hdntl=exp=1798231225~acl=%2f*~id=bb95624b836f70cc6c1eb7d79b89329d~data=hdntl~hmac=0aa863dee39f71e9bc87c2fcbf50e7bbf98266b976fb31bae41d44c779411ef0&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
