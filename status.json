@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25T23:59:12Z",
+  "updated_at": "2026-12-26T05:48:27Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Saturday, 26 December 2026 at 03:52:17 am",
+      "upstream_date": "Saturday, 26 December 2026 at 08:20:15 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 4.94
+      "latency_s": 4.51
     },
     {
       "name": "jiotvplus2",
@@ -22,10 +22,10 @@
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Saturday, 26 December 2026 at 04:21:02 am",
+      "upstream_date": "Saturday, 26 December 2026 at 08:35:05 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 7.26
+      "latency_s": 12.11
     },
     {
       "name": "jiotvplus4",
@@ -34,15 +34,16 @@
       "upstream_date": "Friday, 25 December 2026 at 04:49:27 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 2.62
+      "latency_s": 6.93
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
-      "upstream_date": "Friday, 25 December 2026 at 05:36:28 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTP 429"
+      "upstream_date": "Saturday, 26 December 2026 at 05:30:41 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 9.83
     }
   ],
   "totals": {
@@ -54,10 +55,10 @@
   },
   "tokens": {
     "with_expiry": 1262,
-    "active": 1258,
-    "expired": 4,
-    "earliest_expiry": "2026-12-25T20:40:25Z",
-    "latest_expiry": "2026-12-26T10:44:03Z"
+    "active": 1262,
+    "expired": 0,
+    "earliest_expiry": "2026-12-26T08:19:23Z",
+    "latest_expiry": "2026-12-26T22:44:24Z"
   },
   "stream_types": {
     "mpd": 1065,
@@ -88,7 +89,7 @@
     "Telugu": 109,
     "Malayalam": 64,
     "Kannada": 61,
-    "Bengali": 57,
+    "Bengali": 55,
     "Punjabi": 52,
     "Gujarati": 49,
     "Marathi": 43,
@@ -97,6 +98,7 @@
     "Urdu": 11,
     "Bhojpuri": 10,
     "French": 3,
+    "Bangla": 2,
     "Nepali": 1,
     "Unknown": 1
   },
@@ -182,7 +184,7 @@
       },
       "Bengali": {
         "file": "channels/languages/bengali.m3u",
-        "count": 57
+        "count": 55
       },
       "Punjabi": {
         "file": "channels/languages/punjabi.m3u",
@@ -215,6 +217,10 @@
       "French": {
         "file": "channels/languages/french.m3u",
         "count": 3
+      },
+      "Bangla": {
+        "file": "channels/languages/bangla.m3u",
+        "count": 2
       },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",

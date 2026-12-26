@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Saturday, 26 December 2026 at 03:52:17 am
+#DATE: Saturday, 26 December 2026 at 08:20:15 am
 #EXTINF:-1 tvg-id="Colors Gujarati Cinema" tvg-name="Colors Gujarati Cinema" group-title="Entertainment" tvg-language="Gujarati" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97b1b865020a40c59ae35c30c4b537bb/version/0",Colors Gujarati Cinema
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=f70a88d4314b4c89a62d3650c0190000:eae7f4dba9d4455b8eb3578bf9e3c784
@@ -14,303 +14,303 @@ https://livetv.hotstar.com/mp1/gec-india-1540068775/2930525295884240a39922ad485e
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GRnAXnC1V2-VeksSSw8l-A","k":"c71tRZWPYWKh9JU7htph3g"},{"kty":"oct","kid":"FJWJ_H_QUoOcCNoPlEW04Q","k":"KZ6D7hLKkA_13ZWCj1EghA"},{"kty":"oct","kid":"5l89Og4OW7KJxW4Q97udug","k":"4fx6Do9nG-oA3pKR-xsr8A"},{"kty":"oct","kid":"oniwA6bjVaSKxk7lKue-EQ","k":"9lOINpHcn9c3HjRypZ_isw"},{"kty":"oct","kid":"sSidVQGgXxSVufRnqoU8NA","k":"4Q_DM37lleTu2okjQwwxWA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCBajar_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCBajar_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="TV9 Gujarati" tvg-name="TV9 Gujarati" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tv_9_Gujarat.png",TV9 Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"trWyNWBqVyyAj8uBUUf7og","k":"Bgez5ac3B37eFq-iqD5C2A"},{"kty":"oct","kid":"a0ewKhqmXUSZWfE0hezflQ","k":"FOfM5nTxhfZV-SUa1_QIRg"},{"kty":"oct","kid":"w-9x7LI2UHezdayjyWNDMA","k":"Fw2K5bUVzsHZGnj4d1eioQ"},{"kty":"oct","kid":"-aZ4S18oUk-2NstOccS0tw","k":"MTKaBh1snoNyq6GEToNrlA"},{"kty":"oct","kid":"H_MwIH9QUjesWFvzW46GBA","k":"8zWP0rnt52NO6Sn2WVP9Ng"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tv_9_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Tv_9_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="News18 Gujarati" tvg-name="News18 Gujarati" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18Gujarati.png",News18 Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GjNk8S1RVauQUE6pkVSkQg","k":"m5CHIcY56O1b663-TDTb7w"},{"kty":"oct","kid":"_T1NJE0WWt2el1rZZRejuw","k":"NheGxt8V5p9lVJmmLtDmqg"},{"kty":"oct","kid":"rMZx4gqCWGK2TAClvaNWLg","k":"bRgrmrHNA7TXGj2ar3mKDw"},{"kty":"oct","kid":"vZHXP6z8WMe6jaapQqaFCA","k":"2e2lu1oAldTxt0oUOLNAvQ"},{"kty":"oct","kid":"dbpIcbTUUOuCECvaHDY7GA","k":"65uToPIgPmatn0ga5QtJdA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/News18Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="ABP Asmita" tvg-name="ABP Asmita" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Asmita.png",ABP Asmita
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mGpmGnJkWNWD1xYIj051mQ","k":"3kZnK96RarkYUB-st50h2A"},{"kty":"oct","kid":"27zCJvExUJanQv2ecPduvA","k":"zTRNIlX4r37gsP4Z_tUv7Q"},{"kty":"oct","kid":"EOUggO_UVdKkKuIpFvw4-w","k":"p-UMbEl48bCeglBPMzKdbA"},{"kty":"oct","kid":"MCbjNcgcUP2LW_dSuYlN3Q","k":"8_k2JcL201h9i1-OwLjA5w"},{"kty":"oct","kid":"NvpK_jfWUc6Pk2EflWGImw","k":"rRU2ZSncSgmh2Hgf4Z67bQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ABP_Asmita_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ABP_Asmita_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="VTV Gujarati" tvg-name="VTV Gujarati" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VTV_Gujarati.png",VTV Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Yj3oaYTxWKizA3IIYw8teA","k":"ITJdrw7_XJZVe1WhoNRF3w"},{"kty":"oct","kid":"_SPNFthmXUun97JqImFIsQ","k":"8oXaAP1JqV1xtdKInzMrIg"},{"kty":"oct","kid":"TGt3yuP2V8qrpZtrQNEv-Q","k":"ZFmZiOf4tzl5kovAt2VLYg"},{"kty":"oct","kid":"zHcSZiEJV_6HztZHqIOwlQ","k":"5A9zI8X2_RNFGRg4OD7F8A"},{"kty":"oct","kid":"J6TCBmcPX52ObS69xuXiPA","k":"CERroLUbsudMpLTcDYhDfQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/VTV_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/VTV_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="GS TV" tvg-name="GS TV" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png",GS TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6HC050MUX7u4V1sjf0ky9g","k":"1YofH816knpCAIAAtC-m8A"},{"kty":"oct","kid":"nbyhmD5jUDq_3TPyGK2CtA","k":"hhJ_9R444e5A42x8ZxDRMw"},{"kty":"oct","kid":"YMTpVDz8WUCQuZ7vA-vVkQ","k":"uDbVEmaEP0LZEK0guIP6PQ"},{"kty":"oct","kid":"_ebVMbbWUTKEtVgQ237UiQ","k":"z9Ok0Tdx5hbw5iZ7DUTKYw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/GS_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/GS_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="DD Girnar" tvg-name="DD Girnar" group-title="Entertainment" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Girnar.png",DD Girnar
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lb7780JQWdCC501s5VvdHg","k":"DnfmT7KnhchCJ__V0uKbfg"},{"kty":"oct","kid":"xLl4xJiVWLmReGArD35GWQ","k":"bd8MxI5qUpSWm5D_peBsXA"},{"kty":"oct","kid":"u5laFiWYWZ6hyv4Hlu1gdQ","k":"cEe-h2ET3x08s4JaXcuLKg"},{"kty":"oct","kid":"0szbYhNaUW2oQkR8k9u-Og","k":"RIX3FTSUsU6i5-sqsVktWw"},{"kty":"oct","kid":"TjnOKNp0USCPiECFZTdvvg","k":"sSwbobj-2_-7YHE0yep-pQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Girnar_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Girnar_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Sandesh News" tvg-name="Sandesh News" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sandesh_News.png",Sandesh News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"V0uP2Rv-X7eaalK_aykJbw","k":"qULLj2TKkncC1bZzo20xTw"},{"kty":"oct","kid":"xPugz3frVSOAfEb_2G3BvQ","k":"EgfM0p0XnhYV2RzqlJVjdQ"},{"kty":"oct","kid":"OwYWYz91Vly8twyild94xg","k":"yK8K_F9X7ZNrTGW_bsG0iw"},{"kty":"oct","kid":"GE2M56CHXDiaQo9kORtIng","k":"PK3eAFI-rENhp0hrL9lWOQ"},{"kty":"oct","kid":"inkzl2msW5C1c5Zm-DaedQ","k":"gXf6Uz8s-8y6bCwP-uWLjA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sandesh_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sandesh_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Lakshya TV" tvg-name="Lakshya TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Lakshya_TV.png",Lakshya TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Lakshya_TV/Lakshya_TV.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/Lakshya_TV/Lakshya_TV.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Zee 24 Kalak" tvg-name="Zee 24 Kalak" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee24Kalak1.png",Zee 24 Kalak
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"7IQ22xGXUfKNLmbhzMlePw","k":"33VbqBBNELQFOUWqp7Wc2w"},{"kty":"oct","kid":"ixXbt9C6Wt-3GW9X3L-WvQ","k":"5avzzfoihAUymZnLaUS8hQ"},{"kty":"oct","kid":"055BxoyDWIKaThjC_qsxnQ","k":"aiZUvPGy2-SXewL-CAGqgg"},{"kty":"oct","kid":"_wR-IvqdVg25G9qQQd_y8g","k":"pkQomMGJG0CQNH6ZV0Tvrg"},{"kty":"oct","kid":"eadD5zKCWNeE4dAl1E3dBQ","k":"9tHKrxHZ0qY8jA4vdw8Prw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_24_Kalak_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_24_Kalak_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Mantavya News" tvg-name="Mantavya News" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png",Mantavya News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-2ruq8C6XjOez5eA9yAfYw","k":"RcJXJx2N45L_YCiRP4UrmA"},{"kty":"oct","kid":"8JFBI4EBVL636UnkP4_qNQ","k":"5DgWbtgdaEB_4UHxJTNADQ"},{"kty":"oct","kid":"bypW88PHXLK0_G3yKsg66g","k":"cRg6lzDKmis_SX1Jl0BNVA"},{"kty":"oct","kid":"GJQ1KgYWW_2rQsIxWVcDBQ","k":"UnbdrdqhMmN1qIi9Enf_uQ"},{"kty":"oct","kid":"PQss5waYVaGhleXM-YFZmA","k":"lp8j-WIa7tohOgU-RharOg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Mantavya_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Mantavya_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 1" tvg-name="Vande Gujarat 1" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat1_1.png",Vande Gujarat 1
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"PJyaSF_nXN-ujGt1sh25UQ","k":"-TzMLEuVhrJKooYPaNZkIA"},{"kty":"oct","kid":"81HOOqPwW2i8AMs0R43n0Q","k":"blJJx893jWd8saoMiChCPA"},{"kty":"oct","kid":"OPGxmEoBV2mb2bw8rw2rRw","k":"h9NARLIiWfR-8ziNeBvs1g"},{"kty":"oct","kid":"IkfMAuY1X2qswSU321h4fg","k":"p2GgnT8TL0PtOByBpUgCyg"},{"kty":"oct","kid":"ckEhda0CWI-zxYNGHPoJ-A","k":"Jyy8ZVVzYKXrkGLINYcaVA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_1_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_1_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 2" tvg-name="Vande Gujarat 2" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat2_1.png",Vande Gujarat 2
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"RDegzLv2UMKM_8mySYYr9g","k":"Fhz9Kc8fCT-RmE33SZDimQ"},{"kty":"oct","kid":"qSV5QaspVISUqJDvGnHJ3A","k":"fBhwMpcEUDfL1TQXXyZP3w"},{"kty":"oct","kid":"xGzfvaXbWCqUo0OKWGXbSQ","k":"moKthAvktchfGdsUTxJ-Ag"},{"kty":"oct","kid":"i4fejg_8XB2w4tY2CJsPGw","k":"_h92NCWU5XCPU_2kLW-56Q"},{"kty":"oct","kid":"2yBQFPUOXlSd7_WU8f_PGQ","k":"v6dChbj3sbDwSS3H86k-MQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_2_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_2_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 4" tvg-name="Vande Gujarat 4" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat4_1.png",Vande Gujarat 4
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Nfv79zv6UFSuRgO9wxPkxw","k":"Py8sP0p1YG2fzlxpVN_2wA"},{"kty":"oct","kid":"G-Tu392qU8SbiXXjAIpAgg","k":"JONhU-HxUXC1044YDYimRg"},{"kty":"oct","kid":"eLpGYHLeXFqq6SKHxSjRFw","k":"_OGYfrwO9AZUfnjCWi1vaQ"},{"kty":"oct","kid":"j_XKBLA9Xb6HhsySHIKmnQ","k":"wU8HxYlnGlJE1zrhN6qc-g"},{"kty":"oct","kid":"L9sb1Ko3W3OG0xF298608A","k":"1GOJgOud96u-DEadpq3aPg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_4_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_4_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 3" tvg-name="Vande Gujarat 3" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat3_1.png",Vande Gujarat 3
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"chJS69xeX6eIGfdXZ4uKgQ","k":"Gyhy6GY7xskfDLzTo7ET9g"},{"kty":"oct","kid":"dhgjN7DAUvOJtYL2Aldr1w","k":"f5EGubfa9h9WPxCh4U98WA"},{"kty":"oct","kid":"k-1TSSibXROm8caaokeLKw","k":"VU2ziK-4zsuiwC7D8PRMxA"},{"kty":"oct","kid":"Kqvmo3KBVRKCfu9CmuMjqA","k":"Rtr8VHO8s8Fs6LUBPt72oA"},{"kty":"oct","kid":"LaHDvUOHVtCeo5zAhLHE1w","k":"H9rfzUPhqPvuvMye1iCQKQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_3_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_3_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 5" tvg-name="Vande Gujarat 5" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat5_1.png",Vande Gujarat 5
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"TsHe8lLtW9CLbRw27HU8Dw","k":"nIPaubNZ_UPRI7yLVIQ8TQ"},{"kty":"oct","kid":"wJbnygSeWjmcglqybJcKow","k":"hvCOEJ63aYRx_bErm4eNyg"},{"kty":"oct","kid":"Q_cvza1-X6GwoOvndAgfHA","k":"W0aDLQV95S8AlzWD-mPFNg"},{"kty":"oct","kid":"4SuNF87YVhW3gbuqKyvdTQ","k":"CCzpa93sAq3-KN-ysR2Sdg"},{"kty":"oct","kid":"G74WS4FEWfCrBF2ZRDUUHA","k":"50BO_3xDG5Nn9DfvN9t6cg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_5_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_5_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 6" tvg-name="Vande Gujarat 6" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat6_1.png",Vande Gujarat 6
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"jJjhgnwGVC6W8lChLo_IQg","k":"i0AMbvB_zc80lHhvr3toxw"},{"kty":"oct","kid":"eqW_tNF5WoODgXcVJcAPdA","k":"lrvvlLkDb2ZDqjqHc8e0dw"},{"kty":"oct","kid":"NJE9UxsiX169we1sgVkD5A","k":"eLMYnUngT5zYrHbrXYjcPA"},{"kty":"oct","kid":"XV0gYlAnVQ-4dGTrgtNrcA","k":"6RijUXF5vYlelrvVJHANuA"},{"kty":"oct","kid":"EjkURaG1UqySDXW73kZDZQ","k":"qZ-Xw3ZGk-L5WplE2TkLCQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_6_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_6_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 7" tvg-name="Vande Gujarat 7" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat7_1.png",Vande Gujarat 7
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"cobZLwbjWWCArGzRgtA3WQ","k":"67oSUHE8E5DXIsPVZvNjEg"},{"kty":"oct","kid":"rGcTBwP1UeyZPiMkx0DYmw","k":"sempzAyYjtMsz0YRNsLQDg"},{"kty":"oct","kid":"xJZY6ZiUVjeQNttQEygJmQ","k":"-ofbJnChBjFhHNZlGSIzCA"},{"kty":"oct","kid":"SgL7x2q4URyjX8CuLPrd2Q","k":"MiBUFRq1kFTGKmkhgdXd3A"},{"kty":"oct","kid":"AVJ5V_jpV-evHY18HdA-1g","k":"Cjvwq-rGhOmOoSAq1w01wQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_7_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_7_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 8" tvg-name="Vande Gujarat 8" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat8_1.png",Vande Gujarat 8
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Hd1jWkAJXpWjU8ACS5nueA","k":"6x8z9-P_MhDuos-qc6KPVA"},{"kty":"oct","kid":"-xA1geQYXsmML6eQA8yiJw","k":"DTDq1HAqFp_OvPEop_qK_w"},{"kty":"oct","kid":"D8gXJI1oX4OUryj0U1-0Mg","k":"Xr-oqtOqOiQLwBySu4GR2A"},{"kty":"oct","kid":"oyghurtdWfeBLyajC9zJRg","k":"CBoVYtcgw6nF7fAjEQaZxw"},{"kty":"oct","kid":"tbw8p8lvUVqheXykbIEXVA","k":"hyy2TxLK-_Z6cMVNrrFT-A"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_8_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_8_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 9" tvg-name="Vande Gujarat 9" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat9_1.png",Vande Gujarat 9
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"h1MWbaKeVPuSl_aBIiujHg","k":"wdyRIJL_MuDwEh7SVk1ozw"},{"kty":"oct","kid":"ScGxLpCSXk-SypIcfn7RNQ","k":"Gnxj5pezmw-68J7gMwkkLQ"},{"kty":"oct","kid":"3bF8uA6bWGWoLbaJ_jvh3w","k":"jCLBBWpnvWGadhmGcy4New"},{"kty":"oct","kid":"ZNroZSrvWvO3Zo21NNbkOA","k":"1fkDjFYuBpdOsL-Oq9zblA"},{"kty":"oct","kid":"MDS9HVBaVQuGeLyIuXi6aw","k":"AUu7j6uQykJI3gs8PDXXwA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_9_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_9_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 10" tvg-name="Vande Gujarat 10" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat10_1.png",Vande Gujarat 10
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"X8vKT4PnWIyaZLFyNLY44g","k":"WLiKlwnlUFRsYn6fnHe7Cg"},{"kty":"oct","kid":"Czn8EEPSUnyTpKFNISrIag","k":"kzDfjqu9cWbdFIkZR5WZLA"},{"kty":"oct","kid":"kEDs0LpVWIOFo5DHf1H-5g","k":"SoujyR7GyRdLt26sOvOAQw"},{"kty":"oct","kid":"tCmusYrSX3iL5dLfSIiccQ","k":"ua9W-vGGx2AV99ceMf607w"},{"kty":"oct","kid":"DsAsQhkWUq6lRc4tA61EWQ","k":"UhII4J--Awwt_7CibfmgZg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_10_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_10_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 11" tvg-name="Vande Gujarat 11" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat11_1.png",Vande Gujarat 11
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lONiMGU5V3yxmF8T2JgP_A","k":"usTImA_TNmPoFRFtSKjwWw"},{"kty":"oct","kid":"Jq0D62zeUsmu8cTkXl-Bpw","k":"iHeMLaYRICqnSA8Xd_uWqw"},{"kty":"oct","kid":"D9m2ymJnUNGrHLDC65tm1Q","k":"SEpuv1xC4ad8dBBr3kiLNQ"},{"kty":"oct","kid":"1LCIllKqUxS5QxTgyBpywg","k":"c7kMhN-voqXfVLSME5UzqQ"},{"kty":"oct","kid":"ASiMrg5-WmiAh_vFyS4N2A","k":"Y5k5e99MLZUom3vR5M1wBA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_11_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_11_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 12" tvg-name="Vande Gujarat 12" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat12_1.png",Vande Gujarat 12
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"s_fiUYlUXuKcb42wZGqZ9A","k":"Wu6IS5GxrMjTyQMBrg_7-g"},{"kty":"oct","kid":"0zxjn7iVXRq8qc_R9H0jeA","k":"GhEBbLyz1GLNrcoCk19SbA"},{"kty":"oct","kid":"CoXlwb-FUo6SU2NSfoq8ow","k":"-uJ90xV674cw-6Uz164ptg"},{"kty":"oct","kid":"NMnlnZvoWmWvozaw1XVMaA","k":"R82eBBFvttw_suWvwwJzqw"},{"kty":"oct","kid":"f8O2asElVgatYC5sa55cJg","k":"hyS2PxNjRnkT6EPItrXiAg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_12_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_12_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 13" tvg-name="Vande Gujarat 13" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat13_1.png",Vande Gujarat 13
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ab2l865dV8STUhDJH5ixJQ","k":"z9JExC4QRmx9tWAqMmK5og"},{"kty":"oct","kid":"cRZRhedXUwKtV1k6N-h1oA","k":"KFrJzMCi7Qhl6-YihDQpdQ"},{"kty":"oct","kid":"Tuoym9WHWgKswWSVawwF7A","k":"BcetGYHnhdX4vazD7aecBA"},{"kty":"oct","kid":"ny6qLFxyXgGqCWY-7Ve8ig","k":"8kVxgIhgWth5nqO_fXb1vg"},{"kty":"oct","kid":"6S4PKz2xVaG06Tx4JCIUIw","k":"k60bkSvhOR6Tj_lQ7gtB4A"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_13_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_13_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 14" tvg-name="Vande Gujarat 14" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat14_1.png",Vande Gujarat 14
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"aO559VZ_Wt2KFDdVqppxiw","k":"8eUg8l2lN2j_OBkkwIeYOQ"},{"kty":"oct","kid":"mT5lafyHX7qn_P_FEUT8bA","k":"jJzqhKvy-PWNZa-4tIDJOQ"},{"kty":"oct","kid":"REGn783YX9SYH3oeNrxLRA","k":"RyT14myLZ-SN0BSeOeWO0w"},{"kty":"oct","kid":"-qlPqfG0UEuCi7DuF06UAA","k":"QUJSQKcHGmBrrFaJRlRjVw"},{"kty":"oct","kid":"Ny9bcUCxWyWO0o8vVENGdA","k":"F_bbMkL8AQ5EjT0QB_S-GQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_14_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_14_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 15" tvg-name="Vande Gujarat 15" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat15_1.png",Vande Gujarat 15
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GFlYcCqtU-ij2GhHAHtbgQ","k":"M5fWs_1CTBVw_uvz06SjQg"},{"kty":"oct","kid":"_B6SmcImWTuff9_PMtoU1w","k":"Lrb7y_lZ7zkTxVhOSTeNAA"},{"kty":"oct","kid":"z6MXKSNFXxmotB9O6b3dKg","k":"AqQir55GTMedT0KYSv8anQ"},{"kty":"oct","kid":"97vzRA6EXUm0TvzQOO4sNA","k":"U4zllFh77UAsmVeFwjG2OQ"},{"kty":"oct","kid":"FUUmbdA0UlKZouAvLnLK-Q","k":"B_pnnjef7j-dOfsQjztIFA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_15_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_15_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Vande Gujarat 16" tvg-name="Vande Gujarat 16" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VandeGujarat16_1.png",Vande Gujarat 16
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AcrxxLJsVNikNYo2ZcjX8w","k":"jDkduYoYS39dwDPBAmda3g"},{"kty":"oct","kid":"69fHvfOSUMOecFwNm2mRCA","k":"YMdpgE6A0kxfkOJYJVbXnQ"},{"kty":"oct","kid":"cDgGfVI3VbOJO9yzgyo6LA","k":"xU_TLLAbXjCBaZVWveGBiw"},{"kty":"oct","kid":"YcuWvGfqVXWQyGBXzWBA_w","k":"GhSy346f5wDDGG7MLZA7wQ"},{"kty":"oct","kid":"8NYPsn9-VsG78YQKAHuZAw","k":"5D8Nns9oAtY3TCjB9rJ9mA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_16_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Vande_Gujarat_16_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Kartavya TV" tvg-name="Kartavya TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kartavya_Tv.png",Kartavya TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Kartavya_Tv/Kartavya_Tv.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/Kartavya_Tv/Kartavya_Tv.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Valam TV" tvg-name="Valam TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Valambhakti.png",Valam TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"E0qH6E4fUDK7muVLSX5dng","k":"l7HM_pIEiNnFrxoig_w_aw"},{"kty":"oct","kid":"2noHPJkKVTKrtFYo5ATp2w","k":"Tee1hSeUyU37pTPRz5VXSQ"},{"kty":"oct","kid":"jRW9IR22XPW-OYFV0NCGrA","k":"f6pyq8Sad7tW50jLuCh5GA"},{"kty":"oct","kid":"3BV-df8RVViaSHqigXJ7BA","k":"yKWWHAOoSpYSGQ2YT7z8-g"},{"kty":"oct","kid":"VBlobrbTXs6HfLaxEwlWCQ","k":"WZHLrQddc0obQrCIOiAuOQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Valam_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Valam_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Digishala" tvg-name="Digishala" group-title="Educational" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Digishala.png",Digishala
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"l2x2yjMsXd21ZGo5YxmT9A","k":"_BWuX1zCbYiGKGNlKMK4XQ"},{"kty":"oct","kid":"_Ve7wlZoWDm004IU3JZbrg","k":"xGsaMmWhgPfj9ywmH4blnw"},{"kty":"oct","kid":"qkazKqiCUOG2WGHefetDOw","k":"KjYDTf2odLruV2KENEs9gA"},{"kty":"oct","kid":"WKq9Mn29UDurp53yUVu5rg","k":"c2NPK8yGksIe_3-SV_lKhA"},{"kty":"oct","kid":"YkFd08QJVZ-3RZJP5-iiWA","k":"dRtZ8E63r1KSkFGpwcmtTg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Digishala_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Digishala_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Aastha Gujarati" tvg-name="Aastha Gujarati" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png",Aastha Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"e2X4SSFEUYWyIyqf0S2iBA","k":"lXHoNH4BTSU84gR9dvqUdg"},{"kty":"oct","kid":"T9es5if6UdGeocszjGYUsQ","k":"HFvNzl6p8iLYqDXyE2a5TA"},{"kty":"oct","kid":"RtzZXNOAVr-Ow18HqC_DHg","k":"lMgO9knbSJQDWcXBy9wPhA"},{"kty":"oct","kid":"P5IJRdCaV96QZKmDFSyo8w","k":"t2hSmrb7uL-9HTQA6esmYw"},{"kty":"oct","kid":"HsZEEd7gU6KMYDksHh-fog","k":"i9IrbVqIOiQMLzyE059cuw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aastha_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Aastha_Tamil_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Shiksha TV" tvg-name="Shiksha TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/shikshatvhd.png",Shiksha TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="India News Gujarat" tvg-name="India News Gujarat" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png",India News Gujarat
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"d2ZC_6TvXHm2Bwswr5dRrQ","k":"F69NctZoKcunrCNtAISlDA"},{"kty":"oct","kid":"PDLxRQdDWfabvHe_pNKl2Q","k":"ynSMqK3JQW_PYSCFHREjww"},{"kty":"oct","kid":"lCF4b7YpXOOzV5qTlsJFpQ","k":"NNZePE790tROtW3GvTA59g"},{"kty":"oct","kid":"jZe_UwhrXyyQ_EkiCx36Rg","k":"EH-aYRVX81lQ7xxvwuRiSQ"},{"kty":"oct","kid":"XuGCAYrFXq2zw0bugeqxLw","k":"_drnGq6la4fsy9JcKfkmmg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/India_News_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/India_News_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Dada Bhagwan Foundation Gujarati" tvg-name="Dada Bhagwan Foundation Gujarati" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Dada_Bhagwan_Foundation_Gujarati.png",Dada Bhagwan Foundation Gujarati
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Dada_Bhagwan_Foundation_Gujarati/Dada_Bhagwan_Foundation_Gujarati.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/Dada_Bhagwan_Foundation_Gujarati/Dada_Bhagwan_Foundation_Gujarati.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Gujarat 1st 24x7" tvg-name="Gujarat 1st 24x7" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png",Gujarat 1st 24x7
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"LU_vjEDFU76LfO0Fj6ljcQ","k":"1Bc174oAadeqDQGqqL6MSA"},{"kty":"oct","kid":"8BA0VycxUvORGWAUNGQZJg","k":"CezThipqyRQgXgjeCgNqOw"},{"kty":"oct","kid":"4YDP3zj3WMKAAuUe0cbYDg","k":"Ufi0mHV-BG8csNZBnYRPOQ"},{"kty":"oct","kid":"biwdCsLyXEeU9YhsBPKMKw","k":"Gzch92-GGjA6a5suoQ_EXQ"},{"kty":"oct","kid":"9PNdyXN3XKS7pMfVTqBmhg","k":"oG6Wp6pT9flT-0QtsrM0sQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gujarat_First_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gujarat_First_24x7_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Sadvidya TV" tvg-name="Sadvidya TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sadvidya.png",Sadvidya TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/sadvidya/HLSPartner/index.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/sadvidya/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Sadhna Gold" tvg-name="Sadhna Gold" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_Gold.png",Sadhna Gold
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BMvhNFb1WhyeGf9vA6Wo6g","k":"6ASmXJgEJzl5vKWW4khP6Q"},{"kty":"oct","kid":"Ywcx9jIEVfK9Qcdouv4wZQ","k":"hW_csYYWhNBRKbrPvdqcaw"},{"kty":"oct","kid":"xTTcFF6SVCCDhFLAdhKyDw","k":"6Nx0WDo7rNrtFLJ7CNQdlQ"},{"kty":"oct","kid":"EWjzcVz0UkCZTbhvrZ5axA","k":"QRaGka_8oKoMy5UFkeShBw"},{"kty":"oct","kid":"FA9kquE4Wx6YkwvXlOilEg","k":"hmb0Ybuvwtm9My__QsQZDQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sadhna_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sadhna_Gold_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Kalyan TV" tvg-name="Kalyan TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kalyan_TV.png",Kalyan TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Kalyan_TV/Kalyan_TV.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/Kalyan_TV/Kalyan_TV.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="News Capital Gujarat" tvg-name="News Capital Gujarat" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png",News Capital Gujarat
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"QJQbku4cWZquzc1TVC2BaA","k":"5VjmsBWjyv_g5QYuXiJ-uw"},{"kty":"oct","kid":"IXQcAPlhXQSZWGlYcLU6sA","k":"4k4z8qOVBr-yRdFnjD-hDA"},{"kty":"oct","kid":"bScO-h1cUaSx0iu2GS6IWw","k":"e_lqUiWuUiYA2-Pa-LERUQ"},{"kty":"oct","kid":"lVKVsFV0UB-hfsBY5rDsTA","k":"pukya5YlPEcAiXkhQ1WAJg"},{"kty":"oct","kid":"9tiOyIn0XAmq4DmhZYgjDg","k":"-M70xHppsbWT-J8L2OCWHw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapital_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapital_Gujarat_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Garvi Gujarat Gujarati" tvg-name="Garvi Gujarat Gujarati" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Garvi_Gujarat_Gujarati.png",Garvi Gujarat Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"u6yjt4QCUz-1OzsgGsGFHQ","k":"RYpOvOqLjEgbDTAkFx1cFQ"},{"kty":"oct","kid":"Hb8B7nz4XGa6Ms9B6Q4U8A","k":"TUxdP9QCVvokT-5yu_dHeQ"},{"kty":"oct","kid":"AIsPzW1VW2-FdatjSQOqEg","k":"KC-XHpMLt-Pa9Jq-5_ox8g"},{"kty":"oct","kid":"mwCpv_51WoSmqG74KulfDg","k":"ygQxMNZsg-hTS3RPZnB_ig"},{"kty":"oct","kid":"Xp7iiifQXDmd9wdxx-otrg","k":"YeHRnuuJpgLIIAk0J2IpeA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Garvi_Gujarat_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Garvi_Gujarat_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Taaza Samachar on JioNews" tvg-name="Taaza Samachar on JioNews" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_Samachar_JioNews.png",Taaza Samachar on JioNews
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/Taaza_Samachar_JioNews/Taaza_Samachar_JioNews.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/Taaza_Samachar_JioNews/Taaza_Samachar_JioNews.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Gujarat Wild TV" tvg-name="Gujarat Wild TV" group-title="Infotainment" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_Wild_TV.png",Gujarat Wild TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"G3rMC0AKV-yRcj5gPqxLDQ","k":"LnDbolsdjojcNs2kyX1meQ"},{"kty":"oct","kid":"Yp4p5ZB9Uj6L0csqBIAZiQ","k":"Zp5cq9uI_lk-BfQvsEBfiQ"},{"kty":"oct","kid":"AokXVU1eUpmQZSXxyu8xFw","k":"FCBG2SxrjJKEwvXrimfiFA"},{"kty":"oct","kid":"2I4SDlwIUMaFPxDvOKDlpA","k":"Vg4JWD_7Pgyf8SxwZSd_uw"},{"kty":"oct","kid":"KdST99X6Vh-yRLnto1vC1w","k":"3rizc1WHV_4Z6dgVeMT_yQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gujarat_Wild_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Gujarat_Wild_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="TV13 Gujarati" tvg-name="TV13 Gujarati" group-title="News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV13_Gujarati.png",TV13 Gujarati
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"F75OoqRsW9SMIx4Eq5XNsg","k":"xq98Wv4HeL9Q-n3p1KqXlQ"},{"kty":"oct","kid":"D_grNxsDVt2d8A6RIVNOQA","k":"ZvPPynaXyMCYAzQeofOH1g"},{"kty":"oct","kid":"N-4vCwDsVgKAaFznP7aYAg","k":"jVpxnZhcsJ0EXT5axv0r-g"},{"kty":"oct","kid":"-kyriS95X3upMPBfHirSvg","k":"wmguWiNhcUAywvV2jLG2hQ"},{"kty":"oct","kid":"5VnqB9_7WCuBGnjEt9DWTw","k":"nvl3TuL3IfG8yJZSqhu22Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV13_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/TV13_Gujarati_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Shree Sanatan TV" tvg-name="Shree Sanatan TV" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ShreeSanatan_TV.png",Shree Sanatan TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"n8KTcUKfU3q3guqoAlfIcA","k":"eP6FoeK8ej7ZdNCvxB8RaQ"},{"kty":"oct","kid":"UKhcUNoeX7exL4a2VI8kYQ","k":"L4fU3Z0J3bVByXtDH_jXHQ"},{"kty":"oct","kid":"RTcCz7vqVLyAGwTNV0WJUg","k":"eZ6XhNDq7RgPVJf10DCFhg"},{"kty":"oct","kid":"5qCef8oCUfWMXG0wNsiaNw","k":"S0882lE4l1SGJdkyR4GbGQ"},{"kty":"oct","kid":"Yc6O1imjUky0_SuzJWUnpw","k":"El_dhEkK7iSmfj8kRoSR1Q"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ShreeSanatan_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ShreeSanatan_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="Valam TV Dayro" tvg-name="Valam TV Dayro" group-title="Devotional" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ValamTVDayro.png",Valam TV Dayro
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"hhrlHvEhW9y69AQg15odyA","k":"jD_XsrVRg6MS42atFzGC-A"},{"kty":"oct","kid":"A02FnXkQVo2JuNhmFwq0Sg","k":"gwHFFTfj-iynf-qLWycBpg"},{"kty":"oct","kid":"G_YrXK8BW_au3O8z7Akeqw","k":"7sKgCGe6eyGb30r0LM0f_A"},{"kty":"oct","kid":"GLyB7tAfXIOdcT7gpqI-nw","k":"_mDjaSVHbI3GhQ5Bhp6D0w"},{"kty":"oct","kid":"1ITGbjYGVC2NvplgR8Cs4Q","k":"kF-y63ABY2re6nxmauC5Zg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ValamTVDayro_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ValamTVDayro_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="News Capital Market" tvg-name="News Capital Market" group-title="Business News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",News Capital Market
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DUjEZUgYV1yKwmaxBP6_tQ","k":"tV5gVOZq5ENAKRKpQ2nSag"},{"kty":"oct","kid":"TKqiZyQGWEmqJh8QqKcj4Q","k":"gi0m1q67Y0GZODu65Vtq0g"},{"kty":"oct","kid":"CdgZPCk_VWWJU7yBCiIPcg","k":"-VTvNIdKIhcmIxNrixvG9w"},{"kty":"oct","kid":"o8Tnt33KVgGM7xAFJ7yfag","k":"MWQgWt03t37qAbpI1dbMAQ"},{"kty":"oct","kid":"jq3kb1cVUeKXdbI69zy96g","k":"j3Vy_oc8kwD0cmAaF_x0Ug"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
 
 #EXTINF:-1 tvg-id="JOJO TV" tvg-name="JOJO TV" group-title="Entertainment" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/jojotv.png",JOJO TV
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/jojotv/HLSPartner/index.m3u8?__hdnea__=st=1798236263~exp=1798257863~acl=/*~hmac=fb8942e74023951f4d19fde08ce1a3783a0ca4775d1f6db9d5d8de635f349564
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/jojotv/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
