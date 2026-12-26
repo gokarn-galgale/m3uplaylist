@@ -1,13 +1,13 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Saturday, 26 December 2026 at 08:20:15 am
+#DATE: Saturday, 26 December 2026 at 05:19:32 pm
 #EXTINF:-1 tvg-id="TV5 Voyage" tvg-name="TV5 Voyage" group-title="Lifestyle" tvg-language="French" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tvfvo.png",TV5 Voyage
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfvo/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfvo/HLSPartner/index.m3u8?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="TV5 Info" tvg-name="TV5 Info" group-title="News" tvg-language="French" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tvfm.png",TV5 Info
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfm/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tvfm/HLSPartner/index.m3u8?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="TV5 Chefs" tvg-name="TV5 Chefs" group-title="Lifestyle" tvg-language="French" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tv5ch.png",TV5 Chefs
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/tv5ch/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/tv5ch/HLSPartner/index.m3u8?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca

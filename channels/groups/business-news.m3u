@@ -1,75 +1,73 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Saturday, 26 December 2026 at 08:20:15 am
-#EXTINF:-1 tvg-id="Zee Business" tvg-name="Zee Business" group-title="Business News" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeBusiness1.png",Zee Business
+#DATE: Saturday, 26 December 2026 at 05:19:32 pm
+#EXTINF:-1 tvg-id="Zee Business" tvg-name="Zee Business" group-title="Business News" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/84/17/301348_1789985478920_l_medium.jpg",Zee Business
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_YHV_jv4WrWPTKEsJSE8cQ","k":"HTJC24rm7o7tBMHsqikgrQ"},{"kty":"oct","kid":"Pb7ZHypgXVqEmwWFCoMX6w","k":"ZapIhY_lm3Ziqp49kdDwBg"},{"kty":"oct","kid":"5F4VQsYPVB-8UqOqqwNHCA","k":"Mh4K6PJxQ7x0U0Nm_FPPlw"},{"kty":"oct","kid":"9c3zkB3hUXyt2yYIcWtQxQ","k":"eNe_wzMeqHzNeF3KPLsrZQ"},{"kty":"oct","kid":"PKBq260nVvqerLr_Ghyl4A","k":"r9xUIOH6F5QAsxxjrttRIg"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Zee_Business_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#KODIPROP:inputstream.adaptive.license_key=5712a5aee9de5b939414c5151a519157:632031b72b36b6acb64361d6ff2bd9ea,3386eb5f19f55ee199efdf9e87a2b646:fcc70a159df241840cb4677390da80ec,cff0b83d57d85a2bb902fd4019a3d65a:da093c098733b96d9026ff6235292b69,2b16c79a28ca5cc59cc3232bb6a8eb50:99b2c98d8ce273f968bc39317f03b47a,cdad55e1f5ee5c05ae707639236227a3:1c7b70aec63b946f5eabebeb382eea0a
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Zee_Business_BTS/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=03fe5c86a3aa69e6b26be4ab593c26e739d2363256c13ed0018815d3fc69a66e|cookie=__hdnea__=st=1798283963~exp=1798305563~acl=/bpk-tv/Zee_Business_BTS/WDVLive/*~hmac=03fe5c86a3aa69e6b26be4ab593c26e739d2363256c13ed0018815d3fc69a66e&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="CNBC TV18 Prime" tvg-name="CNBC TV18 Prime" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime1.png",CNBC TV18 Prime
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4zyLVTq-UL6eezU2-bv9Qw","k":"TN7duTpJGu60IhGaiyY-kA"},{"kty":"oct","kid":"dUzz5AIaXimXxfzfa8iYvw","k":"gKavvTie0mlCJ2RCnfQb9Q"},{"kty":"oct","kid":"MuvyEuegUeGwKj22scVELA","k":"1cFme0BUWCaInID93wMx9Q"},{"kty":"oct","kid":"ORJnx6LKX2u7JvzOI97gsA","k":"QOH_Ejj1oNizfExQoFeZjQ"},{"kty":"oct","kid":"Smaen_4dWTuDdkgxhlNcBg","k":"veBTQOhf_xVGifeG0RdsJA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18Prime_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18Prime_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="CNBC Awaaz" tvg-name="CNBC Awaaz" group-title="Business News" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz1.png",CNBC Awaaz
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2f0SfLsTW6uyhCnackK4Hw","k":"HNm5ZyFyK5BKGWb3SyqiSA"},{"kty":"oct","kid":"VD4TXWI9WeuIyngHyrf8gA","k":"ovnUDVGukQkXU1FHAwBu7g"},{"kty":"oct","kid":"dFNuSgpOUySbh26QVK_2NQ","k":"qeEcGeIC0e9DiqLSlSe6KA"},{"kty":"oct","kid":"KVPPWPKUXpWSTE2aTDsBMg","k":"B-NktvevDz9uteWvkx3rBw"},{"kty":"oct","kid":"y3NXEzUBWuqaZjfL8y2iFg","k":"3tn4aowLn_3VTNRPWORFwQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCAwaaz_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCAwaaz_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="ET Now" tvg-name="ET Now" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ET_Now.png",ET Now
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"gTehBpAwU0qf5ar2jcByMA","k":"T0kuY5-0hKGaaGNgydehZw"},{"kty":"oct","kid":"y0HJ0MErVC2EsH3pKZRfHw","k":"8eBsiIftp0MO5_QZ34mpvA"},{"kty":"oct","kid":"-L7k56K0XS6niO-0UQpuxw","k":"PX_7JGqob1c2Ye2oZo3FBg"},{"kty":"oct","kid":"bD0QwpKsXWe89dn9PzNZuw","k":"1lsxZht4-3M5yA7d0BEFhA"},{"kty":"oct","kid":"_p-XDZ3OWi2cL82azBh0xQ","k":"YBsHy1u4t2KyM7e8vcpuew"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ET_Now_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ET_Now_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="NDTV Profit" tvg-name="NDTV Profit" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NDTV_Profit.png",NDTV Profit
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HNBhItzZWYmMhRwg079EOQ","k":"_D-H1NWvYXCfkxnv9VZbjw"},{"kty":"oct","kid":"A70K7KAjWpuNKPJ0JEHslg","k":"nY2Qh7FJwfFjsxwKWRB-JQ"},{"kty":"oct","kid":"O021jzdfXk2PmRNarnptXw","k":"N-2N3sjqcfcgWveJBhER8w"},{"kty":"oct","kid":"ls_kUgyWUGWNzIbxN9jbsw","k":"hfMlGlpMjjA1YdQ1kAo6PQ"},{"kty":"oct","kid":"Kz8szATQWvauBf63WlEa7Q","k":"42950gfn4cqIvaXDIVAIoQ"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NDTV_Profit_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NDTV_Profit_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="CNBC TV18" tvg-name="CNBC TV18" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV181.png",CNBC TV18
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"o8LzvLOSUFGGyaQMR8Lg0g","k":"UFWBq23w7BihXEj9i0vphg"},{"kty":"oct","kid":"bjjJhNIqVWSj4KCn8GGAhg","k":"4KBC1EuDE3mWFdooN-dkhg"},{"kty":"oct","kid":"iNnrMgIcVaOrSEosqE1rYQ","k":"tkkMWajH6LodV0MIomsF2Q"},{"kty":"oct","kid":"UUDmbhHGX3-T-W2bAhZ_Yw","k":"PLYlhP7BfUvfeOPZBlHXCQ"},{"kty":"oct","kid":"Qens-_1ZVSGc9vm9kKhzww","k":"vGTVM3NArMs5mOBajPOyHw"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="CNBC Bajar" tvg-name="CNBC Bajar" group-title="Business News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar1.png",CNBC Bajar
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GRnAXnC1V2-VeksSSw8l-A","k":"c71tRZWPYWKh9JU7htph3g"},{"kty":"oct","kid":"FJWJ_H_QUoOcCNoPlEW04Q","k":"KZ6D7hLKkA_13ZWCj1EghA"},{"kty":"oct","kid":"5l89Og4OW7KJxW4Q97udug","k":"4fx6Do9nG-oA3pKR-xsr8A"},{"kty":"oct","kid":"oniwA6bjVaSKxk7lKue-EQ","k":"9lOINpHcn9c3HjRypZ_isw"},{"kty":"oct","kid":"sSidVQGgXxSVufRnqoU8NA","k":"4Q_DM37lleTu2okjQwwxWA"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCBajar_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCBajar_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="ET Now Swadesh" tvg-name="ET Now Swadesh" group-title="Business News" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ET_Now_Swadesh.png",ET Now Swadesh
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0r2Uzw8MXZ-WqB1nrpuG6g","k":"97vulDWxX3xddczXQ8SsUg"},{"kty":"oct","kid":"wEy4-7ZXUOueIHrFaqp9PA","k":"cxdNwgtWrxjt_SrvghT6aA"},{"kty":"oct","kid":"2_rCcpiIWmONiUSuzLcJyA","k":"jxgDXziwaQj4nlrEDOj_cg"},{"kty":"oct","kid":"QqvcTFaWUXiVrXzrmuCPyg","k":"3Z4m-IkabMa8YCSNKH756w"},{"kty":"oct","kid":"9ojC_j75XqCmVFhT-bCVKw","k":"RkhuKjs7BTahBxFjuqjwBg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ET_Now_Swadesh_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/ET_Now_Swadesh_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="Yahoo Finance" tvg-name="Yahoo Finance" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png",Yahoo Finance
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="News Capital Market" tvg-name="News Capital Market" group-title="Business News" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",News Capital Market
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DUjEZUgYV1yKwmaxBP6_tQ","k":"tV5gVOZq5ENAKRKpQ2nSag"},{"kty":"oct","kid":"TKqiZyQGWEmqJh8QqKcj4Q","k":"gi0m1q67Y0GZODu65Vtq0g"},{"kty":"oct","kid":"CdgZPCk_VWWJU7yBCiIPcg","k":"-VTvNIdKIhcmIxNrixvG9w"},{"kty":"oct","kid":"o8Tnt33KVgGM7xAFJ7yfag","k":"MWQgWt03t37qAbpI1dbMAQ"},{"kty":"oct","kid":"jq3kb1cVUeKXdbI69zy96g","k":"j3Vy_oc8kwD0cmAaF_x0Ug"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca
 
 #EXTINF:-1 tvg-id="R Business" tvg-name="R Business" group-title="Business News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/RBusiness.png",R Business
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"q5LiotneXoC8e6DkGyCWFg","k":"g486bHMR-SohP0KHQ2aC0w"},{"kty":"oct","kid":"TTc2wA0_UVKjtc27wXrvig","k":"Jc-wA7hkCs82x5SrH8yMXA"},{"kty":"oct","kid":"fZ13784jXnWmHl7Vvd8U3Q","k":"oIMEPyUwlgAuivjq061I1Q"},{"kty":"oct","kid":"GCek6Fr_Xki_uoAx_LT0tA","k":"1kuHUtpjwcVKycJY3NEJPA"},{"kty":"oct","kid":"sXMMO7TfXFy4bNsLiGg1-Q","k":"cp5lu9nsImBSCEq82sooqg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/RBusiness_MOB/WDVLive/index.mpd?__hdnea__=st=1798253363~exp=1798274963~acl=/*~hmac=c10e95690711658159e199694e287f9b038f87f60753bc59f44ce35ed518e360
+#EXTHTTP:{"cookie":"__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/RBusiness_MOB/WDVLive/index.mpd?__hdnea__=st=1798283963~exp=1798305563~acl=/*~hmac=a3b522a9bee03ddaec9ec97824fe99165decc479361224d5bee0b73a95dec7ca

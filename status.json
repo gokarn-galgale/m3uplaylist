@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T05:48:27Z",
+  "updated_at": "2026-12-26T12:58:18Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Saturday, 26 December 2026 at 08:20:15 am",
+      "upstream_date": "Saturday, 26 December 2026 at 05:19:32 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 4.51
+      "latency_s": 5.11
     },
     {
       "name": "jiotvplus2",
@@ -22,28 +22,27 @@
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Saturday, 26 December 2026 at 08:35:05 am",
+      "upstream_date": "Saturday, 26 December 2026 at 05:19:27 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 12.11
+      "latency_s": 10.8
     },
     {
       "name": "jiotvplus4",
       "file": "jiotvplus4.m3u",
       "channels": 52,
-      "upstream_date": "Friday, 25 December 2026 at 04:49:27 pm",
+      "upstream_date": "Saturday, 26 December 2026 at 03:14:10 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 6.93
+      "latency_s": 13.93
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
       "upstream_date": "Saturday, 26 December 2026 at 05:30:41 am",
-      "ok": true,
-      "route": "proxy",
-      "latency_s": 9.83
+      "ok": false,
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
     }
   ],
   "totals": {
@@ -57,8 +56,8 @@
     "with_expiry": 1262,
     "active": 1262,
     "expired": 0,
-    "earliest_expiry": "2026-12-26T08:19:23Z",
-    "latest_expiry": "2026-12-26T22:44:24Z"
+    "earliest_expiry": "2026-12-26T17:19:23Z",
+    "latest_expiry": "2026-12-27T08:44:24Z"
   },
   "stream_types": {
     "mpd": 1065,
@@ -70,9 +69,9 @@
   },
   "groups": {
     "News": 322,
-    "Entertainment": 235,
+    "Entertainment": 234,
     "Devotional": 145,
-    "Movies": 108,
+    "Movies": 105,
     "Sports": 89,
     "Educational": 85,
     "Music": 79,
@@ -80,16 +79,17 @@
     "Infotainment": 75,
     "Lifestyle": 31,
     "Business News": 11,
+    "Comedy": 4,
     "Shopping": 4
   },
   "languages": {
-    "Hindi": 391,
-    "English": 249,
+    "Hindi": 392,
+    "English": 248,
     "Tamil": 121,
     "Telugu": 109,
     "Malayalam": 64,
     "Kannada": 61,
-    "Bengali": 55,
+    "Bengali": 56,
     "Punjabi": 52,
     "Gujarati": 49,
     "Marathi": 43,
@@ -98,7 +98,7 @@
     "Urdu": 11,
     "Bhojpuri": 10,
     "French": 3,
-    "Bangla": 2,
+    "Bangla": 1,
     "Nepali": 1,
     "Unknown": 1
   },
@@ -114,7 +114,7 @@
       },
       "Entertainment": {
         "file": "channels/groups/entertainment.m3u",
-        "count": 235
+        "count": 234
       },
       "Devotional": {
         "file": "channels/groups/devotional.m3u",
@@ -122,7 +122,7 @@
       },
       "Movies": {
         "file": "channels/groups/movies.m3u",
-        "count": 108
+        "count": 105
       },
       "Sports": {
         "file": "channels/groups/sports.m3u",
@@ -152,6 +152,10 @@
         "file": "channels/groups/business-news.m3u",
         "count": 11
       },
+      "Comedy": {
+        "file": "channels/groups/comedy.m3u",
+        "count": 4
+      },
       "Shopping": {
         "file": "channels/groups/shopping.m3u",
         "count": 4
@@ -160,11 +164,11 @@
     "languages": {
       "Hindi": {
         "file": "channels/languages/hindi.m3u",
-        "count": 391
+        "count": 392
       },
       "English": {
         "file": "channels/languages/english.m3u",
-        "count": 249
+        "count": 248
       },
       "Tamil": {
         "file": "channels/languages/tamil.m3u",
@@ -184,7 +188,7 @@
       },
       "Bengali": {
         "file": "channels/languages/bengali.m3u",
-        "count": 55
+        "count": 56
       },
       "Punjabi": {
         "file": "channels/languages/punjabi.m3u",
@@ -220,7 +224,7 @@
       },
       "Bangla": {
         "file": "channels/languages/bangla.m3u",
-        "count": 2
+        "count": 1
       },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",
