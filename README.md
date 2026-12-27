@@ -12,20 +12,20 @@ Auto-updating JioTV M3U playlists generated hourly via GitHub Actions.
 ## Live Stats
 
 <!-- STATS:START -->
-_Last updated: **2026-12-27T01:30:42Z**_
+_Last updated: **2026-12-27T08:48:47Z**_
 
 | Playlist | File | Channels | Upstream Date |
 | --- | --- | ---: | --- |
-| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Sunday, 27 December 2026 at 06:46:58 am |
+| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Sunday, 27 December 2026 at 11:19:25 am |
 | `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 09:19:58 am |
-| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Sunday, 27 December 2026 at 07:00:26 am |
-| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Saturday, 26 December 2026 at 03:14:10 pm |
+| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Sunday, 27 December 2026 at 11:49:47 am |
+| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Sunday, 27 December 2026 at 01:14:28 pm |
 | `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Sunday, 27 December 2026 at 05:32:16 am |
 | **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1262** | 405 duplicates removed |
 
-- **HD channels:** 170 · **Active tokens:** 1262/1262 · **Earliest expiry:** `2026-12-27T06:49:24Z`
-- **Top genres:** News (322), Entertainment (235), Devotional (145), Movies (108), Sports (89), Educational (85), Music (79), Kids (78)
-- **Top languages:** Hindi (391), English (249), Tamil (121), Telugu (109), Malayalam (64), Kannada (61), Bengali (55), Punjabi (52)
+- **HD channels:** 170 · **Active tokens:** 1262/1262 · **Earliest expiry:** `2026-12-27T11:19:24Z`
+- **Top genres:** News (322), Entertainment (237), Devotional (145), Movies (106), Sports (89), Educational (85), Music (79), Kids (78)
+- **Top languages:** Hindi (391), English (249), Tamil (121), Telugu (109), Malayalam (64), Kannada (61), Bengali (56), Punjabi (52)
 <!-- STATS:END -->
 
 ## Local Usage
