@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T08:48:47Z",
+  "updated_at": "2026-12-27T16:08:45Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Sunday, 27 December 2026 at 11:19:25 am",
+      "upstream_date": "Sunday, 27 December 2026 at 07:42:33 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 24.15
+      "latency_s": 7.23
     },
     {
       "name": "jiotvplus2",
@@ -16,16 +16,16 @@
       "channels": 219,
       "upstream_date": "Thursday, 24 December 2026 at 09:19:58 am",
       "ok": false,
-      "error": "could not fetch playlist: HTTP 404"
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='jiotvplus.byte-vault.workers.dev', port=443): Max retries exceeded with ur"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Sunday, 27 December 2026 at 11:49:47 am",
+      "upstream_date": "Sunday, 27 December 2026 at 08:49:35 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 9.83
+      "latency_s": 25.26
     },
     {
       "name": "jiotvplus4",
@@ -34,16 +34,15 @@
       "upstream_date": "Sunday, 27 December 2026 at 01:14:28 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 9.5
+      "latency_s": 6.89
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
       "upstream_date": "Sunday, 27 December 2026 at 05:32:16 am",
-      "ok": true,
-      "route": "proxy",
-      "latency_s": 4.13
+      "ok": false,
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
     }
   ],
   "totals": {
@@ -57,7 +56,7 @@
     "with_expiry": 1262,
     "active": 1262,
     "expired": 0,
-    "earliest_expiry": "2026-12-27T11:19:24Z",
+    "earliest_expiry": "2026-12-27T19:49:24Z",
     "latest_expiry": "2026-12-28T06:44:25Z"
   },
   "stream_types": {
