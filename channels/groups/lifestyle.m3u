@@ -1,21 +1,19 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Sunday, 27 December 2026 at 07:42:33 pm
+#DATE: Monday, 28 December 2026 at 04:52:34 am
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="Lifestyle" tvg-language="English" tvg-logo="https://img.media.jio.com/imagespublic/79/31/301582_1707144744790_l_medium.jpg",TLC
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=1418bc97ca965cff80154a51938a22c1:2de51d6bfe340457f6d63353de9a090a,707e79a278f559c6b332374146c7abfc:c4e3e3b077b485fcf95de620d35db8ea,56ba7ad9d65c546ab8bff9988e37ff7c:7fa9e1fa823bfa599d802187061efdbb,4777ee8caeff5d2a9c170789fbbef1e0:f8fed54d4811ed1135ac678c3435318a,4fc103be7d055093945540308a7c6ad5:71d9a4d510b4239dd766ee126b2e7afd
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=189e306ab5b96802f9995024ef696175c36c0ba73abaaf5155f5be9e7892b33c|cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=189e306ab5b96802f9995024ef696175c36c0ba73abaaf5155f5be9e7892b33c&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=ced879796159275f7730e2fa582cc5b2d9a43919d489380586ce362ce9661986|cookie=__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/TLCHindi_BTS/WDVLive/*~hmac=ced879796159275f7730e2fa582cc5b2d9a43919d489380586ce362ce9661986&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Zee Zest HD" tvg-name="Zee Zest HD" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeZestHD.png",Zee Zest HD
+#EXTINF:-1 tvg-id="Zee Zest HD" tvg-name="Zee Zest HD" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/87/13/301612_1769501848614_l_medium.jpg",Zee Zest HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fATRBG4xXBCoIJl0eqe35A","k":"j1b__Cfw6tiFgOTftSjTDw"},{"kty":"oct","kid":"n2Wqbhg5W_mwX5O_rswLeA","k":"l0K8MzeegAC5fM4ox_uTCg"},{"kty":"oct","kid":"l_RVd4cFXaixGBvZhMUZ5g","k":"6pgv1ZZYdPpYtrPtyxKkAQ"},{"kty":"oct","kid":"xU-3M4E_WXmI5cjMPsJm6A","k":"17QDgNnHsqY9ix4ZJp6eVw"},{"kty":"oct","kid":"qNu933gAVuiWQs_x83KzaA","k":"ifqTA-jjzV8Rc3VgmHqZhQ"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ZeeZestHD_MOB/WDVLive/index.mpd?__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5
+#KODIPROP:inputstream.adaptive.license_key=6ec8d596bfa85ff3852c3fc517566367:1442a9835f96adbc9c5b8e22d1499eb9,3e45f99639c55551856fe370ba6715c9:193a559202fb97165641f51def37d4e7,55d373df957f5c799873d0f73b6aa7ef:386ffd3b38f02df0c35fe53788ad9588,b237f630a35353d6b02dbe11a4df7430:fbda528517a3db9539b338ddf990c121,112efd8855bc5d879fc07e642601f7e8:bc12ceac86b553d5c320a89057f338ec
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd?__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=f982886f625533e3dd86de1b2cab5a65cab2d834e634dd26dfd1a9d442221dd8|cookie=__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=f982886f625533e3dd86de1b2cab5a65cab2d834e634dd26dfd1a9d442221dd8&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC HD" group-title="Lifestyle" tvg-language="Hindi" tvg-logo="https://img.media.jio.com/tvpimages/11/73/304071_1765355350834_l_medium.jpg",TLC HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=843aafcfc09f5b078257d8605e141cb5:af1efe44b276bb6603bc514dfc82fa99,e6a36bc4ffdb5b128a5d6a610404c3cc:eb81ffae3ba04c65b251e98def70ca04,49d564d43da459fcb449e5b09134faee:979b70d1c472ce34d905e0b58cc6df62,f425e64fbbd058a59f0d930c46450273:b0428299b5dd914bb741bc625ce2ecee,7e4caeb1d65357f197ce1d443fb8fbec:bca10061134f81601c1531b9b536d8c1
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHDHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=60923e7e15a942441d00116fb53d03179e8370ab1c3df1f99174e603cb1b9cea|cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=60923e7e15a942441d00116fb53d03179e8370ab1c3df1f99174e603cb1b9cea&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/TLCHDHindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798411764~exp=1798433364~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=4f338cb8827b1a491ed422b7abf6df4e63d6dba9df2da7e11e500f7c6ec6e303|cookie=__hdnea__=st=1798411764~exp=1798433364~acl=/bpk-tv/TLCHDHindi_BTS/WDVLive/*~hmac=4f338cb8827b1a491ed422b7abf6df4e63d6dba9df2da7e11e500f7c6ec6e303&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Travelxp HD" tvg-name="Travelxp HD" group-title="Lifestyle" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP_HD.png",Travelxp HD
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha

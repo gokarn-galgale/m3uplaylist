@@ -1,18 +1,14 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Sunday, 27 December 2026 at 07:42:33 pm
-#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="News" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png",CNN
+#DATE: Monday, 28 December 2026 at 04:52:34 am
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN" group-title="News" tvg-language="English" tvg-logo="https://img.media.jio.com/imagespublic/53/78/301664_1710426636964_l_medium.jpg",CNN
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"zokMY-fkVIyRhf4fgnYsTQ","k":"57c7smVUPRONEj4WK33-tg"},{"kty":"oct","kid":"ln2M9CAUXG6Q6ZvcBZ3tmg","k":"cXe8oFDUGbynhHNyPyfpJA"},{"kty":"oct","kid":"OZusKVhxU9KKui_GoleZEA","k":"Ku_1hz0cE5o3IEOPZFwowQ"},{"kty":"oct","kid":"9h-AB93sVTOyg0vRspmHqQ","k":"dzevNHUNxIkDZ-4h2pcRUQ"},{"kty":"oct","kid":"g3w6ZvGHWwGdbF4twc0Gqw","k":"71izXAsnqhIZa11PSs7FDA"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNN_MOB/WDVLive/index.mpd?__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5
+#KODIPROP:inputstream.adaptive.license_key=2164014296e55e7f9a86b1a04bd0597e:129511d2e7686c8528b16c308eb07bd7,333d1a923966513babc477f643837542:6be25bf043b1a538065c671cc846931e,a235eb08d1845214968b565ffcecfed1:3e53e73a8cfdf639e4b7998ce3cdb34a,f36e10c3c7145864aa3e4d130e4fa6a9:aeac69269aabff7f1822597110f5f303,7cc8e110b509590ea27f0ac8cb9ee3a8:d99c9a35989d5dd38cd78abc5511c82b
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/CNN_BTS/WDVLive/index.mpd?__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/CNN_BTS/WDVLive/*~hmac=fc777d4fa6f8204a3aaa2531610b836e9942fa09d5f277b2fa225af5dbcfcb43|cookie=__hdnea__=st=1798411763~exp=1798433363~acl=/bpk-tv/CNN_BTS/WDVLive/*~hmac=fc777d4fa6f8204a3aaa2531610b836e9942fa09d5f277b2fa225af5dbcfcb43&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Sun News" tvg-name="Sun News" group-title="News" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sun_News.png",Sun News
+#EXTINF:-1 tvg-id="Sun News" tvg-name="Sun News" group-title="News" tvg-language="Tamil" tvg-logo="https://img.media.jio.com/tvpimages/33/44/304155_1777558421519_l_medium.jpg",Sun News
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"baTAWlC2WxS1WVqnpZTxAA","k":"LFEhNf1_5y4iT6pL-2UqHw"},{"kty":"oct","kid":"2FiNOLX6XZCvgfktPI7c5A","k":"HS5oLE81kN_yZOR0H6NRxQ"},{"kty":"oct","kid":"6wnGshl1U52QthdG_sHODw","k":"RSGjQuuC3pgYuj7w7vNsHw"},{"kty":"oct","kid":"qB4-A5gaVouukVmVvY5z0A","k":"JOJLnTcTlEx6gUPmTqYA-w"},{"kty":"oct","kid":"PgR24MZtVM6-lCy2765FNg","k":"20xtQsaCt6S7kQgDpY8c6w"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd?__hdnea__=st=1798382966~exp=1798404566~acl=/*~hmac=d81233040596a4b0a92176ecc31d1ed6945b0a1a3dcf406dcd32dcac61180bb5
+#KODIPROP:inputstream.adaptive.license_key=37fcbc450dcb538c90d46248a011bdcc:0e4722a7cfd61a6a53cf1ed6005177c2,2fe208bf23095804a2d5ebab5c133168:6603f97ca4fc25d6b9a3588983846f1c,0592643188025edd812cf2dc2e18cbdf:67896d1f49810c00ad3a0b3a9768711b,fc8432ef45d35e52acc4abca6045ea9c:750b45cdfe1ee3804d9a8c47466d7f47,4eb677272afa5605a94ab34566fe410a:ed4d7a1b2e63e02ba94c01e4096b68af
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Sun_News_BTS/WDVLive/index.mpd?__hdnea__=st=1798411764~exp=1798433364~acl=/bpk-tv/Sun_News_BTS/WDVLive/*~hmac=2f3bd70f023a582b6536533b4ec18cbdd01059ef8fb935f0d8779b13d9b246f7|cookie=__hdnea__=st=1798411764~exp=1798433364~acl=/bpk-tv/Sun_News_BTS/WDVLive/*~hmac=2f3bd70f023a582b6536533b4ec18cbdd01059ef8fb935f0d8779b13d9b246f7&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Aaj Tak" tvg-name="Aaj Tak" group-title="News" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aaj_Tak.png",Aaj Tak
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
