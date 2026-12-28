@@ -1,11 +1,9 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Monday, 28 December 2026 at 09:19:28 am
+#DATE: Monday, 28 December 2026 at 10:49:32 pm
 #EXTINF:-1 tvg-id="Zee Biskope" tvg-name="Zee Biskope" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://img.media.jio.com/tvpimages/40/46/300300_1751286393559_l_medium.jpg",Zee Biskope
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-7wpeoFqUOuwjVuImsdXBg","k":"cgb_YITMKFy2vDJwyXLBlA"},{"kty":"oct","kid":"Yk4FNVwoVYa5uPkjiQh5Zw","k":"dFafzaL__BVU2b4tXFIFtQ"},{"kty":"oct","kid":"poioUOEvXNO_vWFVuYVUMA","k":"jemidzv6gzTz-xtxYpwkdw"},{"kty":"oct","kid":"zyiGAHIYVW6u8Bxje2ui0w","k":"dsuhG2zIVldXMP2PEJKrjw"},{"kty":"oct","kid":"HOpqfdm5XAaXLFjnrGN9cw","k":"CR-JXDn0Fjd6ZmNoy3CCdg"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ZeeBiskope_MOB/WDVLive/index.mpd?__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f
+#KODIPROP:inputstream.adaptive.license_key=36d43ee102d2546d8df9f2d1890f9205:b497e091b08d776d25950b73c19335f3,24e4bc0e77c35115a84ca6f560b89da8:74150238d982256e304dfdfcd30c0b9d,76f648b0b326519087b86a935d6b68f6:d77b914cb922450d354d7c10ee8624b4,aa52be06c12d51cdaace6b824de32120:9417fbf504035da78c665db0d24f629b,417f8f0a2b6b588e9e6c12e1346fa5d5:7e7d076be866a0fdea797b7adf2440a1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1798476563~exp=1798498163~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=a6be42528ef1207d81fc8aede6ecd0b567cc8336d699fca1ffc40d6b79cc2ae0|cookie=__hdnea__=st=1798476563~exp=1798498163~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=a6be42528ef1207d81fc8aede6ecd0b567cc8336d699fca1ffc40d6b79cc2ae0&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="EPIC Bhojpuri" tvg-name="EPIC Bhojpuri" group-title="Movies" tvg-language="Bhojpuri" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png",EPIC Bhojpuri
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha

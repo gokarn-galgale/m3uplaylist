@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Monday, 28 December 2026 at 09:19:28 am
+#DATE: Monday, 28 December 2026 at 10:49:32 pm
 #EXTINF:-1 tvg-id="Zee Punjabi" tvg-name="Zee Punjabi" group-title="Entertainment" tvg-language="Punjabi" tvg-logo="https://img.media.jio.com/tvpimages/26/11/300325_1750317008583_l_medium.jpg",Zee Punjabi
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=963b6291c4b05fefb2417825cefde79e:8b7901e0919fe1f526b52fe97dbad030,ed8d1ef59bb1502cad661e3f7e016203:b1dfa3c1ceb9aa3e6b0c62f18d891da1,ef6bd31f69d551aeb3b5b3cd43b522a4:743af56c5be0f82e4e645126052f52b4,e475e49b754e5b81a614bc9d8d831eeb:f1120a7fde07c0708760fc98d906e67a,40bc8787ae155cb58d9da9a510b2ad7b:72e751a80f5ca026f05664699a26a07a
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd?__hdnea__=st=1798427964~exp=1798449564~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=600c451b3fbf3a114e9467ec8602a5952185185843a132c182873bb02f1bd9f3|cookie=__hdnea__=st=1798427964~exp=1798449564~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=600c451b3fbf3a114e9467ec8602a5952185185843a132c182873bb02f1bd9f3&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd?__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=be6682bd3cefe998f270932259237e54210ff4216bd9522864fc048cf5c27218|cookie=__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=be6682bd3cefe998f270932259237e54210ff4216bd9522864fc048cf5c27218&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Chardikla Time TV" tvg-name="Chardikla Time TV" group-title="News" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Chardikla_Time_TV.png",Chardikla Time TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha

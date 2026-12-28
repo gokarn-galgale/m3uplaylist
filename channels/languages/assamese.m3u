@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Monday, 28 December 2026 at 09:19:28 am
+#DATE: Monday, 28 December 2026 at 10:49:32 pm
 #EXTINF:-1 tvg-id="Newslive" tvg-name="Newslive" group-title="News" tvg-language="Assamese" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Newslive.png",Newslive
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wbGnbIb_VYm5dMsaphe9Qg","k":"Zb8tKX22YFR8AC7QGDPi2w"},{"kty":"oct","kid":"OhofRfvxXpOwCYuKsdvrRw","k":"2eRq_wyFnvPcdPGts2pw0Q"},{"kty":"oct","kid":"A4fr1-NKVZuRSqdHCIudcA","k":"89HI0qvFzkhWW_OTeZ4X7w"},{"kty":"oct","kid":"XgHRhJNtWUSdJeoYmM-gDQ","k":"MxR8SBbjdPfn11B_frqWLQ"},{"kty":"oct","kid":"-C8Q1xCKV9ChR022m_hjEg","k":"_rYeApbEdxWVXAPfUTiiWQ"}],"type":"temporary"}

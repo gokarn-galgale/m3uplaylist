@@ -1,18 +1,14 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Monday, 28 December 2026 at 09:19:28 am
-#EXTINF:-1 tvg-id="Zee Sarthak" tvg-name="Zee Sarthak" group-title="Entertainment" tvg-language="Odia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeSarthak.png",Zee Sarthak
+#DATE: Monday, 28 December 2026 at 10:49:32 pm
+#EXTINF:-1 tvg-id="Zee Sarthak" tvg-name="Zee Sarthak" group-title="Entertainment" tvg-language="Odia" tvg-logo="https://img.media.jio.com/tvpimages/34/94/300341_1768297693860_l_medium.jpg",Zee Sarthak
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"JwgMxl6LWfKRThUagkdZtQ","k":"6Vc9NsAIiBpVrayMsS7vWw"},{"kty":"oct","kid":"ruKNZt9DXkuqJDqoUM-5Ng","k":"gdhFSveBfKcPfockw-TeFg"},{"kty":"oct","kid":"-vs8Tw2lUN2CxlDHIWhQdg","k":"bfIGFNuGeuH63hyVULP4aA"},{"kty":"oct","kid":"mB4LnuCwUz2Yjp_T0jZwTw","k":"TVKc4pqdEGalitz1WXYoQw"},{"kty":"oct","kid":"TAKx-NBEW2aZQkhNRBHahw","k":"QZ8Ii5UCYx_VPhZNDMnTng"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/ZeeSarthak_MOB/WDVLive/index.mpd?__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f
+#KODIPROP:inputstream.adaptive.license_key=ae4cfc94c73255208c15037e2054ef01:5080470ea272b36b05630be522c2f2e7,6a2cf41a3c9e5238af1d8f4045ed5f76:516173fa4006f4f1ca6f640771483974,eb5d178bac8a5b64a7f6629afbaaf34e:86b6a7a99fd3f7bfff7936c266ae4ddd,63cf3ff042015432aeec3caa896ea29c:beae91049b9b0debd2555780d06c490a,7f50d95f9e4058c8b250737458522ece:9b43fda55d544562766404bc4f477982
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/ZeeSarthak_BTS/WDVLive/index.mpd?__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=6135c1e66c43dd225a3e5dd0afe6507e2d273eaee104e40c84af72411b2e6193|cookie=__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=6135c1e66c43dd225a3e5dd0afe6507e2d273eaee104e40c84af72411b2e6193&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="Star Kiran" tvg-name="Star Kiran" group-title="Entertainment" tvg-language="Odia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/StarKiran1.png",Star Kiran
+#EXTINF:-1 tvg-id="Star Kiran" tvg-name="Star Kiran" group-title="Entertainment" tvg-language="Odia" tvg-logo="https://img.media.jio.com/tvpimages/90/89/302097_1753202438759_l_medium.jpg",Star Kiran
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"3MPXU5xEXQ-HIXgsui1PGQ","k":"vsZN69ztkiQb0hPX8QrZqg"},{"kty":"oct","kid":"U_GWZJs-V4esg3LJLz_4ow","k":"SSCufH4Pt5wWQke0AoPbZg"},{"kty":"oct","kid":"gb3O01mgVYGDQbtFyDJZnw","k":"alToTHOcvn9tVnoIsm09rw"},{"kty":"oct","kid":"k-Al0X8IVcKf0DZZP8PI-w","k":"RQ0JOxecv8LDKblkfBfCqg"},{"kty":"oct","kid":"xdXlp6K-WdGl3Y2LRB44Jw","k":"6BUGDBr9VwucjYodmGC4iA"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Kiran_MOB/WDVLive/index.mpd?__hdnea__=st=1798430663~exp=1798452263~acl=/*~hmac=13d4b1535509d2b158992ac857912d10df8d063cd8aebd926776995b5e2a315f
+#KODIPROP:inputstream.adaptive.license_key=350f37894c66501abdfa5afeeaa2e5b2:555e83a04044351de7716295420b6a94,fa5f352453f75410b4cb6a1ffc361f08:37ccbfb6080398738b30eef0a75f87f2,557e64527db65183a1a59a95fc506b2c:8394f29e015b5afb939821d12dba2983,b9f63d2bbf3659d39d4bc3b2a52becf8:65fa97e1275cdc60ff5f041134d9b7e7,ec7dbb625d6d5da0a008a52f0fd4c2d4:d37e0685cbe70f733bb906cb80f1e972
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Kiran_BTS/WDVLive/index.mpd?__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/Star_Kiran_BTS/WDVLive/*~hmac=29e65d75436fbda6011fe7aa43178da7e7f925c468a449a7e8eb6c81f15a929f|cookie=__hdnea__=st=1798476564~exp=1798498164~acl=/bpk-tv/Star_Kiran_BTS/WDVLive/*~hmac=29e65d75436fbda6011fe7aa43178da7e7f925c468a449a7e8eb6c81f15a929f&user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="Sidharth TV" tvg-name="Sidharth TV" group-title="Entertainment" tvg-language="Odia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sidharth_TV.png",Sidharth TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
