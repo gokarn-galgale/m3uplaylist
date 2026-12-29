@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T19:09:37Z",
+  "updated_at": "2026-12-29T02:25:51Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Monday, 28 December 2026 at 10:49:32 pm",
+      "upstream_date": "Tuesday, 29 December 2026 at 07:49:32 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 7.85
+      "latency_s": 23.92
     },
     {
       "name": "jiotvplus2",
@@ -16,31 +16,34 @@
       "channels": 219,
       "upstream_date": "Thursday, 24 December 2026 at 09:19:58 am",
       "ok": false,
-      "error": "could not fetch playlist: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='jiotvplus.byte-vault.workers.dev', port=443): Max retries exceeded with ur"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Monday, 28 December 2026 at 10:04:28 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='jiotv.edge-nexus.workers.dev', port=443): Max retries exceeded with url: /"
+      "upstream_date": "Tuesday, 29 December 2026 at 04:23:06 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 8.6
     },
     {
       "name": "jiotvplus4",
       "file": "jiotvplus4.m3u",
       "channels": 52,
-      "upstream_date": "Monday, 28 December 2026 at 11:14:36 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='digital-jhs.data-vortex.workers.dev', port=443): Max retries exceeded with"
+      "upstream_date": "Tuesday, 29 December 2026 at 07:14:30 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 7.97
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
-      "upstream_date": "Monday, 28 December 2026 at 05:30:11 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
+      "upstream_date": "Tuesday, 29 December 2026 at 05:34:48 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 5.91
     }
   ],
   "totals": {
@@ -52,10 +55,10 @@
   },
   "tokens": {
     "with_expiry": 1262,
-    "active": 249,
-    "expired": 1013,
-    "earliest_expiry": "2026-12-28T10:04:23Z",
-    "latest_expiry": "2026-12-29T02:44:24Z"
+    "active": 1262,
+    "expired": 0,
+    "earliest_expiry": "2026-12-29T04:19:22Z",
+    "latest_expiry": "2026-12-30T00:44:23Z"
   },
   "stream_types": {
     "mpd": 1065,
@@ -67,9 +70,9 @@
   },
   "groups": {
     "News": 322,
-    "Entertainment": 233,
+    "Entertainment": 234,
     "Devotional": 145,
-    "Movies": 106,
+    "Movies": 105,
     "Sports": 89,
     "Educational": 85,
     "Music": 79,
@@ -87,7 +90,7 @@
     "Telugu": 109,
     "Malayalam": 64,
     "Kannada": 61,
-    "Bengali": 57,
+    "Bengali": 56,
     "Punjabi": 52,
     "Gujarati": 49,
     "Marathi": 43,
@@ -96,6 +99,7 @@
     "Urdu": 11,
     "Bhojpuri": 10,
     "French": 3,
+    "Bangla": 1,
     "Nepali": 1,
     "Unknown": 1
   },
@@ -111,7 +115,7 @@
       },
       "Entertainment": {
         "file": "channels/groups/entertainment.m3u",
-        "count": 233
+        "count": 234
       },
       "Devotional": {
         "file": "channels/groups/devotional.m3u",
@@ -119,7 +123,7 @@
       },
       "Movies": {
         "file": "channels/groups/movies.m3u",
-        "count": 106
+        "count": 105
       },
       "Sports": {
         "file": "channels/groups/sports.m3u",
@@ -185,7 +189,7 @@
       },
       "Bengali": {
         "file": "channels/languages/bengali.m3u",
-        "count": 57
+        "count": 56
       },
       "Punjabi": {
         "file": "channels/languages/punjabi.m3u",
@@ -218,6 +222,10 @@
       "French": {
         "file": "channels/languages/french.m3u",
         "count": 3
+      },
+      "Bangla": {
+        "file": "channels/languages/bangla.m3u",
+        "count": 1
       },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",
