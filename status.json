@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T18:54:12Z",
+  "updated_at": "2026-12-30T00:37:09Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Tuesday, 29 December 2026 at 09:19:52 pm",
+      "upstream_date": "Wednesday, 30 December 2026 at 01:49:48 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 7.5
+      "latency_s": 28.82
     },
     {
       "name": "jiotvplus2",
@@ -22,27 +22,28 @@
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1156,
-      "upstream_date": "Tuesday, 29 December 2026 at 10:04:32 pm",
+      "upstream_date": "Wednesday, 30 December 2026 at 02:50:33 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 8.24
+      "latency_s": 133.63
     },
     {
       "name": "jiotvplus4",
       "file": "jiotvplus4.m3u",
       "channels": 52,
-      "upstream_date": "Tuesday, 29 December 2026 at 07:14:30 am",
+      "upstream_date": "Wednesday, 30 December 2026 at 05:14:36 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 14.66
+      "latency_s": 13.39
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
-      "upstream_date": "Tuesday, 29 December 2026 at 05:34:48 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTP 429"
+      "upstream_date": "Wednesday, 30 December 2026 at 05:33:21 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 6.35
     }
   ],
   "totals": {
@@ -56,8 +57,8 @@
     "with_expiry": 1262,
     "active": 1262,
     "expired": 0,
-    "earliest_expiry": "2026-12-29T21:19:22Z",
-    "latest_expiry": "2026-12-30T00:44:23Z"
+    "earliest_expiry": "2026-12-30T01:49:22Z",
+    "latest_expiry": "2026-12-30T21:56:25Z"
   },
   "stream_types": {
     "mpd": 1065,
