@@ -12,20 +12,20 @@ Auto-updating JioTV M3U playlists generated hourly via GitHub Actions.
 ## Live Stats
 
 <!-- STATS:START -->
-_Last updated: **2026-12-30T07:55:24Z**_
+_Last updated: **2026-12-30T22:03:40Z**_
 
 | Playlist | File | Channels | Upstream Date |
 | --- | --- | ---: | --- |
-| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Wednesday, 30 December 2026 at 10:49:55 am |
+| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 1 | Thursday, 31 December 2026 at 03:28:47 am |
 | `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 09:19:58 am |
-| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1 | Wednesday, 30 December 2026 at 01:15:54 pm |
-| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Wednesday, 30 December 2026 at 05:14:36 am |
+| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1 | Thursday, 31 December 2026 at 03:26:28 am |
+| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 1 | Thursday, 31 December 2026 at 03:27:59 am |
 | `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Wednesday, 30 December 2026 at 05:33:21 am |
-| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **255** | 257 duplicates removed |
+| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **225** | 18 duplicates removed |
 
-- **HD channels:** 89 · **Active tokens:** 254/254 · **Earliest expiry:** `2026-12-30T10:49:23Z`
-- **Top genres:** Entertainment (89), Movies (53), Sports (50), Kids (24), Infotainment (16), Music (12), Comedy (4), Lifestyle (3)
-- **Top languages:** Hindi (81), English (47), Tamil (31), Telugu (28), Kannada (22), Malayalam (14), Marathi (13), Bengali (10)
+- **HD channels:** 80 · **Active tokens:** 0/224 · **Earliest expiry:** `2026-12-24T08:49:22Z`
+- **Top genres:** Entertainment (77), Movies (60), Sports (36), Kids (16), Infotainment (14), Music (11), Comedy (4), Lifestyle (3)
+- **Top languages:** Hindi (72), English (36), Tamil (28), Telugu (25), Kannada (20), Marathi (13), Malayalam (13), Bengali (9)
 <!-- STATS:END -->
 
 ## Local Usage
