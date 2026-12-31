@@ -1,11 +1,6 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Thursday, 31 December 2026 at 03:28:47 am
-#EXTINF:-1 tvg-id="Jalsha Movies" tvg-name="Jalsha Movies" group-title="Movies" tvg-language="Bangla" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7404/567404-h",Jalsha Movies
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key=a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e
-https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd|User-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&cookie=hdntl=exp=1798667785~acl=%2f*~id=ff228abd64ac5be9f9222fa097345c15~data=hdntl~hmac=799c1f1178602c06b851675d8c390bcfe00402ea107c2434894af48d780c6a98&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
+#DATE: Thursday, 31 December 2026 at 05:39:53 am
 #EXTINF:-1 tvg-id="Star Jalsha" tvg-name="Star Jalsha" group-title="Entertainment" tvg-language="Bangla" tvg-logo="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7419/567419-h",Star Jalsha
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key=94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e
-https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd|User-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&cookie=hdntl=exp=1798667785~acl=%2f*~id=ff228abd64ac5be9f9222fa097345c15~data=hdntl~hmac=799c1f1178602c06b851675d8c390bcfe00402ea107c2434894af48d780c6a98&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd|User-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&cookie=hdntl=exp=1798757064~acl=%2f*~id=376b6eae04cff7c3d65f483c5f20d3a0~data=hdntl~hmac=6da92235828db387b5cd78956cc9c70520b9651ee9f8dd44cfbb8069b810b7ed&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
