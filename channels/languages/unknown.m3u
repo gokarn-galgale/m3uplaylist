@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-#DATE: Friday, 1 January 2027 at 01:19:55 pm
+#DATE: Friday, 1 January 2027 at 05:49:28 pm
 #EXTINF:-1 tvg-id="Sundrani TV" tvg-name="Sundrani TV" group-title="Entertainment" tvg-language="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png",Sundrani TV
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6R_FJ0ZAXT-iDvUroOJveg","k":"c4xSEVM3JF7f-A_WB8cvIQ"},{"kty":"oct","kid":"2VlnrLksWq2uyCDjbp6XjA","k":"qgH9HBTKh19f6qMlfUR0HA"},{"kty":"oct","kid":"2ETdA8zHWCqhSQh6PZaYOQ","k":"nHwhxQ-pPGjEi9vYLnFrxg"},{"kty":"oct","kid":"QkhQTUc4VWCMJBQjvSZ-0Q","k":"1D1CUtFXEu0hNS-WCCzVaA"},{"kty":"oct","kid":"f3_dFC7MVcC88-u7Mg-xAg","k":"GoUctoCPP66Sgi9nHEmLag"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.4 (Linux;Android 10) 1.0
-#EXTHTTP:{"cookie":"__hdnea__=st=1798775363~exp=1798796963~acl=/*~hmac=bc33e61cbad06899816cafd98a890ba9474477c98f763a2b3d7739d627cab25c"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sundrani_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798775363~exp=1798796963~acl=/*~hmac=bc33e61cbad06899816cafd98a890ba9474477c98f763a2b3d7739d627cab25c
+#EXTHTTP:{"cookie":"__hdnea__=st=1798808213~exp=1798829813~acl=/*~hmac=8457b7b0d4b117500fdd6e3a9498ac0bd9d58315fedf135575445bd26628424d"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sundrani_TV_MOB/WDVLive/index.mpd?__hdnea__=st=1798808213~exp=1798829813~acl=/*~hmac=8457b7b0d4b117500fdd6e3a9498ac0bd9d58315fedf135575445bd26628424d
