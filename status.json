@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T00:23:43Z",
+  "updated_at": "2027-01-01T08:09:19Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Friday, 1 January 2027 at 04:17:33 am",
+      "upstream_date": "Friday, 1 January 2027 at 01:19:55 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 8.75
+      "latency_s": 4.72
     },
     {
       "name": "jiotvplus2",
@@ -16,16 +16,16 @@
       "channels": 219,
       "upstream_date": "Thursday, 24 December 2026 at 09:19:58 am",
       "ok": false,
-      "error": "could not fetch playlist: HTTP 404"
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='jiotvplus.byte-vault.workers.dev', port=443): Read timed out. (read timeou"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1157,
-      "upstream_date": "Friday, 1 January 2027 at 05:50:47 am",
+      "upstream_date": "Friday, 1 January 2027 at 10:04:30 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 8.59
+      "latency_s": 9.28
     },
     {
       "name": "jiotvplus4",
@@ -34,7 +34,7 @@
       "upstream_date": "Friday, 1 January 2027 at 03:17:03 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 4.09
+      "latency_s": 3.27
     },
     {
       "name": "jiotvplus5",
@@ -43,7 +43,7 @@
       "upstream_date": "Friday, 1 January 2027 at 05:31:20 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 3.19
+      "latency_s": 6.1
     }
   ],
   "totals": {
@@ -57,7 +57,7 @@
     "with_expiry": 1263,
     "active": 1263,
     "expired": 0,
-    "earliest_expiry": "2027-01-01T04:19:23Z",
+    "earliest_expiry": "2027-01-01T09:49:23Z",
     "latest_expiry": "2027-01-01T22:44:24Z"
   },
   "stream_types": {
@@ -70,9 +70,9 @@
   },
   "groups": {
     "News": 323,
-    "Entertainment": 235,
+    "Entertainment": 232,
     "Devotional": 145,
-    "Movies": 108,
+    "Movies": 107,
     "Sports": 89,
     "Educational": 85,
     "Music": 79,
@@ -80,11 +80,12 @@
     "Infotainment": 75,
     "Lifestyle": 31,
     "Business News": 11,
+    "Comedy": 4,
     "Shopping": 4
   },
   "languages": {
-    "Hindi": 392,
-    "English": 249,
+    "Hindi": 393,
+    "English": 248,
     "Tamil": 121,
     "Telugu": 109,
     "Malayalam": 64,
@@ -114,7 +115,7 @@
       },
       "Entertainment": {
         "file": "channels/groups/entertainment.m3u",
-        "count": 235
+        "count": 232
       },
       "Devotional": {
         "file": "channels/groups/devotional.m3u",
@@ -122,7 +123,7 @@
       },
       "Movies": {
         "file": "channels/groups/movies.m3u",
-        "count": 108
+        "count": 107
       },
       "Sports": {
         "file": "channels/groups/sports.m3u",
@@ -152,6 +153,10 @@
         "file": "channels/groups/business-news.m3u",
         "count": 11
       },
+      "Comedy": {
+        "file": "channels/groups/comedy.m3u",
+        "count": 4
+      },
       "Shopping": {
         "file": "channels/groups/shopping.m3u",
         "count": 4
@@ -160,11 +165,11 @@
     "languages": {
       "Hindi": {
         "file": "channels/languages/hindi.m3u",
-        "count": 392
+        "count": 393
       },
       "English": {
         "file": "channels/languages/english.m3u",
-        "count": 249
+        "count": 248
       },
       "Tamil": {
         "file": "channels/languages/tamil.m3u",
