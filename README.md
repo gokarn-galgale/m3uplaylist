@@ -12,20 +12,20 @@ Auto-updating JioTV M3U playlists generated hourly via GitHub Actions.
 ## Live Stats
 
 <!-- STATS:START -->
-_Last updated: **2026-12-31T18:44:35Z**_
+_Last updated: **2027-01-01T00:23:43Z**_
 
 | Playlist | File | Channels | Upstream Date |
 | --- | --- | ---: | --- |
-| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Thursday, 31 December 2026 at 11:47:28 pm |
+| `jiotvplus` | [jiotvplus.m3u](./jiotvplus.m3u) | 219 | Friday, 1 January 2027 at 04:17:33 am |
 | `jiotvplus2` | [jiotvplus2.m3u](./jiotvplus2.m3u) | 219 | Thursday, 24 December 2026 at 09:19:58 am |
-| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1156 | Thursday, 31 December 2026 at 08:49:28 pm |
-| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Thursday, 31 December 2026 at 05:34:41 am |
-| `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Thursday, 31 December 2026 at 05:30:11 am |
-| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1262** | 405 duplicates removed |
+| `jiotvplus3` | [jiotvplus3.m3u](./jiotvplus3.m3u) | 1157 | Friday, 1 January 2027 at 05:50:47 am |
+| `jiotvplus4` | [jiotvplus4.m3u](./jiotvplus4.m3u) | 52 | Friday, 1 January 2027 at 03:17:03 am |
+| `jiotvplus5` | [jiotvplus5.m3u](./jiotvplus5.m3u) | 21 | Friday, 1 January 2027 at 05:31:20 am |
+| **Merged (deduplicated)** | [all.m3u](./all.m3u) | **1263** | 405 duplicates removed |
 
-- **HD channels:** 170 · **Active tokens:** 1262/1262 · **Earliest expiry:** `2026-12-31T20:32:27Z`
-- **Top genres:** News (322), Entertainment (226), Devotional (145), Movies (113), Sports (89), Educational (85), Music (79), Kids (78)
-- **Top languages:** Hindi (392), English (248), Tamil (121), Telugu (109), Malayalam (64), Kannada (61), Bengali (57), Punjabi (52)
+- **HD channels:** 171 · **Active tokens:** 1263/1263 · **Earliest expiry:** `2027-01-01T04:19:23Z`
+- **Top genres:** News (323), Entertainment (235), Devotional (145), Movies (108), Sports (89), Educational (85), Music (79), Kids (78)
+- **Top languages:** Hindi (392), English (249), Tamil (121), Telugu (109), Malayalam (64), Kannada (61), Bengali (55), Punjabi (52)
 <!-- STATS:END -->
 
 ## Local Usage
