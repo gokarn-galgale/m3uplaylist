@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T16:44:35Z",
+  "updated_at": "2027-01-01T22:47:10Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Friday, 1 January 2027 at 05:49:28 pm",
+      "upstream_date": "Saturday, 2 January 2027 at 02:50:15 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 3.65
+      "latency_s": 8.04
     },
     {
       "name": "jiotvplus2",
@@ -22,19 +22,19 @@
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1157,
-      "upstream_date": "Friday, 1 January 2027 at 06:49:48 pm",
+      "upstream_date": "Saturday, 2 January 2027 at 03:35:34 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 15.9
+      "latency_s": 22.05
     },
     {
       "name": "jiotvplus4",
       "file": "jiotvplus4.m3u",
       "channels": 52,
-      "upstream_date": "Friday, 1 January 2027 at 03:17:03 am",
+      "upstream_date": "Friday, 1 January 2027 at 11:27:37 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 5.69
+      "latency_s": 4.16
     },
     {
       "name": "jiotvplus5",
@@ -42,7 +42,7 @@
       "channels": 21,
       "upstream_date": "Friday, 1 January 2027 at 05:31:20 am",
       "ok": false,
-      "error": "could not fetch playlist: HTTP 429"
+      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
     }
   ],
   "totals": {
@@ -54,10 +54,10 @@
   },
   "tokens": {
     "with_expiry": 1263,
-    "active": 1263,
-    "expired": 0,
-    "earliest_expiry": "2027-01-01T17:49:23Z",
-    "latest_expiry": "2027-01-01T22:44:24Z"
+    "active": 1259,
+    "expired": 4,
+    "earliest_expiry": "2027-01-01T22:44:24Z",
+    "latest_expiry": "2027-01-02T16:44:24Z"
   },
   "stream_types": {
     "mpd": 1066,
@@ -88,7 +88,7 @@
     "Telugu": 109,
     "Malayalam": 64,
     "Kannada": 61,
-    "Bengali": 55,
+    "Bengali": 57,
     "Punjabi": 52,
     "Gujarati": 49,
     "Marathi": 43,
@@ -97,7 +97,6 @@
     "Urdu": 11,
     "Bhojpuri": 10,
     "French": 3,
-    "Bangla": 2,
     "Nepali": 1,
     "Unknown": 1
   },
@@ -183,7 +182,7 @@
       },
       "Bengali": {
         "file": "channels/languages/bengali.m3u",
-        "count": 55
+        "count": 57
       },
       "Punjabi": {
         "file": "channels/languages/punjabi.m3u",
@@ -216,10 +215,6 @@
       "French": {
         "file": "channels/languages/french.m3u",
         "count": 3
-      },
-      "Bangla": {
-        "file": "channels/languages/bangla.m3u",
-        "count": 2
       },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",
