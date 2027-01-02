@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T22:47:10Z",
+  "updated_at": "2027-01-02T03:32:13Z",
   "playlists": [
     {
       "name": "jiotvplus",
       "file": "jiotvplus.m3u",
       "channels": 219,
-      "upstream_date": "Saturday, 2 January 2027 at 02:50:15 am",
+      "upstream_date": "Saturday, 2 January 2027 at 07:20:59 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 8.04
+      "latency_s": 5.26
     },
     {
       "name": "jiotvplus2",
@@ -16,16 +16,16 @@
       "channels": 219,
       "upstream_date": "Thursday, 24 December 2026 at 09:19:58 am",
       "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='jiotvplus.byte-vault.workers.dev', port=443): Max retries exceeded with ur"
+      "error": "could not fetch playlist: HTTP 404"
     },
     {
       "name": "jiotvplus3",
       "file": "jiotvplus3.m3u",
       "channels": 1157,
-      "upstream_date": "Saturday, 2 January 2027 at 03:35:34 am",
+      "upstream_date": "Saturday, 2 January 2027 at 08:19:30 am",
       "ok": true,
       "route": "proxy",
-      "latency_s": 22.05
+      "latency_s": 11.02
     },
     {
       "name": "jiotvplus4",
@@ -34,15 +34,16 @@
       "upstream_date": "Friday, 1 January 2027 at 11:27:37 pm",
       "ok": true,
       "route": "proxy",
-      "latency_s": 4.16
+      "latency_s": 7.08
     },
     {
       "name": "jiotvplus5",
       "file": "jiotvplus5.m3u",
       "channels": 21,
-      "upstream_date": "Friday, 1 January 2027 at 05:31:20 am",
-      "ok": false,
-      "error": "could not fetch playlist: HTTPSConnectionPool(host='hotstarlive.delta-cloud.workers.dev', port=443): Max retries exceeded with"
+      "upstream_date": "Saturday, 2 January 2027 at 05:30:20 am",
+      "ok": true,
+      "route": "proxy",
+      "latency_s": 5.55
     }
   ],
   "totals": {
@@ -54,10 +55,10 @@
   },
   "tokens": {
     "with_expiry": 1263,
-    "active": 1259,
-    "expired": 4,
-    "earliest_expiry": "2027-01-01T22:44:24Z",
-    "latest_expiry": "2027-01-02T16:44:24Z"
+    "active": 1263,
+    "expired": 0,
+    "earliest_expiry": "2027-01-02T07:19:23Z",
+    "latest_expiry": "2027-01-02T22:44:25Z"
   },
   "stream_types": {
     "mpd": 1066,
@@ -88,7 +89,7 @@
     "Telugu": 109,
     "Malayalam": 64,
     "Kannada": 61,
-    "Bengali": 57,
+    "Bengali": 55,
     "Punjabi": 52,
     "Gujarati": 49,
     "Marathi": 43,
@@ -97,6 +98,7 @@
     "Urdu": 11,
     "Bhojpuri": 10,
     "French": 3,
+    "Bangla": 2,
     "Nepali": 1,
     "Unknown": 1
   },
@@ -182,7 +184,7 @@
       },
       "Bengali": {
         "file": "channels/languages/bengali.m3u",
-        "count": 57
+        "count": 55
       },
       "Punjabi": {
         "file": "channels/languages/punjabi.m3u",
@@ -215,6 +217,10 @@
       "French": {
         "file": "channels/languages/french.m3u",
         "count": 3
+      },
+      "Bangla": {
+        "file": "channels/languages/bangla.m3u",
+        "count": 2
       },
       "Nepali": {
         "file": "channels/languages/nepali.m3u",
